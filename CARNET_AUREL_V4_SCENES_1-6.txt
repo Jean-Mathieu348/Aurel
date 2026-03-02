@@ -1,0 +1,1563 @@
+================================================================================
+CARNET DE CAMPAGNE - AUREL - PALADIN DES ANCIENS
+Donjons et Dragons 5e edition - Les Royaumes Oublies - Dalelands
+Version 4 — Scenes 1 a 6 completees — Avec Section 0 et instructions integrees
+================================================================================
+
+
+
+
+================================================================================
+COMMENT UTILISER CE CARNET — LIRE UNE FOIS, PUIS IGNORER
+================================================================================
+
+CE DOCUMENT EST CONCU POUR ETRE UPLOADE EN DEBUT DE CHAQUE SESSION DE JEU.
+Il est volontairement long — c'est normal. Claude sait comment le lire.
+
+POUR LE JOUEUR :
+  1. A la fin de chaque scene, demander a Claude de generer le bloc de mise a jour.
+  2. Appliquer le bloc selon le protocole (Section META-A ci-dessous).
+  3. Telecharger le fichier mis a jour et remplacer l'ancienne version.
+  4. Au debut de la prochaine session : uploader ce fichier unique.
+
+POUR CLAUDE (instructions de lecture) :
+  Lire d'abord la SECTION 0 — elle contient tout ce qu'il faut pour commencer.
+  Les sections 1 a 22 sont la memoire longue — les consulter si necessaire.
+  En cas de contradiction entre Section 0 et une section longue :
+  la Section 0 est toujours la plus recente — elle a priorite.
+
+GESTION DU DOCUMENT UNIQUE :
+  Ce fichier remplace TOUS les autres. Un seul fichier a gerer.
+  La Section 0 est le briefing de session.
+  Les sections 1-22 sont l'archive de reference.
+  La table de rencontres (Section 19) est en fin de document — rarement consultee.
+
+
+
+
+================================================================================
+SECTION 0 — BRIEFING DE SESSION (LIRE EN PREMIER)
+================================================================================
+
+Mis a jour apres : Scene 6
+Date de jeu : 16 Nuit Longue — Nuit (camp etabli)
+Prochaine scene : Scene 7 — L'Aube et la Route vers Greyhold
+
+
+
+
+--- SITUATION ACTUELLE ---
+
+Aurel et son groupe campent pour la nuit dans Cormanthor, en position defendable
+reperee par Sylmare. Ils partent a l'aube vers Greyhold — deux jours de marche
+nord-est. Draven (commandant de la forteresse, frere de Cael) a une longueur
+d'avance et sait que le groupe arrive. Cael (frere cadet, captif cooperatif)
+guide le groupe par l'entree secrete nord de Greyhold.
+
+Voss et Sylvorn ont ete escortes vers le poste d'Aelindra par Erindel et
+4 gardes elfiques — ils sont hors du groupe actif.
+
+
+
+
+--- ETAT D'AUREL ---
+
+PV : 24/24 — Pleine sante
+Inspiration : OUI (1/1) — roleplay exceptionnel avec Cael (scene 6)
+XP : 5030 / 6500 pour niveau 4 — manquants : 1470
+Epuisement : 0/6
+Sorts niv1 : 3/3 — Sorts niv2 : 2/2
+Imposition des mains : 15/15 PV
+Sens Divins : 3/3
+Canalisations : Parole de radiance 1/1 — Charme arbres/betes 1/1
+Fiole elfique : 1 utilisation (sur Aurel)
+Pierre de message : charges a confirmer avec MD (2 utilisations scene 6)
+
+
+
+
+--- ETAT DU GROUPE ACTIF ---
+
+Aurel   : 24/24 PV — Epuis 0
+Aldric  : 22/22 PV — Epuis 0
+Tam     : 13/13 PV — Epuis 0
+Osric   : 20/20 PV — Epuis 0
+Kael    : 10/10 PV — Epuis 0
+Perrin  : 12/12 PV — Epuis 0
+Tor     : 12/12 PV — Epuis 0
+Baran   : 10/10 PV — Epuis 0  (sorts niv1 : 2/2 — Canal divin : 1/1)
+Mira    :  8/8  PV — Epuis 0  (sorts niv1 : 2/2)
+Lena    : 10/10 PV — Epuis 0  (sorts niv1 : 2/2 — Forme sauvage : 2/2)
+Sylmare : 19/19 PV — Epuis 0
+Cael    : PV inconnus — Captif cooperatif, lie, guide Greyhold
+
+ABSENTS (escorte vers poste d'Aelindra) :
+Erindel, Farriel, Syldan — escortent Voss et Sylvorn
+Sylvorn : Epuis 2/6 (jambes faibles) — en recuperation
+Voss    : Captif cooperatif — blessures legeres
+
+
+
+
+--- RESSOURCES DE VOYAGE ---
+
+Rations : 69 jours groupe collectif
+Torches : 29 groupe collectif
+Eau : Pleine
+Bois de chauffage : 3 jours
+Moral du groupe : 5/5 Exceptionnel
+
+
+
+
+--- OBJECTIFS ACTIFS PAR PRIORITE ---
+
+IMMEDIAT :
+  1. Atteindre Greyhold (2 jours de marche nord-est)
+  2. Prendre Greyhold par l'entree nord secrete — recuperer fragments 3 et 4
+  3. Decouvrir ce que contient la salle cachee derriere la bibliotheque
+
+COURT TERME :
+  4. Rencontrer Aelindra apres Greyhold (infos sur le Conseil des Cendres)
+  5. Identifier et neutraliser le membre du Conseil pres de Valdis (historien de Suzail ?)
+  6. Recuperer fragment 5 (intermediaire a Sembia) et fragment 6 (Myth Drannor)
+  7. Escorter Voss vers un lieu de proces (Corvan le Sage ?)
+
+LONG TERME :
+  8. Neutraliser les 4 membres restants du Conseil des Cendres
+  9. Comprendre la marque de Mielikki (demander a Sylvorn au poste)
+  10. Identifier la voix grave de la nuit de l'attaque (demander a Voss)
+
+
+
+
+--- FRAGMENTS DU SCEPTRE — BILAN RAPIDE ---
+
+Fragment 1 : SECURISE — Aelindra (poste elfique)
+Fragment 2 : SECURISE — Maren (Valdis, lieu secret)
+Fragment 3 : A RECUPERER — Greyhold
+Fragment 4 : A RECUPERER — Greyhold
+Fragment 5 : A RECUPERER — Intermediaire a Sembia
+Fragment 6 : A RECUPERER — Myth Drannor (section est, 4e colonne)
+Fragment 7 : SECURISE — Aelindra (poste elfique, DANGER murmure au porteur)
+
+BILAN : 3 securises / 4 a recuperer
+
+
+
+
+--- INFORMATIONS CRITIQUES A NE PAS OUBLIER ---
+
+GREYHOLD :
+  - Entree principale : eviter — 20 hommes, chien mort-vivant, trappe arbaletes
+  - Entree secrete : nord, fissure derriere eboulis — peu connue des hommes de Voss
+  - Salle cachee derriere la bibliotheque : contenu mystere (personnel pour Voss)
+  - Draven arrive avant le groupe — defenses renforcees
+  - Cael connait les routines des gardes
+
+CONSEIL DES CENDRES :
+  - 5 membres. Objectif : abolir la frontiere entre vivants et morts
+  - Voss = 1 membre (captif). 4 membres inconnus
+  - Un membre actif pres de Valdis (historien de Suzail surveille par Vorna)
+  - Contact de Draven au ravin = probablement un membre (bottes de ville)
+  - Aelindra a des informations — a rencontrer apres Greyhold
+
+VALDIS :
+  - Historien de Suzail surveille par Vorna (discret — ne pas approcher)
+  - Fragment 2 cache par Maren en lieu sur
+  - Serana chez Maren — collabore activement
+  - Escorte elfique en route vers Valdis (3-5 jours)
+
+CAEL :
+  - Frere cadet de Draven. Mere Elise morte d'une fievre il y a 3 ans
+  - A rejoint Voss dans son deuil. Redemption amorcee avec Aurel
+  - Guide cooperatif — connait l'entree nord et les routines des gardes
+  - A surveiller : jusqu'ou lui faire confiance ?
+
+
+
+
+--- QUESTIONS PRIORITAIRES A POSER ---
+
+A VOSS (au poste d'Aelindra, apres Greyhold) :
+  1. La voix grave entendue la nuit de l'attaque de Valdis — c'etait qui ?
+  2. Les identites des 4 autres membres du Conseil des Cendres
+  3. Le contenu de la salle cachee derriere la bibliotheque de Greyhold
+  4. Sa fille Mira — est-elle notre Mira ? (aborder avec extreme prudence)
+  5. L'histoire complete du Sceptre de Nuit Longue selon sa connaissance
+
+A AELINDRA (apres Greyhold) :
+  1. Ce qu'elle sait sur le Conseil des Cendres
+  2. Ce qu'elle sait sur la marque de Mielikki d'Aurel
+  3. L'histoire des 7 fragments — qui les a disperses et comment
+
+A SYLVORN (au poste d'Aelindra, apres Greyhold) :
+  1. Pourquoi Aurel specifiquement pour la marque de Mielikki ?
+  2. Ce qu'Edran lui avait dit sur le destin d'Aurel
+  3. Ce qu'il sait de plus sur les fragments
+
+
+
+
+--- MYSTERES ACTIFS (top 5) ---
+
+1. Qui sont les 4 autres membres du Conseil des Cendres ?
+2. Que contient la salle cachee de Greyhold ?
+3. Qui etait le contact de Draven au ravin (bottes de ville) ?
+4. La fille de Voss (Mira, 10 ans a l'epoque) — est-ce notre Mira ?
+5. Origine de la marque de feuille d'Aurel — pourquoi lui ?
+
+
+
+
+================================================================================
+SECTION META-A — PROTOCOLE DE MISE A JOUR DU CARNET
+================================================================================
+
+CE CARNET EST UN DOCUMENT VIVANT.
+Apres chaque scene, toutes les sections doivent etre harmonisees.
+Ne jamais mettre a jour une section isolement — toujours verifier la coherence globale.
+
+
+--- COMMENT GENERER LA SAUVEGARDE ---
+
+En fin de scene, dire a Claude :
+  "Genere le bloc de mise a jour pour la scene X selon le protocole du carnet."
+
+Claude fournit un bloc structure. Puis dire :
+  "Applique ce bloc et genere le carnet complet mis a jour version X."
+
+Claude genere le fichier complet — le telecharger et remplacer l'ancienne version.
+Ce fichier unique est tout ce dont tu as besoin pour la prochaine session.
+
+
+--- PROTOCOLE DE MISE A JOUR COMPLET APRES CHAQUE SCENE ---
+
+ETAPE 0 — SECTION 0 : BRIEFING
+  Mettre a jour en PREMIER. C'est la section la plus importante.
+  Situation actuelle / Etat Aurel / Etat groupe / Objectifs / Infos critiques.
+  Cette section doit etre completement a jour avant de toucher aux autres.
+
+ETAPE 1 — SECTION 1 : JOURNAL
+  Ajouter le resume detaille de la nouvelle scene.
+  Mettre a jour les objectifs actifs et quetes secondaires.
+  Cocher les objectifs accomplis.
+
+ETAPE 2 — SECTION 2 : SUIVI EN TEMPS REEL
+  Mettre a jour dans cet ordre :
+  a) Compteur de repliques (remettre a zero)
+  b) Inspiration (gagnee ou depensee)
+  c) Points de vie d'Aurel
+  d) XP actuels — verifier passage de niveau
+  e) Ressources magiques de TOUS les lanceurs
+  f) Ressources de voyage (rations, eau, torches, ressources medicales)
+  g) Meteo et calendrier
+  h) Etat du groupe complet
+  i) Moral du groupe
+  j) Epuisement d'Aurel
+
+ETAPE 3 — SECTION 3 : ENNEMIS
+  Ajouter tout nouvel ennemi avec : nom, scene, lieu, force, statut, notes.
+
+ETAPE 4 — SECTION 4 : LIEUX
+  Ajouter tout nouveau lieu avec : nom, description, scene, actions, PNJ, statut.
+
+ETAPE 5 — SECTION 5 : OBJETS
+  Ajouter objets trouves. Retirer objets consommes. Mettre a jour localisations.
+  Inclure munitions et ressources medicales.
+
+ETAPE 6 — SECTION 6 : FICHE DE PERSONNAGE
+  Mettre a jour si : niveau gagne, sort prepare change, objet acquis/perdu,
+  capacite debloquee, inspiration gagnee/depensee.
+
+ETAPE 7 — SECTION 9 : PNJ
+  Mettre a jour relations. Ajouter nouveaux PNJ. Marquer morts/partis/captures.
+  Mettre a jour localisations.
+
+ETAPE 8 — SECTION 10 : MYSTERES
+  Marquer resolus. Ajouter nouveaux. Preciser indices recoltes.
+
+ETAPE 9 — SECTION 20 : CHRONOLOGIE
+  Ajouter les evenements de la scene a la ligne du temps.
+
+ETAPE 10 — SECTION 22 : MESSAGES
+  Ajouter tout nouveau message envoye ou recu.
+
+ETAPE 11 — SECTION 23 : TEMOIGNAGE DE VOSS
+  Ajouter toute nouvelle information livree par Voss.
+
+ETAPE 12 — VERIFICATION GLOBALE
+  Verifier la coherence entre toutes les sections.
+  En cas de contradiction, la version la plus recente prime.
+  Signaler toute incoherence au MD en debut de prochaine session.
+
+
+--- QUAND CREER UNE NOUVELLE SECTION ---
+
+Numerotation apres la Section 23 : 24, 25, 26...
+Creer une nouvelle section si :
+  - Un nouveau systeme de suivi est necessaire
+  - Un element recurrent merite son propre espace
+  - Le MD le suggere apres une revelation importante
+
+
+--- REGLES D'HARMONISATION DES NOMS ---
+
+Sylmare    = la demi-elfe eclaireur (jamais le cheval)
+Celinor    = le destrier d'Aurel (absent, confie a Aldren)
+Malachar Voss / Le Veilleur = captif, escorte vers poste d'Aelindra
+Sceptre de Nuit Longue = l'artefact a 7 fragments
+Greyhold   = forteresse de Voss, 2 jours nord-est
+Conseil des Cendres = organisation de 5 membres necromantiques
+
+Ages officiels :
+  Aurel 22 / Tam 19 / Aldric 48 / Osric 52 / Kael 26 / Perrin 31
+  Tor 34 / Baran 38 / Mira 24 / Lena 29 / Erindel ~200 / Gorin 112 / Vorna 39
+
+PV maximum officiels :
+  Aurel 24 / Aldric 22 / Tam 13 / Osric 20
+  Kael 10 / Perrin 12 / Tor 12
+  Baran 10 / Mira 8 / Lena 10 / Sylmare 19
+
+
+
+
+================================================================================
+SECTION 1 — JOURNAL DE CAMPAGNE
+================================================================================
+
+
+SESSION 0 - Creation du personnage et du monde
+Statut : Completee
+Resume : Aurel, Paladin des Anciens de Mielikki, fils du Daleslord de Sylvarne,
+se prepare a quitter Valdis avec 9 compagnons pour rejoindre Cormanthor et chercher
+des reponses sur l'attaque des morts-vivants qui a tue son pere Edran.
+Lieu : Valdis, bourg fortifie de Sylvarne
+
+
+SCENE 1 - La Traque du Necromant
+Statut : Completee
+Resume : Depart de Valdis sous le signe de la biche blanche de Mielikki. Reperage
+de traces de morts-vivants. Embuscade reussie sur 8 zombies — aucune blessure.
+Poteau runique necromantique retire par Lena et emballe comme preuve. Poursuite
+du necromant vers le nord-est — traces stoppees au pied d'un chene colossal.
+Crane grave (Je vous vois) laisse par Voss. Presence detectable dans les branches.
+Le necromant connaissait leur route a l'avance. Bapteme du feu de Tam reussi.
+Lieu : Lisiere de Cormanthor
+
+
+SCENE 2 - La Chapelle du Lac Gele
+Statut : Completee
+Resume : Chapelle en ruine sur lac gele — six squelettes elimines. Aldren (marchand
+de Sembia) libere par Baran. Vaelindros arrive avec renforts — repousses. Sylmare
+et Farriel blessent Vaelindros, coupent son sort de verrouillage. L'ancrage detruit
+annule sa fuite par portail. Salve de cinq archers — Vaelindros mort. Grimoire
+recupere. Erindel revele qu'Edran aidait les elfes avant la naissance d'Aurel.
+Lieu : Chapelle du Lac Gele
+
+
+SCENE 3 - La Course vers Aelindra
+Statut : Completee
+Resume : Aurel cede Celinor a Aldren et marche. Priere collective pour Edran.
+Mira revele la decouverte du grimoire — Vaelindros etait un executant, le Veilleur
+est derriere tout. Carte des 7 attaques coordonnees. Erindel identifie une date
+liee a la perte de trois patrouilleurs elfes. Course vers Aelindra — Aurel la salue
+en elfique, elle reconnait le fils d'Edran. Installation au poste elfique.
+Lieu : Poste d'Aelindra
+
+
+SCENE 4 - La Table d'Aelindra
+Statut : Completee
+Resume : Revelation — Malachar Voss = le Veilleur. L'artefact = fragment 7 du
+Sceptre de Nuit Longue (brise il y a 1000 ans, 7 fragments). Voss possedait
+4 fragments. Serana innocente (qualifiee de pure dans le grimoire). Messages
+envoyes a Serana et Maren via pierre de communication. Aelindra remercie Aurel
+au nom d'Edran. Depart a l'aube pour l'ancrage nord. Erindel raconte Edran a
+Aurel. Aurel parle a Tam — definition du courage.
+Lieu : Poste d'Aelindra, nuit du 15 au 16 Nuit Longue
+
+
+SCENE 5 - L'Ancrage Nord et la Reddition de Voss
+Statut : Completee
+Resume : Approche en trois groupes. Voss attendait le groupe — il avait senti
+la destruction de ses ancrages. Discours d'Aurel — victimes nommees, nature
+invoquee, lignee d'Edran. Voss revele sa rencontre avec Edran il y a 23 ans —
+derniere conversation honnete de sa vie. Confession — fragment trouve a 40 ans,
+femme et fille perdues, vingt ans d'egarement. Remord authentique. Aurel offre
+le proces plutot que la mort. Voss se rend, remet le fragment 7, revele les
+4 emplacements restants. Sylvorn libere par Baran. Message d'Edran via Sylvorn :
+accompagner Aurel, pas le proteger. Lena ferme l'ancrage. Retour vers le poste.
+Lieu : Ancrage nord, Cormanthor
+
+
+SCENE 6 - La Route de Greyhold
+Statut : Completee
+Resume : Aldric signale deux fuyards de Voss. Voss revele : Draven (commandant
+de Greyhold) et son frere Cael. Sylmare detecte qu'ils suivent le groupe plutot
+que de fuir. Embuscade — Sylmare, Kael, Perrin dans les arbres. Carreau d'arbalete
+manque la tete de Voss de peu : tentative d'assassinat commandee par le Conseil
+des Cendres. Cael capture. Draven fuit vers nord-est, rencontre un contact inconnu
+au bord d'un ravin (bottes de ville — probablement un membre du Conseil).
+Revelation majeure de Voss : le Conseil des Cendres — 5 membres, objectif abolir
+la frontiere vivants/morts, plus ancien que Valdis. Un membre actif pres de Valdis.
+Informations sur Greyhold : entree principale piegee, entree secrete nord derriere
+eboulis, salle cachee derriere la bibliotheque (contenu personnel pour Voss).
+Aurel contacte Maren — alerte sur le Conseil et l'historien de Suzail (suspect).
+Aurel contacte Aelindra — demande d'escorte. Erindel arrive 20 minutes plus tard
+avec 4 gardes elfiques. Voss et Sylvorn escortes vers le poste. Cael accepte de
+guider vers Greyhold en echange de clemence. Marche vers le camp — Aurel parle
+a Tam, Baran, Mira, Sylmare. Moment de deuil avec Cael — mere Elise, fievre,
+3 ans. Redemption amorcee. Camp en position defendable.
+Lieu : Foret de Cormanthor, en route vers Greyhold
+Heure de fin : Nuit, Jour 2 de Nuit Longue
+
+
+--- QUETES SECONDAIRES ---
+- Enqueter sur les bruits etranges dans la mine Veine Profonde (en suspens)
+- Comprendre l'origine de la marque de feuille d'Aurel (en cours — voir Sylvorn)
+- Decouvrir le passe de Kael et Tor (en suspens)
+- Enqueter sur la voix grave entendue la nuit de l'attaque (en suspens — voir Voss)
+
+
+
+
+================================================================================
+SECTION 2 — SUIVI EN TEMPS REEL
+================================================================================
+
+
+COMPTEUR DE REPLIQUES
+Replique actuelle : 0 / Prochain carnet a : 15
+
+
+INSPIRATION
+Aurel : OUI (1/1) — roleplay avec Cael scene 6
+
+
+POINTS DE VIE AUREL
+PV actuels : 24/24 — Pleine sante
+Calcul niv3 : 10+3 (niv1) + 6+3 (niv2) + 2+3 (niv3) = 24
+
+
+XP
+Total : 5030 / Prochain niveau (4) : 6500 / Manquants : 1470
+  Scene 6 : +180 (Cael capture +50 / Conseil des Cendres +80 / Roleplay +50)
+
+
+RESSOURCES MAGIQUES — AUREL (Paladin niv3)
+Sorts niv1 : 3/3 — Sorts niv2 : 2/2
+Smite Divin : disponible
+Imposition des mains : 15/15 PV
+Sens Divins : 3/3
+Parole de radiance : 1/1 — Charme arbres/betes : 1/1
+
+RESSOURCES MAGIQUES — BARAN (Clerc niv1)
+Sorts niv1 : 2/2 — Canal divin : 1/1
+
+RESSOURCES MAGIQUES — MIRA (Mage niv1)
+Sorts niv1 : 2/2 — Recuperation arcanique : disponible
+
+RESSOURCES MAGIQUES — LENA (Druide niv1)
+Sorts niv1 : 2/2 — Forme sauvage : 2/2
+
+
+RESSOURCES MEDICALES
+Eau benite Baran : 3/3 fioles
+Herbes medicinales Lena : stock complet (quantite a confirmer MD)
+Trousse de soins collective : integre
+Trousse de premiers soins Aurel : integre
+
+
+RESSOURCES DE VOYAGE
+Rations : 9 jours Aurel / 69 jours groupe collectif
+Eau : Pleine
+Torches : 10 Aurel / 29 groupe collectif
+Huile de lanterne : 6h Aurel / 12h groupe collectif
+Bois de chauffage : 3 jours
+Pierre de message Aurel : 2 utilisations scene 6 — charges restantes a confirmer MD
+
+
+METEO
+Conditions : Nuit, froid intense, ciel degage, lune decroissante
+Previsions Jour 3 : froid persistant, bonne visibilite
+
+
+CALENDRIER
+Date : 16 Nuit Longue — Jour 2 (nuit, camp etabli)
+Saison : Hiver (equivalent decembre)
+Lever : 7h30 / Coucher : 16h30 / Duree du jour : 9h
+Prochaine etape : Depart aube Jour 3 — 2 jours de marche vers Greyhold
+
+
+MONNAIE
+Or : 25 po / Argent : 40 pa / Cuivre : 60 pc
+
+
+ETAT DU GROUPE
+Aurel   : 24/24 PV — Epuis 0/6
+Aldric  : 22/22 PV — Epuis 0/6
+Tam     : 13/13 PV — Epuis 0/6
+Osric   : 20/20 PV — Epuis 0/6
+Kael    : 10/10 PV — Epuis 0/6
+Perrin  : 12/12 PV — Epuis 0/6
+Tor     : 12/12 PV — Epuis 0/6
+Baran   : 10/10 PV — Epuis 0/6
+Mira    :  8/8  PV — Epuis 0/6
+Lena    : 10/10 PV — Epuis 0/6
+Sylmare : 19/19 PV — Epuis 0/6
+Cael    : PV inconnus — Captif cooperatif, lie
+--- ABSENTS (escorte poste d'Aelindra) ---
+Sylvorn : Epuis 2/6 — jambes faibles — recuperation en cours
+Voss    : Blessures legeres — captif
+Erindel, Farriel, Syldan : en mission d'escorte
+
+EFFETS EPUISEMENT (rappel)
+Niv1 : Desavantage jets de caracteristiques
+Niv2 : Vitesse /2
+Niv3 : Desavantage attaques et sauvegardes
+Niv4 : PV max /2
+Niv5 : Vitesse 0
+Niv6 : Mort
+
+
+MORAL DU GROUPE : 5/5 Exceptionnel
+Raisons : Victoire sur Voss, embuscade reussie, discours Aurel, cohesion renforcee
+
+EPUISEMENT AUREL : 0/6
+
+
+RELATIONS ET REPUTATION
+Aelindra        : Alliee forte — connait le Conseil, veut voir Aurel apres Greyhold
+Maren           : Excellente — alerte sur Conseil et historien de Suzail
+Erindel         : Allie de confiance — absent, mission escorte
+Sylvorn         : Mentor retrouve — escorte vers poste
+Cael            : Confiance naissante — redemption amorcee, guide Greyhold
+Voss            : Captif cooperatif — remord authentique — escorte vers poste
+Aldren          : Gratitude profonde — parti avec Celinor
+Serana          : Alliee innocente confirmee — chez Maren
+Draven          : Ennemie — sait que le groupe arrive, en route pour Greyhold
+Harpers         : Mefiance mutuelle
+Ordre du Gantelet : Respect a distance
+Zhentarim       : Mefiance profonde
+Alliance des Seigneurs : Respect legal
+
+
+
+
+================================================================================
+SECTION 3 — REGISTRE DES ENNEMIS
+================================================================================
+
+
+Nom : Zombies (8)
+Scene 1 / Clairiere lisiere Cormanthor / CR 1/4 / ELIMINES
+Gardaient un poteau runique ancrage. Passifs jusqu'au bruit.
+
+Nom : Squelettes (6)
+Scene 2 / Chapelle du Lac Gele / CR 1/4 / ELIMINES
+Gardaient l'ancrage et Aldren.
+
+Nom : Vaelindros (necromant)
+Scene 2 / Lac Gele / CR 4 / MORT (salve cinq archers)
+Executant du Veilleur. Grimoire recupere. Teleportation par portails.
+
+Nom : Renforts de Vaelindros
+Scene 2 / Lac Gele / CR 1/4 / ELIMINES ou en fuite
+
+Nom : Malachar Voss — Le Veilleur
+Scene 5 / Ancrage nord / CR 6 / CAPTIF — escorte vers poste d'Aelindra
+S'est rendu sans combat. Fragment 7 remis. 4 emplacements de fragments reveles.
+Femme Elara / Fille Mira (10 ans quand il a sombre) / Rencontre Edran il y a 23 ans.
+Membre du Conseil des Cendres. Connait entree secrete Greyhold et salle cachee.
+
+Nom : Draven
+Scene 6 / Foret Cormanthor / Force elevee / EN FUITE vers Greyhold
+Tireur d'elite a l'arbalete. Commandant de Greyhold. Frere aine de Cael.
+A tire sur Voss (ordre du Conseil ?). A rencontre un contact au ravin (bottes de ville).
+DANGER : sait que le groupe arrive, prepare les defenses.
+
+Nom : Le Conseil des Cendres (organisation)
+Scene 6 (revelation) / Membres disperses / Force inconnue / ACTIF
+5 membres. Objectif : abolir la frontiere vivants/morts.
+Ont ordonne l'assassinat de Voss. Un membre pres de Valdis.
+Membres connus : Voss (captif) + 4 inconnus.
+
+Nom : L'Historien de Suzail
+Scene 6 (mentionne) / Valdis / Force inconnue / SURVEILLE par Vorna
+Se presente comme historien. Pose des questions sur Edran et les mines.
+Arrive Valdis soir Jour 1. Suspect Conseil des Cendres.
+
+
+
+
+================================================================================
+SECTION 4 — REGISTRE DES LIEUX
+================================================================================
+
+
+Nom : Valdis
+Bourg fortifie, 400 hab, capitale de Sylvarne
+Session 0 / PNJ : Maren, Gorin, Vorna
+STATUT : Base. Fragment 2 cache. Garnison doublee. Serana presente.
+         Historien de Suzail surveille par Vorna. Escorte elfique en route.
+
+Nom : Lisiere nord Cormanthor — Grand Chene
+Chene colossal, tronc quatre bras / Scene 1
+Crane grave (Je vous vois) decouvert. Mystere du crane resolu (Voss).
+
+Nom : Clairiere des Zombies
+Clairiere enneigee sous sapins / Scene 1
+Combat 8 zombies, ancrage type 1 detruit. Zone purifiee.
+
+Nom : Chapelle du Lac Gele
+Chapelle ruine sur ile, lac gele / Scene 2
+Combat squelettes, Aldren libere, ancrage detruit, Vaelindros mort.
+Premiers contacts : Erindel, Farriel, Syldan.
+
+Nom : Poste d'Aelindra
+Structures bois et pierre vivante, Cormanthor, lumiere bleue / Scenes 3, 4, 5
+Rencontre Aelindra, revelations, messages, repos long, conseil de guerre.
+STATUT : Lieu sur allie. Voss et Sylvorn y sont escortes. Aelindra attend Aurel apres Greyhold.
+
+Nom : Ancrage Nord
+Ruine ancienne, Cormanthor / Scene 5
+Reddition Voss, liberation Sylvorn, fermeture ancrage par Lena. Zone purifiee.
+
+Nom : Greyhold
+Forteresse de Voss, contreforts nord-est, 2 jours de marche / Scene 6 (revele)
+Commandee par Draven en l'absence de Voss. Origine netherienne.
+INFORMATIONS CONNUES :
+  Entree principale : eviter — 20+ hommes, chien mort-vivant, trappe arbaletes
+  Entree secrete nord : fissure derriere eboulis — peu connue des soldats
+  Salle cachee derriere bibliotheque : contenu mystere (personnel pour Voss)
+  Fragments 3 et 4 conserves ici
+STATUT : A prendre. Draven en route pour renforcer les defenses.
+PNJ : Draven (commandant), soldats de Voss (nombre inconnu).
+
+
+
+
+================================================================================
+SECTION 5 — REGISTRE DES OBJETS
+================================================================================
+
+
+Nom : Poteau runique necromantique
+Objet magique / Preuve / Scene 1
+Ancrage de type 1 grave de runes. Emballe, sangle hors sac de Baran.
+Valeur : Inestimable comme preuve — a faire examiner par Serana.
+
+Nom : Grimoire de Vaelindros
+Document magique / Scene 2
+Couverture noire, froid au toucher, runes absorbantes.
+Notes sur le Sceptre, references au Veilleur, carte des 7 sites.
+Confirme innocence de Serana (qualifiee de pure).
+Localisation : Sac de Mira (surveillance constante).
+
+Nom : Fiole d'eau elfique
+Objet magique curatif / Scene 4 (don d'Aelindra)
+Liquide bleu profond. Une gorgee = soin important. UNE seule utilisation.
+Localisation : Sur Aurel. Reserver aux situations critiques.
+
+Nom : Pierres de message elfiques
+Objet magique communication / Scene 4 (don d'Aelindra)
+Pierres rondes grises translucides. Portee 5 jours. Cryptage elfique.
+Pierre 1 : Sur Aurel (communication Aelindra) — charges a confirmer MD
+Pierre 2 : Chez Aelindra
+Pierre 3 : Destinee a Serana
+
+Nom : Fragment 7 du Sceptre de Nuit Longue
+Artefact legendaire / Scene 5 (remis par Voss, transmis a Aelindra)
+Chaud au toucher. Lumiere ancienne. Murmure au porteur.
+DANGER : ne pas porter longtemps.
+Localisation : Aelindra (poste elfique) — securise.
+
+Nom : Anneau de chevalier
+Heritage d'Edran / Grave aux armes de Sylvarne
+Localisation : Main d'Aurel — porte en permanence.
+Valeur : Inestimable (sentimental et politique).
+
+Note : Celinor (destrier) — confie a Aldren, parti vers Sembia. Recuperation future possible.
+
+
+
+
+================================================================================
+SECTION 6 — FICHE DE PERSONNAGE — AUREL
+================================================================================
+
+
+Nom : Aurel de Sylvarne
+Classe : Paladin des Anciens / Niveau 3 / Humain variante
+Alignement : Loyal Bon / Divinite : Mielikki / Historique : Noble
+Langues : Commun, Elfique, Nain
+
+
+APPARENCE
+Age 22 / Taille 1m80 / Solide et carre / Cheveux brun fonce
+Yeux noisette regard direct / Barbe rasee soignee
+Marque : Feuille stylisee main droite — signe confirme de Mielikki
+
+
+CARACTERISTIQUES
+For 18/+4 — Dex 16/+3 — Con 16/+3 — Int 15/+2 — Sag 16/+3 — Cha 19/+4
+
+
+COMBAT
+PV 24/24 / CA 18 (armure de plates) / Bonus maitrise +2 / Initiative +3
+JS maitrisés : Sagesse +5 / Charisme +6
+
+
+COMPETENCES MAITRISEES
+Histoire +4 / Persuasion +6 / Religion +4 / Medecine +5
+Survie +5 (avantage en foret grace a Mielikki)
+
+AUTRES
+Perception +3 / Perspicacite +3 / Athletisme +4 / Intimidation +4 / Nature +2
+
+
+CAPACITES
+Imposition des mains : 15 PV/repos long
+Detection mal/bien : percoit creatures surnaturelles a 18m
+Sens Divins : 3/repos long
+Smite Divin : +2d8 radiants (+1d8 vs morts-vivants/fielons) sur emplacement
+Don Sentinelle : AO reduisent vitesse a 0 / AO si Se desengager / Reaction vs attaque d'allie
+Parole de radiance : ennemis 9m JS Sag ou aveugles (1/repos court)
+Charme arbres/betes : betes/plantes 9m JS Sag ou charmees (1/repos court)
+
+
+SORTS PREPARES
+Serment (toujours) : Enchevetrement / Parle avec animaux / Lueur d'espoir / Peau d'ecorce
+Au choix (5) : Protection contre mal/bien (niv1) / Soins (niv1) / Benediction (niv1)
+               Tueur de morts-vivants (niv1) / Immobiliser humanoide (niv2)
+Emplacements : Niv1 3/3 — Niv2 2/2
+
+
+INSPIRATION : OUI (1/1) — scene 6
+
+
+BENEFICES MIELIKKI
+Avantage Survie en foret / Confiance naturelle elfes et druides
+Animaux peuvent avertir du danger / Sylmare : lien spirituel, communique emotions
+
+
+CONTRAINTES SERMENT DES ANCIENS
+Ne pas laisser detruire une foret / Proteger animaux innocents
+Ne pas utiliser le feu destructeur en foret / Ennemis de la nature = ennemis automatiques
+
+
+INVENTAIRE
+Epee longue (+6, 1d8+4) / Armure de plates / Bouclier
+Symbole sacre Mielikki (feuille d'or) / Anneau de chevalier (heritage Edran)
+Tente / Sac de couchage / Couverture / Materiel cuisine / Pierre a feu
+Corde 15m / Trousse premiers soins / Carte Dalelands / Outils cartographe
+Materiel ecriture / Habits fins / Chevaliere / Lettre de creance Maren
+Pierre de message elfique x1 / Fiole eau elfique x1
+Note : Celinor absent — confie a Aldren
+
+MONNAIE : 25 po / 40 pa / 60 pc
+
+
+
+
+================================================================================
+SECTION 7 — HISTOIRE ET MOTIVATIONS
+================================================================================
+
+
+ORIGINE
+Fils aine du Daleslord de Sylvarne. Edran (pere) tue lors de l'attaque orchestree
+par Voss pour le fragment 7. Maren (mere) dirige le dale en son absence.
+
+
+MOTIVATIONS
+Principal : Recuperer les 7 fragments, empecher la reunification du Sceptre
+Secondaire : Faire temoigner Voss / proces / Demanteler le Conseil des Cendres
+Personnel : Comprendre la marque de Mielikki — pourquoi lui ?
+Destination : Greyhold (2 jours nord-est)
+Plus grande peur : Trahir son serment meme pour une bonne cause
+Valeur fondamentale : Proteger les faibles avant tout
+
+
+LIGNEE D'EDRAN
+Sylvan le Fondateur — a plante le premier arbre de Valdis (toujours vivant, 4 bras)
+Dorin le Semeur — techniques elfiques, sauva 3000 personnes d'une famine
+Maren l'Ancienne — 20 ans de diplomatie, paix avec les clans des collines
+Aldric le Juste — reconstruisit les ponts apres la grande crue de 1287 de ses mains
+Edran — invitait les etrangers a sa table. Aide les elfes. Tue par Voss.
+Parole gravee sur l'anneau : Un noble sert son peuple, pas l'inverse
+
+
+INFOS CLES SUR EDRAN
+A aide les elfes de Cormanthor il y a 23 ans (ruisseau empoisonne)
+A soutenu les elfes contre les marchands de Sembia (perdu des relations commerciales)
+A invite Voss a sa table il y a 23 ans — derniere conversation honnete de Voss
+Savait 2 semaines avant sa mort qu'un danger approchait
+A demande a Sylvorn : accompagner Aurel, pas le proteger
+Erindel : ton pere comprenait la foret en une journee ce que d'autres mettent deux siecles
+Maren : a reve d'Edran souriant (message de paix ?)
+
+
+DIVINITE
+Mielikki, Deesse de la foret et des rangers. Symbole : licorne.
+La marque de feuille sur la main droite est un signe de Mielikki.
+Edran savait qu'elle marquerait Aurel un jour (confie a Sylvorn).
+
+
+
+
+================================================================================
+SECTION 8 — GROUPE DE VOYAGE
+================================================================================
+
+
+COMMANDANT
+Aurel : Paladin des Anciens niv3, chef
+
+SECOND
+Aldric : Guerrier niv2, loyal depuis 20 ans
+
+COMBATTANTS
+Tam     : Guerrier niv1, 19 ans, bapteme du feu reussi
+Kael    : Roublard niv1, discret, passe mysterieux
+Perrin  : Rodeur niv1, solide, connait Cormanthor
+Tor     : Rodeur niv1, taciturne, pisteur exceptionnel
+
+VETERANS
+Osric   : Guerrier niv2, parle en proverbes
+
+LANCEURS
+Baran   : Clerc niv1 (Lathander), soignant de terrain
+Mira    : Mage niv1, tient le grimoire de Vaelindros
+Lena    : Druide niv1 (Mielikki), communique avec la foret
+
+ECLAIREUR
+Sylmare : Demi-elfe eclaireur niv2 estimé (PAS le cheval — le cheval c'est Celinor)
+
+ALLIES ELFIQUES (absents — mission escorte)
+Erindel, Farriel, Syldan : escortent Voss et Sylvorn vers poste d'Aelindra
+
+MEMBRES ESCORTES (absents)
+Sylvorn : Mentor elfe, libere scene 5, jambes faibles
+Voss    : Captif, cooperatif
+
+CAPTIF COOPERATIF (nouveau)
+Cael    : Frere cadet de Draven. Guide vers Greyhold. Redemption amorcee.
+
+
+FORMATION DE VOYAGE (apres scene 6)
+Avant-garde : Sylmare / Flancs : Kael et Perrin / Pointe : Aurel
+Flancs : Aldric (gauche) / Osric (droit)
+Centre protege : Baran, Mira, Lena
+Captif : Cael entre Aurel et Aldric
+Arriere / pistage : Tam, Tor
+
+
+GARDE DE NUIT
+Rotation 2h : Aldric, Tam, Perrin, Osric, Kael, Tor, Aurel
+Reserves urgences : Baran, Mira, Lena
+Sylmare : signal instinctif approches nocturnes
+Cael : surveille en rotation
+
+
+ORGANISATION CAMPEMENT
+Tente 1 : Aurel, Aldric, Osric
+Tente 2 : Tam, Perrin, Baran
+Tente 3 : Mira, Lena, Kael
+Captif : Cael attache exterieu, surveille
+Eclaireurs : Tor et Sylmare en rotation sans tente
+
+
+
+
+================================================================================
+SECTION 9 — PNJ IMPORTANTS
+================================================================================
+
+
+--- FAMILLE ---
+
+Maren | Mere d'Aurel, Daleslord regnante de Sylvarne
+Localisation : Manoir de Valdis
+Statut : Alerte Conseil des Cendres. Fragment 2 securise. Garnison doublee.
+         Serana presente. Historien de Suzail surveille par Vorna.
+Contact : Pierre de message (Aurel)
+
+Edran (DECEDE) | Pere d'Aurel, ancien Daleslord
+Mort lors de l'attaque orchestree par Voss pour le fragment 7.
+Parole : Un noble sert son peuple, pas l'inverse.
+Son souvenir guide chaque decision d'Aurel.
+
+
+--- MENTOR ---
+
+Sylvorn | Mentor elfe ranger
+Localisation : En route vers poste d'Aelindra avec Erindel
+Statut : Libere scene 5, jambes faibles (epuisement 2), esprit vif
+Sait probablement plus sur la marque d'Aurel et le destin qu'Edran lui a confie.
+A transmettre le dernier message d'Edran.
+
+
+--- ALLIES DE SYLVARNE ---
+
+Serana | Archiviste du Dale, ancienne aventuriere
+Localisation : Valdis chez Maren
+Statut : Innocente confirmee. Veut aider activement. Connait les fragments.
+
+Gorin | Intendant nain, 112 ans
+Localisation : Manoir de Valdis
+Statut : Dans la confidence. Renforce une porte secrete.
+
+Vorna | Capitaine de garnison, 39 ans
+Localisation : Valdis
+Statut : Surveille l'historien de Suzail discretement (2 hommes avec elle).
+
+
+--- ALLIES ELFIQUES ---
+
+Aelindra | Ambassadrice elfique de Cormanthor
+Localisation : Poste elfique de Cormanthor
+Statut : Alliee forte. Porte fragment 1. Escorte elfique en route vers Valdis.
+         Connait le Conseil des Cendres. Veut voir Aurel apres Greyhold.
+
+Erindel | Gardien elfe, environ 200 ans
+Localisation : En mission escorte vers poste d'Aelindra
+Relation : Allie de confiance. A connu Edran trois fois.
+Dit a Aurel : tu es deja ce qu'Edran t'a appris a etre.
+
+Farriel et Syldan | Eclaireurs d'Erindel
+Localisation : En mission escorte avec Erindel
+
+
+--- ENNEMIS ET CAPTIFS ---
+
+Malachar Voss — Le Veilleur | Ancien necromant, environ 60 ans
+Localisation : En route vers poste d'Aelindra (escorte Erindel)
+Statut : Captif cooperatif, remord authentique.
+Membre Conseil des Cendres. A livre 4 localisations de fragments.
+Femme : Elara (partie) / Fille : Mira (avait 10 ans) — coincidence avec notre Mira ?
+
+Draven | Commandant de Greyhold, frere aine de Cael
+Localisation : En route vers Greyhold (nord-est)
+Statut : EN FUITE — sait que le groupe arrive. Alerte les defenses.
+A rencontre un contact au ravin (bottes de ville, probablement Conseil des Cendres).
+
+Cael | Guide captif cooperatif, frere cadet de Draven
+Localisation : Avec le groupe actif
+Statut : Cooperatif, lie. Guide vers Greyhold. Redemption amorcee.
+Mere Elise morte fievre il y a 3 ans — raison de rejoindre Voss.
+Connait routines gardes et entree secrete nord.
+
+L'Historien de Suzail | Suspect Conseil des Cendres
+Localisation : Valdis (surveille par Vorna)
+Arrive soir Jour 1. Pose questions sur Edran et les mines. Identite inconnue.
+
+
+--- AUTRES ---
+
+Aldren | Marchand de Sembia, libere scene 2
+Localisation : Parti avec Celinor vers Sembia. Contact futur possible.
+
+Corvan le Sage | Daleslord le plus influent des Dalelands
+Non rencontre. Lieu de proces possible pour Voss.
+
+
+
+
+================================================================================
+SECTION 10 — MYSTERES EN SUSPENS
+================================================================================
+
+
+RESOLUS
+1. Qui a orchestre l'attaque de Sylvarne ? → Malachar Voss, le Veilleur
+2. Pourquoi cibler Sylvarne ? → Fragment 7 cache dans les mines
+3. L'artefact elfique etait-il la cible ? → Oui, le fragment 7
+7. Serana etait-elle suspecte ? → Non. Innocente confirmee (grimoire de Vaelindros)
+
+
+EN COURS — PRIORITAIRES
+
+4. Quelle est l'origine de la marque de feuille sur la main d'Aurel ?
+   Signe de Mielikki confirme. Edran savait. Sylvorn en sait peut-etre plus.
+   A DEMANDER A SYLVORN au poste d'Aelindra.
+
+5. A qui appartenait la voix grave et froide de la nuit de l'attaque ?
+   Peut-etre Vaelindros ou Voss. A DEMANDER A VOSS au poste.
+
+14. Localisation precise des 4 fragments restants ?
+   Connue (Section 21) mais pas encore recuperes.
+
+15. Qui sont les 4 autres membres du Conseil des Cendres ?
+   Un actif pres de Valdis. Bottes de ville au ravin. Historien suspect.
+
+16. Que contient la salle cachee derriere la bibliotheque de Greyhold ?
+   Voss : ce qui comptait vraiment pour lui. Probablement personnel, pas un fragment.
+
+17. Qui etait le contact de Draven au ravin (bottes de ville) ?
+   Rendez-vous premedite. Lien probable avec le Conseil des Cendres.
+
+
+EN COURS — SECONDAIRES
+
+6. Sylvorn sait-il plus sur la marque et le destin d'Aurel ?
+   A demander. Il a transmis le message d'Edran mais en sait peut-etre plus.
+
+8. Qu'est-ce qu'Aelindra sait sur le Conseil des Cendres ?
+   A rencontrer apres la prise de Greyhold.
+
+9. Lien entre l'artefact elfique et les ruines de Myth Drannor ?
+   Un fragment y est cache (section est, 4e colonne).
+
+10. Quel est le passe commun de Kael et Tor ?
+    Codes non verbaux avances. Nature du lien inconnue.
+
+11. Quelle tragedie Tor a-t-il vecue ?
+    Rage contre les morts-vivants. Refuse d'en parler.
+
+12. Bruits etranges dans la mine Veine Profonde ?
+    Inexpliques. Mineurs inquiets. Lien possible avec fragments ou Voss.
+
+13. La fille de Voss (Mira, 10 ans) — est-ce notre Mira ?
+    Age compatible (24 ans, sombre il y a ~14 ans). A investiguer avec extreme prudence.
+
+
+
+
+================================================================================
+SECTION 11 — DALE DE SYLVARNE ET MONDE
+================================================================================
+
+
+ROYAUME GLOBAL : Cormanthal — Dalelands semi-independants
+
+DALE DE SYLVARNE
+Localisation : Dalelands, bordure ouest de Cormanthor
+Bourg principal : Valdis, 400 hab, fortifie
+Gouvernance : Maren, Daleslord regnante
+
+LES QUATRE VILLAGES
+Valdis      : Bourg principal, 400 hab, fortifie
+Thornwall   : Agricole, 150 hab, intact
+Creuxrocher : Minier, 200 hab, intact
+Ombresaule  : Lisiere, 80/120 hab, partiellement detruit, reconstruction
+
+LES MINES
+Veine Grise   : Argent principale, 800 pa/an, 40 mineurs, contremaître Durven
+Veine Pale    : Argent secondaire, 400 pa/an, filon s'epuisant
+Veine Profonde: Exploration, MYSTERE bruits etranges depuis l'attaque
+Filon Soleil  : Or recent, 200 po/an, LIEN fragment 7 decouvert ici
+
+RESSOURCES FINANCIERES
+Tresor : 8000-12000 po (chambre forte secrete, acces Maren et Gorin)
+Revenus : ~750 po/an / Depenses : ~650 po/an
+
+FACTIONS
+Harpers : Mefiance mutuelle
+Ordre du Gantelet : Respect, distance (rencontre probable en chemin)
+Zhentarim : Mefiance profonde (risque mines pendant absence d'Aurel)
+Alliance des Seigneurs : Respect legal
+
+
+REFERENCE RAPIDE — ROYAUMES OUBLIES
+Cormanthor  : Foret elfique ancienne, ruines de Myth Drannor
+Myth Drannor: Ancienne cite elfique, fragment 6 sous 4e colonne section est
+Sembia      : Pays marchand a l'est, Aldren en vient, intermediaire garde fragment 5
+Greyhold    : Forteresse de Voss, 2 jours nord-est, origine netherienne
+Corvan le Sage : Daleslord le plus influent, lieu de proces possible pour Voss
+
+
+
+
+================================================================================
+SECTION 12 — REGLES DU JEU
+================================================================================
+
+
+STRUCTURE : Chapitre → Section → Scene → Tour
+DEROULEMENT : contexte → situation → menu de choix → decision → jet → consequences
+
+SYSTEME DE DES
+d20 + modificateur vs Degre de Difficulte
+DD 10 Facile / DD 15 Moyen / DD 20 Difficile / DD 25 Tres difficile
+20 nat : succes critique / 1 nat : echec critique
+Avantage : 2d20 garder meilleur / Desavantage : 2d20 garder pire
+
+MENUS DE CHOIX
+Minimum 3 options + 1 option libre apres chaque scene.
+
+COMBAT
+Initiative : d20 + Dex
+Attaque : d20 + bonus vs CA
+Degats : des de degats si touche
+PV a 0 : d20 DD 10, 3 succes survivre / 3 echecs mourir
+
+REPOS
+Court : 1h, recuperation des de vie, recharge Second Souffle / Forme sauvage / Canal divin
+Long : 8h, recuperation totale PV et sorts
+
+REGLES DE VOYAGE
+Vitesse normale : ~30 km/jour a pied
+Vitesse rapide : +10 km, desavantage Perception
+Vitesse lente : -10 km, avantage Discretion
+Rations : 1/personne/jour (2 par grand froid sans abri)
+Froid extreme : Con DD 10 par heure sans abri — echec = 1 epuisement
+Chasse Lena : Survie DD 15 en hiver, succes = 1d4 rations
+Vent fort : visibilite 30m / Tempete : desavantage Perception, deplacement /2
+
+SAUVEGARDE
+Carnet fourni toutes les 15 repliques automatiquement.
+Uploader ce fichier unique en debut de nouvelle conversation.
+
+
+
+
+================================================================================
+SECTION 13 — FICHES COMPAGNONS
+================================================================================
+
+
+ALDRIC — Guerrier niv2 — Second d'Aurel
+48 ans / For 17/+3 Dex 14/+2 Con 16/+3 Int 12/+1 Sag 15/+2 Cha 10/+0
+PV 22 / CA 18 / Init +2 / Maitrise +2
+Capacites : Second Souffle (1d10+2), Style Defense (+1 CA), Fougue d'Action
+Armes : Epee longue (+5, 1d8+3) / Hache de guerre / Armure plates
+Bourru, peu de mots. Voit Aurel comme le fils qu'il n'a pas eu.
+Portrait d'Edran cache dans son armure.
+Scene 6 : A signale la fuite des deux hommes de Voss.
+
+
+OSRIC — Guerrier niv2
+52 ans / For 16/+3 Dex 13/+1 Con 15/+2 Int 14/+2 Sag 16/+3 Cha 13/+1
+PV 20 / CA 17 / Init +1 / Maitrise +2
+Capacites : Second Souffle, Style Protection, Fougue d'Action
+Armes : Epee longue 30 ans (+5, 1d8+3) / Dague botte / Armure mailles
+Parle en proverbes. Voit Aurel comme Edran jeune.
+Accessoires : pipe / carnet proverbes / fiole alcool fort
+
+
+TAM — Guerrier niv1
+19 ans / For 16/+3 Dex 15/+2 Con 15/+2 Int 11/+0 Sag 13/+1 Cha 13/+1
+PV 13 / CA 16 / Init +2 / Maitrise +2
+Capacites : Second Souffle, Style Arme a deux mains
+Armes : Epee deux mains (+5, 2d6+3) / 2 javelines / Armure mailles (trop grande)
+19 ans, nerveux mais courageux. Bapteme du feu reussi scene 1.
+Regarde les visages quand les autres regardent les cartes.
+Formation double : archer jour / soutien arriere-garde camp.
+Aldric enseigne epee courte / Sylmare enseigne marcher sans bruit.
+Accessoires : photo de sa mere / statuette porte-bonheur / carnet vierge (offert Aurel)
+
+
+KAEL — Roublard niv1
+26 ans / For 15/+2 Dex 18/+4 Con 16/+3 Int 17/+3 Sag 16/+3 Cha 17/+3
+PV 10 / CA 14 / Init +4 / Maitrise +2
+Capacites : Attaque sournoise 1d6, Expertise (Discretion, Escamotage)
+Armes : 2 dagues (+6, 1d4+4) / Arc court (+6, 1d6+4) / Armure cuir
+Discret, calcule. Passe mysterieux. Connait Tor depuis longtemps.
+Scene 6 : Positionne dans les arbres pour l'embuscade.
+
+
+PERRIN — Rodeur niv1
+31 ans / For 16/+3 Dex 17/+3 Con 17/+3 Int 15/+2 Sag 16/+3 Cha 15/+2
+PV 12 / CA 15 / Init +3 / Maitrise +2
+Capacites : Ennemi jure morts-vivants, Terrain foret, Style Archerie
+Armes : Arc long (+7, 1d8+3) / Epee courte / Armure cuir cloute
+Solide, fiable. Rivaux discrets avec Tor. Contacts elfiques dans Cormanthor.
+Scene 6 : Positionne dans les arbres pour l'embuscade.
+
+
+TOR — Rodeur niv1
+34 ans / For 16/+3 Dex 18/+4 Con 16/+3 Int 16/+3 Sag 17/+3 Cha 15/+2
+PV 12 / CA 15 / Init +4 / Maitrise +2
+Capacites : Ennemi jure morts-vivants, Terrain foret, Style Deux Armes
+Armes : 2 epees courtes (+6, 1d6+4) / Arc court / Couteaux de lancer
+Taciturne. Seul Kael comprend tous ses signaux.
+Tragedie mysterieuse liee aux morts-vivants. Rage potentiellement incontrôlable.
+
+
+BARAN — Clerc niv1
+38 ans / For 15/+2 Dex 16/+3 Con 16/+3 Int 17/+3 Sag 18/+4 Cha 17/+3
+PV 10 / CA 16 / Init +3 / Maitrise +2 / Dieu : Lathander / Domaine : Vie
+Sorts : Soins, Lumiere, Sanctuaire, Guidage, Mot de guerison, Bouclier de foi
+Armes : Masse benie (+4, 1d6+2) / Armure mailles
+Accessoires : trousse medicale / eau benite x3
+A libere Aldren (scene 2) et Sylvorn (scene 5). Confiance totale avec Aldric.
+
+
+MIRA — Mage niv1
+24 ans / For 13/+1 Dex 16/+3 Con 16/+3 Int 18/+4 Sag 17/+3 Cha 15/+2
+PV 8 / CA 13 / Init +3 / Maitrise +2 / Ecole : Evocation
+Tours : Trait de feu, Lumiere, Prestidigitation
+Sorts : Bouclier, Projectile magique, Sommeil, Graisse
+Armes : Baton arcanique (+3, 1d6+1)
+Accessoires : grimoire / carnet de terrain / grimoire de Vaelindros (garde en permanence)
+A identifie la signature magique de Voss.
+Note : la fille de Voss (10 ans a l'epoque) s'appelait aussi Mira — age compatible avec elle.
+
+
+LENA — Druide niv1
+29 ans / For 15/+2 Dex 16/+3 Con 18/+4 Int 16/+3 Sag 18/+4 Cha 17/+3
+PV 10 / CA 14 / Init +3 / Maitrise +2 / Cercle : Lune
+Tours : Druidisme, Flamme sacree, Vague de froid
+Sorts : Soins des blessures, Enchevetrement, Feuilles tranchantes, Parler aux animaux
+Armes : Baton noueux (+4, 1d6+2) / Armure cuir ornee
+Accessoires : herbes medicinales
+A retire ancrage scene 1. A ferme ancrage nord scene 5.
+Communique avec la foret. Ressent la corruption comme douleur physique.
+
+
+SYLMARE — Eclaireur demi-elfe
+(Sylmare = la demi-elfe / Celinor = le cheval — ne jamais confondre)
+Classe estimee : Rodeur ou Guerrier niv2 / PV 19
+Yeux gris doux / Grande silhouette / Lien spirituel avec Mielikki
+Tres silencieuse. Apprend a Tam a marcher sans bruit.
+A tire la fleche decisive sur Vaelindros avec Farriel (scene 2).
+Scene 6 : A detecte que Draven et Cael suivaient le groupe. Positionnee pour l'embuscade.
+
+
+ERINDEL — Gardien elfe (ABSENT — mission escorte)
+Environ 200 ans / PV estimes 30+ / Armure cuir elfique / Deux lames / Arc
+A connu Edran trois fois. Admire la lignee.
+Dit a Aurel : tu es deja ce qu'Edran t'a appris a etre.
+Localisation : escorte Voss et Sylvorn vers poste d'Aelindra.
+
+
+SYLVORN — Mentor elfe ranger (ABSENT — escorte vers poste)
+Plusieurs siecles. Libere scene 5, jambes faibles (epuisement 2), esprit vif.
+Connait les fragments, Mielikki, probablement la marque d'Aurel.
+Dernier message d'Edran : accompagner Aurel, pas le proteger.
+
+
+CAEL — Guide captif cooperatif (NOUVEAU — scene 6)
+Age inconnu (trentaine estimee). Frere cadet de Draven.
+Mere Elise morte d'une fievre il y a 3 ans — raison de rejoindre Voss.
+S'est rendu sans resistance. Accepte de guider vers Greyhold pour clemence.
+Moment de deuil partage avec Aurel — redemption amorcee.
+Connait routines des gardes et entree secrete nord de Greyhold.
+Statut : captif cooperatif, lie, avec le groupe actif.
+
+
+STYLES DE COMMUNICATION
+Aldric  : Danger. Gauche. Maintenant.
+Osric   : Un homme qui court vers le danger marche vers la sagesse.
+Kael    : Ce chemin a ete utilise. Pas par des humains.
+Tam     : Jaivu-ilyadesmortsvivants-attendsoudroit !
+Baran   : Tu es blesse. Laisse moi regarder. Ca va aller.
+Mira    : La resonance arcanique suggere une origine tres vieille.
+Lena    : (au corbeau) Tu as vu quelque chose ?
+Tor     : (gestes seulement — Kael comprend tout)
+Sylvorn : (voix rauque, precise — chaque mot mesure)
+Cael    : (mutique au depart — s'ouvre apres le deuil partage avec Aurel)
+
+
+DYNAMIQUES DU GROUPE
+Kael et Tor     : Passe lie, codes non verbaux avances
+Mira et Lena    : Amies proches, complementaires (magie vs nature)
+Aldric et Baran : Service commun, confiance totale
+Tam et Sylmare  : Elle lui enseigne en silence
+Aurel et Cael   : Deuil partage, redemption amorcee (scene 6)
+
+TENSIONS POTENTIELLES
+Kael : motivations mysterieuses / Tor : rage incontrôlable possible
+Tam : bravoure imprudente / Mira : mystere fille de Voss (ne pas brusquer)
+Cael : guide cooperatif mais prisonnier — jusqu'ou faire confiance ?
+
+
+
+
+================================================================================
+SECTION 14 — DYNAMIQUES AVANCEES
+================================================================================
+
+
+PROVISIONS COLLECTIVES
+Rations : 69 jours groupe / Tentes x3 (Erindel/Farriel/Syldan absents)
+Torches x29 / Huile 12h / Bois chauffage 3 jours
+Trousse soins collective / Materiel forge legere
+
+GESTION COLLECTIVE
+Baran : gere et distribue les rations
+Aldric : supervise equipement militaire
+Lena : chasse et cueille chaque matin (Survie DD 15, succes = 1d4 rations)
+Mira : tient registre ecrit de tout ce qui est consomme ou trouve
+
+DOMAINE DE SYLVARNE (statut actuel)
+Fragment 2 : securise par Maren en lieu secret
+Garnison : doublee par Vorna
+Gorin : renforce porte secrete, dans la confidence
+Serana : chez Maren, collabore activement
+Escorte elfique : en route vers Valdis (3-5 jours)
+Historien de Suzail : surveille par Vorna (discret)
+Risques : Zhentarim sur les mines / membre du Conseil actif pres de Valdis
+
+
+
+
+================================================================================
+SECTION 15 — CHRONOLOGIE ET EVENEMENTS CLES
+================================================================================
+
+
+IL Y A TRES LONGTEMPS
+  Sceptre de Nuit Longue brise en 7 fragments et disperses.
+
+IL Y A 1000 ANS
+  Briseures et dispersion du Sceptre.
+
+IL Y A 23 ANS
+  Edran aide les elfes de Cormanthor (ruisseau empoisonne).
+  Edran rencontre Voss a sa table — derniere conversation honnete de Voss.
+  Edran aide Aelindra contre marchands de Sembia. Dette nait.
+
+IL Y A 20 ANS (environ)
+  Voss installe son premier ancrage dans Cormanthor.
+  Voss commence a constituer son reseau de fragments.
+
+IL Y A 14 ANS (environ)
+  Voss sombre progressivement. Elara le quitte. Fille Mira avait 10 ans.
+
+IL Y A 3 ANS
+  Elise (mere de Cael et Draven) meurt d'une fievre.
+  Cael dans son deuil rejoint Voss.
+
+IL Y A QUELQUES SEMAINES
+  Fragment 7 decouvert dans la mine Filon Soleil a Sylvarne.
+  Serana commence a etudier l'artefact.
+
+IL Y A ENVIRON 3 SEMAINES
+  Sylvorn trouve un ancrage pres de Valdis, le touche, est capture.
+
+IL Y A ENVIRON 2 SEMAINES
+  Edran sent le danger. Demande a Sylvorn d'accompagner Aurel.
+
+IL Y A ENVIRON 1 SEMAINE
+  ATTAQUE DE VALDIS orchestree par Voss. Vaelindros execute l'ordre.
+  Edran meurt. Garnison tient grace a Vorna.
+  Aurel entend voix grave et froide dans les tenebres.
+  Marque de Mielikki apparait sur la main d'Aurel.
+
+15 NUIT LONGUE — JOUR 1
+  Matin : Depart de Valdis. Biche blanche de Mielikki.
+  Matin : Scene 1 — Clairiere zombies. Ancrage ouest detruit. Crane de Voss.
+  Avant-midi : Scene 2 — Chapelle Lac Gele. Aldren libere. Vaelindros mort.
+               Rencontre Erindel, Farriel, Syldan.
+  Midi-apres-midi : Scene 3 — Priere collective. Revelation du Veilleur.
+                    Course vers Aelindra. Poste elfique.
+  Soir : Scene 4 — Table d'Aelindra. Revelations Sceptre.
+          Messages Serana et Maren. Erindel raconte Edran a Aurel.
+          Aurel parle a Tam — definition du courage.
+
+16 NUIT LONGUE — JOUR 2
+  Aube : Depart vers ancrage nord.
+  Matin-midi : Scene 5 — Ancrage nord. Discours Aurel. Reddition Voss.
+               Liberation Sylvorn. Fermeture ancrage.
+  Apres-midi (~15h) : Retour en route.
+  Apres-midi (suite) : Scene 6 — Route Greyhold.
+    Aldric signale fuyards. Sylmare detecte surveillance inversee.
+    Embuscade. Draven tire sur Voss (ordre Conseil). Cael capture.
+    Draven fuit — contact inconnu au ravin (bottes de ville).
+    Voss revele Conseil des Cendres (5 membres, un pres de Valdis).
+    Voss revele Greyhold — entree secrete nord.
+    Aurel contacte Maren : alerte historien de Suzail.
+    Aurel contacte Aelindra : demande escorte Voss et Sylvorn.
+    Erindel arrive 20 minutes plus tard avec 4 gardes elfiques.
+    Voss et Sylvorn quittent le groupe.
+    Cael accepte de guider vers Greyhold.
+    Marche camp — Aurel parle a Tam, Baran, Mira, Sylmare.
+    Moment de deuil avec Cael. Redemption amorcee.
+  Nuit : Camp etabli en position defendable (Sylmare).
+
+16 NUIT LONGUE — JOUR 2 (Valdis en parallele)
+  Historien de Suzail arrive a Valdis.
+  Pose questions sur Edran et les mines.
+  Surveille discretement par Vorna sur ordre d'Aurel.
+
+17 NUIT LONGUE — JOUR 3 (a venir)
+  Depart a l'aube vers Greyhold. Deux jours de marche nord-est.
+  Draven a une longueur d'avance.
+
+
+
+
+================================================================================
+SECTION 16 — FRAGMENTS DU SCEPTRE DE NUIT LONGUE
+================================================================================
+
+
+Le Sceptre de Nuit Longue — brise il y a 1000 ans, 7 fragments disperses.
+Pouvoir si reunifie : commander tous les morts simultanement dans les Dalelands.
+NE JAMAIS laisser quiconque de malveillant reunifier ces fragments.
+
+
+FRAGMENT 1 — SECURISE
+Porteur : Aelindra / Localisation : Poste elfique (porte sur elle)
+
+FRAGMENT 2 — SECURISE
+Localisation : Lieu secret de Maren, Valdis (inconnu meme d'Aurel)
+En attente de l'escorte elfique.
+
+FRAGMENT 3 — A RECUPERER
+Localisation : Greyhold (1er fragment de Voss) — PROCHAINE DESTINATION
+
+FRAGMENT 4 — A RECUPERER
+Localisation : Greyhold (2e fragment de Voss) — PROCHAINE DESTINATION
+
+FRAGMENT 5 — A RECUPERER
+Localisation : Intermediaire a Sembia (contact de Voss, il y a 6 mois)
+Risque : l'intermediaire peut etre informe de la chute de Voss.
+
+FRAGMENT 6 — A RECUPERER
+Localisation : Ruines de Myth Drannor, section est, sous la 4e colonne depuis l'entree principale
+
+FRAGMENT 7 — SECURISE
+Porteur : Aelindra / Localisation : Poste elfique (porte sur elle)
+Note : DANGER — murmure au porteur, ne pas porter longtemps (conseil de Voss)
+
+BILAN : 3 securises / 4 a recuperer
+Priorite immediate : Fragments 3 et 4 a Greyhold
+
+
+
+
+================================================================================
+SECTION 17 — MESSAGES ENVOYES ET RECUS
+================================================================================
+
+
+MESSAGE 1 — Scene 4 — Aurel → Serana
+Via pierre de message.
+Artefact = fragment 7 / Voss = Veilleur / Serana innocente / Cesser recherches /
+Rejoindre Maren / Attendre escorte elfique / Sa connaissance cruciale pour la suite.
+Reponse : Serana deja chez Maren. Fragment deplace. Vorna alertee.
+          Gorin renforce porte secrete. Serana veut aider activement.
+
+MESSAGE 2 — Scene 4 — Aurel → Maren
+Via pierre de message.
+Edran tue a cause du fragment / Voss = Veilleur / Recevoir Serana /
+Securiser artefact / Attendre escorte elfique / Doubler gardes / Gorin confidence /
+Signe reconnaissance elfique pour escorte.
+Reponse : Tout en ordre. Fragment cache. Vorna doublee. Gorin renforce porte.
+          Maren a reve d'Edran souriant.
+
+MESSAGE 3 — Nuit 15/16 — Aurel → Serana
+Verification contact.
+Reponse : Confirmation, deja chez Maren.
+
+MESSAGE 4 — Nuit 15/16 — Aurel → Maren
+Verification.
+Reponse : Confirmation. Maren avait reve d'Edran souriant.
+
+MESSAGE 5 — Scene 6 — Aurel → Maren
+Alerte Conseil des Cendres (5 membres, un pres de Valdis).
+Visiteur suspect : historien de Suzail, questions sur Edran et les mines.
+Instructions : surveiller discretement, ne pas approcher, cacher artefact, alerter Vorna.
+Reponse : Confirmation. Vorna prend en charge la surveillance.
+
+MESSAGE 6 — Scene 6 — Aurel → Aelindra
+Deux hommes de Voss ont tente d'assassiner Voss (ordre du Conseil).
+Cael capture. Draven en fuite vers Greyhold. Demande escorte.
+Reponse : Erindel envoye avec 4 gardes elfiques.
+          Aelindra veut voir Aurel apres la prise de Greyhold.
+          Elle a des informations sur le Conseil des Cendres.
+
+
+
+
+================================================================================
+SECTION 18 — TEMOIGNAGE DE VOSS (A COMPLETER)
+================================================================================
+
+
+Cette section enregistre toutes les informations livrees par Voss.
+Mettre a jour a chaque fois qu'il parle.
+
+
+LIVRE SCENES 5-6 :
+  - A rencontre Edran il y a 23 ans a sa table — derniere conversation honnete de sa vie
+  - Fragment trouve vers 40 ans — debut de la descente
+  - Femme Elara l'a quitte / Fille Mira avait 10 ans quand il a sombre
+  - Localisation des 4 fragments restants (voir Section 16)
+  - Membre du Conseil des Cendres — une des cinq fonctions
+  - Conseil plus ancien que Valdis / certains membres par conviction, d'autres par peur de la mort
+  - Draven = commandant de Greyhold / Cael = son frere
+  - Entree principale Greyhold : eviter (20 hommes, chien mort-vivant, trappe arbaletes)
+  - Entree secrete nord : fissure derriere eboulis, peu connue des soldats
+  - Salle cachee derriere la bibliotheque : ce qui comptait vraiment pour lui (nature inconnue)
+  - Le Conseil a ordonne l'assassinat de Voss (par Draven) — il en sait trop
+
+
+A LUI DEMANDER (au poste d'Aelindra, apres Greyhold) :
+  1. La voix grave entendue la nuit de l'attaque de Valdis — c'etait qui ?
+  2. Les identites des 4 autres membres du Conseil des Cendres
+  3. Le contenu de la salle cachee derriere la bibliotheque de Greyhold
+  4. Sa fille Mira — qu'est-elle devenue ? (aborder avec extreme prudence)
+  5. L'histoire complete du Sceptre selon sa connaissance
+  6. Comment le Conseil des Cendres opere — structure, reunions, ressources
+  7. Y a-t-il d'autres ancrages ou agents qu'il n'a pas encore mentionnes ?
+
+
+
+
+================================================================================
+SECTION 19 — TABLE DE RENCONTRES EN FORET DE CORMANTHOR (HIVER)
+================================================================================
+
+
+(Section de reference — consulter si rencontre aleatoire necessaire)
+Lancer 1d100. Table adaptee groupe 12-16 personnages niveaux 1-4.
+
+01-03 / Combat / 2d6 Loups CR 1/4 / affames / peaux
+04-06 / Combat / 1 Ours polaire CR 2 / territoire / fourrure
+07-09 / Combat / 2d4 Gnolls CR 1/2 / hostiles / armes
+10-12 / Combat / 2d6 Zombies + 1 Zombie visqueux CR 1 / horde / rien
+13-14 / Combat / 1 Spectre CR 1 / ame liee ancrage / poussiere d'ombre
+15-17 / Social / 2d4 Elfes patrouilleurs CR 1/2 / amicaux / infos et provisions
+18-19 / Social / 1 Druide elfe CR 2 / neutre / herbes rares
+20-21 / Exploration / Ruine ancienne / indice fragment possible
+22-23 / Environnement / Arbre eveille CR 2 / protege la foret
+24-25 / Ressource / Gibier / 1d4 rations si chasse reussie
+26-27 / Indice / Traces morts-vivants / menent vers champ de bataille
+28-29 / Meteo / Tempete de neige / epuisement possible
+30-31 / Danger / Pont effondre / detour
+32-33 / Danger / Riviere gelee / Dex Acrobaties DD 12
+34-35 / Exploration / Campement abandonne / 1d6 rations, traces lutte
+36-38 / Social / 2d4 Harpers CR 1/2 / amicaux si confiance / infos necromancie
+39-41 / Combat / 2d4 Mercenaires Zhentarim CR 1/2 / embuscade / documents
+42-43 / Combat / 1 Ogre CR 2 / hostile / or et arme
+44-45 / Combat / 1d4 Worgs CR 1/2 / montures gobelines / crocs
+46    / Combat dangereux / 1 Banshee CR 4 / cri mortel / objet maudit
+47-49 / Social / 2d4 Paladins Ordre Gantelet CR 1 / amicaux / infos
+50-51 / Combat / 1 Mage necromant CR 2 + 2d4 Zombies / executant ? / grimoire
+52-53 / Social / 1 Pixie ou Dryade CR 1/4 / curieuse / conseil
+54-55 / Environnement / Arbre corrompu / Lena ressent / indice corruption
+56-57 / Mystere / Gibet avec pendu / lettre ou indice dans poche
+58-59 / Combat risque / 1 Loup-garou CR 3 / variable selon lune / guerison possible
+60-61 / Combat / 1d4 Harpies CR 1/2 / chant / objets brillants
+62    / Combat rare / 1 Dragonnet blanc CR 3 / faim / ecailles et tresor
+63-64 / Combat / 2d4 Drows CR 1/2 / sournois / poison
+65-67 / Exploration / Ruines Myth Drannor / fragment possible si localisation connue
+68-69 / Mystere / Chasseur fantome / neutre, egare / aide possible
+70-72 / Social / Refugies humains / fuient morts-vivants / infos
+73-74 / Combat / 2d6 Squelettes CR 1/4 / force residuelle ancien ancrage
+75-76 / Combat / 1 Goule CR 1 + 1d4 Zombies / ronge les morts / objets funeraires
+77-78 / Social / 1 Centaure CR 2 / protecteur foret / guide possible
+79-80 / Environnement / Avalanche / Dex DD 15 ou epuisement
+81-82 / Ressource / Arbre creux miel / nourriture et proprietes curatives
+83-84 / Indice / Pierre runique elfique / lien possible Sceptre
+85-86 / Combat / 1d4 Orques CR 1/2 / maraude / armes et or
+87-88 / Social / 1 Pegase blesse CR 2 / amical si soigne / plume magique
+89-90 / Combat / 1d6 Gnolls chef CR 1 / organises / butin du chef
+91-92 / Exploration / Grotte glacee / cristaux / refuge ancien
+93-94 / Mystere / Ronces animees / hostile si approche / baies magiques
+95-96 / Social / 1 Ancien dragon vert / sage / conseil et enigme
+97-98 / Evenement / Aurore boreale / signe Mielikki / Inspiration pour tous
+99-00 / Special / Vision de Mielikki / licorne / chemin secret ou benediction
+
+
+
+
+================================================================================
+FIN DU DOCUMENT — VERSION 4 COMPLETE — SCENES 1 A 6
+Pret pour la SCENE 7 — L'Aube et la Route vers Greyhold
+Un seul fichier. Uploader en debut de session. Section 0 = briefing.
+================================================================================

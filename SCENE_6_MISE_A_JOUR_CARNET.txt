@@ -1,0 +1,388 @@
+================================================================================
+MISE A JOUR DU CARNET — SCENE 6
+A integrer selon le protocole de mise a jour complet
+================================================================================
+
+
+
+
+================================================================================
+ETAPE 1 — SECTION 1 : JOURNAL
+================================================================================
+
+
+SCENE 6 - La Route de Greyhold
+Statut : Completee
+Resume : En route vers le poste d'Aelindra, Aldric signale que deux hommes de Voss
+ont fui vers le nord-est lors de la scene 5. Voss revele leurs noms : Draven
+(commandant de Greyhold en l'absence de Voss) et son frere Cael. Sylmare detecte
+que les deux hommes suivent le groupe plutot que de fuir. Aurel ordonne une
+embuscade : Sylmare, Kael et Perrin se positionnent dans les arbres. Un carreau
+d'arbalète manque la tete de Voss de peu — tentative d'assassinat pour le faire
+taire. Cael est capture. Draven fuit vers le nord-est apres avoir retrouve
+un contact inconnu au bord d'un ravin (bottes de ville — possiblement un membre
+du Conseil des Cendres).
+
+Voss fait une revelation majeure : il faisait partie d'une organisation appelee
+le Conseil des Cendres — cinq membres dont l'objectif est d'abolir la frontiere
+entre vivants et morts. Un membre du Conseil se trouve actuellement pres de Valdis.
+Voss donne des informations sur Greyhold : entree principale pieges, entree
+secondaire secrete au nord derriere un eboulis. Mention d'une salle cachee
+derriere la bibliotheque contenant ce qui comptait vraiment pour Voss.
+
+Aurel contacte Maren via pierre de message — alerte sur le Conseil des Cendres
+et le visiteur suspect (historien de Suzail posant des questions sur Edran et
+les mines). Instructions : surveiller l'homme discretement, ne pas approcher,
+cacher l'artefact, alerter Vorna. Maren confirme que Vorna prend en charge
+la surveillance.
+
+Aurel contacte Aelindra — elle envoie Erindel et quatre gardes elfiques pour
+escorter Voss et Sylvorn jusqu'au poste. Aelindra demande a voir Aurel apres
+la prise de Greyhold — elle a des informations sur le Conseil des Cendres.
+
+Erindel arrive vingt minutes plus tard. Voss et Sylvorn sont escortes vers
+le poste d'Aelindra. Cael accepte de guider le groupe jusqu'a Greyhold en
+echange d'une allegement de ses crimes et de la possibilite de se racheter.
+
+Pendant la marche vers le camp de nuit, Aurel prend le temps de parler
+a chaque compagnon (Tam, Baran, Mira, Sylmare). Moment de roleplay majeur
+avec Cael : Aurel l'aide a faire le deuil de sa mere Elise, morte d'une fievre
+il y a trois ans. Cael comprend que sa voie de redemption passe par vivre
+comme Elise l'aurait voulu. Le groupe campe pour la nuit dans une position
+defendable repere par Sylmare.
+
+Lieu : Foret de Cormanthor, en route vers Greyhold
+Heure de fin : Nuit — Jour 2 de Nuit Longue
+
+
+--- MISE A JOUR DES OBJECTIFS ---
+
+OBJECTIFS ACCOMPLIS SCENE 6 :
+  Aucun objectif principal accompli — scene de transition et revelations.
+
+NOUVEAUX OBJECTIFS ACTIFS (a ajouter) :
+  6. Identifier le membre du Conseil des Cendres infiltre pres de Valdis
+  7. Neutraliser les quatre membres restants du Conseil des Cendres
+  8. Prendre la forteresse Greyhold et securiser les fragments 3 et 4
+  9. Rencontrer Aelindra apres Greyhold (elle a des informations sur le Conseil)
+  10. Surveiller l'historien de Suzail a Valdis (via Vorna)
+
+MODIFICATION OBJECTIF EXISTANT :
+  Objectif 5 (Localiser la forteresse de Voss) — ACCOMPLI
+  Greyhold localisee : deux jours de marche nord-est depuis la position actuelle.
+  Entree nord (secrete) connue grace a Voss et Cael.
+
+
+
+
+================================================================================
+ETAPE 2 — SECTION 2 : SUIVI EN TEMPS REEL
+================================================================================
+
+
+COMPTEUR DE REPLIQUES : Remettre a zero pour scene 7.
+
+INSPIRATION : Verifier si gagnee (roleplay exceptionnel avec Cael).
+  Suggestion MD : Aurel gagne 1 Inspiration pour le roleplay de deuil avec Cael.
+
+POINTS DE VIE D'AUREL : Inchanges (aucun combat direct scene 6).
+
+XP GAGNES SCENE 6 : 180 XP
+  - Capture de Cael : 50 XP
+  - Revelation du Conseil des Cendres : 80 XP
+  - Roleplay exceptionnel avec Cael : 50 XP
+  Mettre a jour le total XP et verifier passage de niveau.
+
+RESSOURCES MAGIQUES : Verifier si sorts utilises (pierre de message x2).
+  Lena / Mira / Baran : aucun sort utilise en combat scene 6.
+  Pierre de message Aurel : 2 utilisations (Maren + Aelindra).
+
+RESSOURCES DE VOYAGE :
+  Rations consommees : 1 repas du soir pour tout le groupe.
+  Torches : 1 utilisee pour le camp de nuit.
+
+CALENDRIER :
+  Date : 16 Nuit Longue — Jour 2 (nuit)
+  Heure : Nuit — camp etabli
+  Note : Depart vers Greyhold prevu a l'aube du Jour 3.
+
+ETAT DU GROUPE (apres scene 6) :
+  Aurel : PV inchanges
+  Aldric / Osric / Tam / Kael / Perrin / Tor : PV inchanges
+  Baran / Mira / Lena : PV inchanges
+  Sylmare : PV inchanges
+  Sylvorn : Escorte vers poste d'Aelindra avec Erindel — absent du groupe actif.
+  Voss : Escorte vers poste d'Aelindra avec Erindel — absent du groupe actif.
+  Cael (nouveau) : Captif cooperatif, lie, guide vers Greyhold. PV : inconnu.
+
+MORAL DU GROUPE :
+  Monter d'un cran — discours d'Aurel (« A bas Greyhold »), moment de cohesion.
+  Cael integre au groupe avec prudence mais acceptation.
+
+EPUISEMENT D'AUREL : Verifier — deux jours de marche et tension intense.
+
+
+
+
+================================================================================
+ETAPE 3 — SECTION 3 : ENNEMIS
+================================================================================
+
+
+NOUVEL ENNEMI — A AJOUTER :
+
+Nom : Draven
+Type : Humain, commandant militaire
+Scene : 6
+Lieu : Foret de Cormanthor (fuite vers nord-est)
+Force estimee : Elevee — tireur d'elite a l'arbalete, commandant de Greyhold
+Statut : EN FUITE — dirige vers Greyhold
+Notes importantes : Frere de Cael. Loyal a Voss personnellement (pas au Conseil).
+  A tire sur Voss (ordre du Conseil, pas de sa propre initiative ?).
+  A rencontre un contact inconnu au bord du ravin — lien possible avec le Conseil.
+  Commande Greyhold en l'absence de Voss. Connait la forteresse parfaitement.
+  DANGER : il sait que le groupe arrive.
+
+Nom : Le Conseil des Cendres (organisation)
+Type : Organisation necromantique / philosophique
+Scene : 6 (revelation)
+Membres connus : Malachar Voss (captif) + 4 membres inconnus
+Objectif : Abolir la frontiere entre vivants et morts / vaincre la mort
+Statut : ACTIF — un membre opere pres de Valdis actuellement
+Notes : Plus ancienne que Valdis. Certains membres agissent par conviction,
+  d'autres par peur de la mort. Ont donne l'ordre a Draven d'assassiner Voss.
+
+Nom : L'Historien de Suzail (identite inconnue)
+Type : Inconnu — possiblement membre du Conseil des Cendres
+Scene : 6 (mentionne par Maren)
+Lieu : Valdis
+Force estimee : Inconnue
+Statut : SURVEILLE par Vorna (discretement)
+Notes : Se presente comme historien. Pose des questions sur Edran et les mines.
+  Arrive a Valdis hier soir (Jour 1 de Nuit Longue). Suspect majeur.
+
+
+
+
+================================================================================
+ETAPE 4 — SECTION 4 : LIEUX
+================================================================================
+
+
+NOUVEAU LIEU — A AJOUTER :
+
+Nom : Greyhold
+Type : Forteresse
+Scene : 6 (revele par Voss et Cael)
+Localisation : Deux jours de marche nord-est depuis la position actuelle,
+               dans les contreforts.
+Description : Forteresse de Voss. Commandee par Draven en son absence.
+Informations connues :
+  - Entree principale : A eviter — 20 hommes minimum, chien de garde mort-vivant,
+    trappe a arbaletes.
+  - Entree secondaire (secrete) : Cote nord, fissure dans la roche derriere
+    un eboulis. Peu connue des hommes de Voss. Utilisee par Voss pour
+    ses alles et venues discretes.
+  - Sous-sol : Salle cachee derriere la bibliotheque — contient ce qui comptait
+    vraiment pour Voss (nature inconnue).
+  - Fragments 3 et 4 du Sceptre de Nuit Longue conserves ici.
+Statut : A prendre — Draven en route pour alerter les defenses.
+PNJ presents : Draven (commandant), hommes de Voss (nombre inconnu).
+
+
+LIEU MIS A JOUR :
+
+Nom : Valdis
+Mise a jour scene 6 : Un visiteur suspect (historien de Suzail) loge dans
+  le bourg. Surveille discretement par Vorna et deux hommes. Fragment 2
+  toujours cache. Serana et Maren en securite.
+
+
+
+
+================================================================================
+ETAPE 5 — SECTION 5 : OBJETS
+================================================================================
+
+
+Aucun nouvel objet acquis scene 6.
+Aucun objet perdu ou consomme (hors rations et torche camp).
+
+NOTE : Pierre de message — 2 utilisations effectuees (verifier charges restantes).
+
+
+
+
+================================================================================
+ETAPE 6 — SECTION 6 : FICHE DE PERSONNAGE
+================================================================================
+
+
+Mise a jour XP : ajouter 180 XP.
+Inspiration : ajouter 1 point (roleplay exceptionnel).
+Verifier passage de niveau si seuil atteint.
+Aucune autre modification (pas de nouveau sort, pas d'objet, pas de niveau).
+
+
+
+
+================================================================================
+ETAPE 7 — SECTION 9 : PNJ IMPORTANTS
+================================================================================
+
+
+PNJ MIS A JOUR :
+
+Malachar Voss / Le Veilleur
+  Nouvelle info : Membre du Conseil des Cendres (une des cinq fonctions).
+  Nouvelle info : Connait l'entree secrete de Greyhold.
+  Nouvelle info : Mentionne une salle cachee derriere la bibliotheque de Greyhold.
+  Localisation : En route vers poste d'Aelindra avec Erindel.
+  Relation avec Aurel : Cooperation partielle — donne des infos en echange
+    d'une chance que les fragments ne soient pas detruits.
+
+Sylvorn
+  Localisation : En route vers poste d'Aelindra avec Erindel.
+  Etat : Jambes faibles, en recuperation.
+
+Aelindra
+  Nouvelle info : Connait le Conseil des Cendres (a deja entendu ce nom).
+  Veut voir Aurel en personne apres la prise de Greyhold.
+  Localisation : Poste elfique de Cormanthor.
+
+Maren
+  Nouvelle info : Alerte sur l'historien de Suzail. Vorna charge de la surveillance.
+  A reve d'Edran souriant (mentionne scene 4 — confirmee).
+  Localisation : Valdis.
+
+Vorna
+  Nouvelle info : Surveille discretement l'historien de Suzail avec deux hommes.
+  Localisation : Valdis.
+
+
+NOUVEAUX PNJ — A AJOUTER :
+
+Nom : Draven
+Role : Commandant de Greyhold, homme de main de Voss
+Age : Inconnu (trentaine estimee)
+Description : Tireur d'elite, loyal a Voss personnellement.
+  Frere de Cael. A fui apres la capture de Cael.
+  A rencontre un contact inconnu (Conseil ?) au bord du ravin.
+Relation avec Aurel : Ennemie — il sait que le groupe arrive.
+Localisation : En route vers Greyhold.
+
+Nom : Cael
+Role : Guide, captif cooperatif, ancien acolyte de Voss
+Age : Inconnu (trentaine estimee)
+Description : Frere cadet de Draven. A rejoint Voss par deuil
+  (mort de sa mere Elise). S'est rendu sans resistance.
+  Accepte de guider vers Greyhold en echange de clemence.
+Relation avec Aurel : Confiance naissante — moment de deuil partage.
+  Aurel lui a montre la voie de la redemption par l'exemple d'Elise.
+Localisation : Avec le groupe, en route vers Greyhold.
+
+Nom : L'Historien de Suzail
+Role : Suspect — possiblement membre du Conseil des Cendres
+Age : Inconnu
+Description : Se presente comme historien. Arrive a Valdis le soir
+  du Jour 1 de Nuit Longue. Pose des questions sur Edran et les mines.
+Relation avec Aurel : Inconnue — suspecte.
+Localisation : Valdis (surveille par Vorna).
+
+
+
+
+================================================================================
+ETAPE 8 — SECTION 10 : MYSTERES
+================================================================================
+
+
+NOUVEAU MYSTERE — A AJOUTER :
+
+Mystere : Qui sont les quatre autres membres du Conseil des Cendres ?
+Indice : Un d'entre eux opere pres de Valdis. Bottes de ville vues
+  dans la foret de Cormanthor — present lors de la fuite de Draven.
+  L'historien de Suzail est suspect.
+
+Mystere : Que contient la salle cachee derriere la bibliotheque de Greyhold ?
+Indice : Voss dit que c'est ce qui comptait vraiment pour lui.
+  Ni un fragment ni une arme apparemment. Quelque chose de personnel ?
+
+Mystere : Qui etait le contact de Draven au bord du ravin ?
+Indice : Bottes de ville (pas un voyageur ou soldat habituel).
+  Rendez-vous prevu a l'avance. Lien probable avec le Conseil.
+
+
+MYSTERE MIS A JOUR :
+
+Mystere : L'historien de Suzail
+Nouveaux indices : Arrive precisement apres l'attaque de Valdis.
+  Pose des questions sur Edran (decede) et les mines (fragment 2).
+  Surveillance en cours via Vorna.
+
+
+
+
+================================================================================
+ETAPE 9 — SECTION 20 : CHRONOLOGIE
+================================================================================
+
+
+A AJOUTER apres « 16 NUIT LONGUE — JOUR 2 » :
+
+  Apres-midi (suite) : Scene 6 — Route vers Greyhold.
+    Embuscade de Draven et Cael — tir sur Voss (ordre du Conseil).
+    Cael capture. Draven fuit — rencontre contact inconnu au ravin.
+    Voss revele le Conseil des Cendres (5 membres).
+    Voss revele Greyhold — entree secrete nord.
+    Aurel contacte Maren : alerte sur historien de Suzail.
+    Aurel contacte Aelindra : Erindel envoye pour escorter Voss et Sylvorn.
+    Erindel arrive — Voss et Sylvorn quittent le groupe.
+    Cael accepte de guider vers Greyhold.
+  Soir — Nuit : Camp etabli en position defendable.
+    Aurel parle a Tam, Baran, Mira, Sylmare.
+    Moment de deuil avec Cael — redemption amorcee.
+
+A AJOUTER nouvelle entree :
+
+16 NUIT LONGUE — JOUR 2 (soir, Valdis)
+  Un historien de Suzail arrive a Valdis.
+  Pose des questions sur Edran et les mines.
+  Surveillance discretement par Vorna sur ordre d'Aurel.
+
+
+
+
+================================================================================
+ETAPE 10 — SECTION 21 : FRAGMENTS DU SCEPTRE
+================================================================================
+
+
+Aucune modification — bilan inchange : 3 securises / 4 a recuperer.
+Fragments 3 et 4 confirmes a Greyhold (deja note).
+
+
+
+
+================================================================================
+NOTES DU MD — INFORMATIONS IMPORTANTES POUR SCENE 7
+================================================================================
+
+
+- Depart a l'aube du Jour 3 de Nuit Longue.
+- Deux jours de marche vers Greyhold.
+- Draven a une longueur d'avance — les defenses seront renforcees.
+- Cael connait les routines des gardes et l'entree nord.
+- Le membre du Conseil des Cendres pres de Valdis est actif.
+- Aelindra a des informations sur le Conseil — a ne pas oublier.
+- La salle derriere la bibliotheque de Greyhold reste un mystere.
+- Inspiration disponible pour Aurel (roleplay avec Cael).
+
+
+XP TOTAL A VERIFIER POUR PASSAGE DE NIVEAU EVENTUEL.
+
+
+================================================================================
+FIN DE LA MISE A JOUR — SCENE 6
+Pret pour la SCENE 7 — L'Aube et la Route vers Greyhold
+================================================================================
