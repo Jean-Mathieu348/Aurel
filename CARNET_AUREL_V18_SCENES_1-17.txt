@@ -1,0 +1,2045 @@
+================================================================================
+CARNET DE CAMPAGNE - AUREL - PALADIN DES ANCIENS
+Donjons et Dragons 5e edition - Les Royaumes Oublies - Dalelands
+Version 18 — Scenes 1 a 17 — XP rigoureux + bonus roleplay — NIVEAU 5
+Enrichi V9  : fiches compagnons + domaine Sylvarne + dynamiques + nuit 15/16 + citations
+Enrichi V10 : lignee Edran complete + Edran/Sembia + Sylvorn fiche + formation Voss/Sylvorn
+              + Tam double formation + Mira/signature Voss + table rencontres enrichie
+Enrichi V11 : Scene 10 complete + interrogatoires x3 + revelations Aerindel + chambre forge
+              + equipes depart + nouvelles infos Vorn/Delvar/Orne/Peldan's Helm
+Enrichi V12 : Scene 11 complete + Harven Dalt + Cador/Melle/Ren + biche blanche + pierre runique
+              + Pierreblanche + promesse Serana + discours de foi + route Tilverton
+Enrichi V13 : Scene 12 complete + Tilverton/Maret Ashveil + poste abandonne + Edmar/Bren
+              + entree Suzail Petite Grise + Agna + lettre Dawnmantle + priere pour la justice
+              + contacts Maret + rouleau Edmar + Ren/theologie + plan demain matin
+Enrichi V14 : Scene 13 complete + Dawnmantle alliance confirmee + magistrat Selene Arath identifiee
+              + 7 noms compromis Garde Pourpre (3 communs Maret/Dawnmantle) + capitaine palais DANGER
+              + securite Aerindel a regler + mort d'Edran racontee + "vous faites les choses dans le bon ordre"
+Enrichi V15 : Scene 14 complete + NIVEAU 4 ATTEINT + Guerre Sainte active + Vorn/Orne captures
+              + 43 porteurs silencieux identifies + enveloppe cire noire chez Dawnmantle
+              + Aerindel/Harven/Lira/mere en route Valdis + Tor/Cador/Vorn/Orne vers Greyhold
+              + messages pierre x4 + Arath ce soir + TOUS PERSONNAGES MIS A NIVEAU 4
+Enrichi V16 : Scene 15 complete + Cassian Morn neutralise sans violence + sacoche 30 ans secrets
+              + Arath : 22 noms reconnus + 4 magistrats + Aldric Vane Conseil de Guerre
+              + Morn cooperatif + redemption offerte + plan arrestations 48h confirme
+              + messages pierre x4 (nuit sc.15) + Voss : voix grave = Cassian Morn RESOLU
+Enrichi V18 : Scene 17 complete + Fragment 6 localise (Delvar — gardien de pacte)
+              + Harpers alliance formelle (Vareth) + Fragment 5 sécurisé (8 jours)
+              + NIVEAU 5 ATTEINT + Extra Attaque + Dissipation de la magie
+              + Thessaly contact permanent + gardien Myth Drannor = convaincu pas tue
+Enrichi V17 : Scene 16 complete + CONSEIL DES CENDRES COMPLET (6/6 arretes)
+              + Vane arreste sans violence + 4 magistrats compromis arretes
+              + Garde Pourpre corrompue (3 noms) arretes + Delvar arreste Essembra
+              + Thessaly (Harper) — nouvelle alliee — Osric repond d'elle
+              + REVELATION : Aurel = Paladin de Mielikki (confirme)
+              + Apparition Mielikki (vieille femme) — "tu as mis du temps"
+              + patrouille elfique Cormanthor — reconnait Aurel via Aelindra
+              + Delvar : sixieme fragment — sait ou il est
+              + Harpers : reunion formelle demandee — Fragment 5 / Pelior Dast
+================================================================================
+
+
+
+
+================================================================================
+COMMENT UTILISER CE CARNET — LIRE UNE FOIS, PUIS IGNORER
+================================================================================
+
+
+CE DOCUMENT EST CONCU POUR ETRE UPLOADE EN DEBUT DE CHAQUE SESSION DE JEU.
+Il est volontairement long — c'est normal. Claude sait comment le lire.
+
+
+POUR LE JOUEUR :
+  1. A la fin de chaque scene, demander a Claude de generer le bloc de mise a jour.
+  2. Appliquer le bloc selon le protocole (Section META-A).
+  3. Telecharger le fichier mis a jour et remplacer l'ancienne version.
+  4. Au debut de la prochaine session : uploader ce fichier unique.
+
+
+POUR CLAUDE :
+  Lire d'abord la SECTION 0 — elle contient tout ce qu'il faut pour commencer.
+  En cas de contradiction entre Section 0 et une autre section :
+  la Section 0 est toujours la plus recente — elle a priorite.
+
+
+================================================================================
+SECTION 0 — BRIEFING DE SESSION (LIRE EN PREMIER)
+================================================================================
+
+
+Mis a jour apres : Scene 17 — Suzail — Delvar interroge — Harpers rencontres — niveau 5
+Date de jeu : 22 Nuit Longue — Matin
+Prochaine scene : Scene 18 — Suzail — temoignages formels / messages pierre / depart vers Ordulin ou Myth Drannor
+
+
+--- XP ET NIVEAU ACTUELS ---
+
+
+XP base (combats + roleplay + objectifs scenes 1-9) : 1 241 XP
+Bonus roleplay exceptionnel retroactif                :  +510 XP
+Scene 10 (interrogatoires + Aerindel + conseil)       :  +190 XP
+Scene 11 (route + rencontres + foi)                   :   +67 XP (groupe)
+Bonus roleplay exceptionnel scene 11 (Aurel seul)     :  +180 XP
+Scene 12 (Tilverton + poste + Suzail)                 :  +120 XP (groupe)
+Bonus roleplay exceptionnel scene 12 (Aurel seul)     :  +130 XP
+Scene 13 (Dawnmantle — roleplay + objectifs)          :  +120 XP (groupe)
+Bonus roleplay exceptionnel scene 13 (Aurel seul)     :  +130 XP
+Scene 14 — objectifs groupe                           :  +300 XP (Vorn neutralise)
+                                                      :  +200 XP (Orne neutralise)
+                                                      :  +400 XP (43 porteurs silencieux)
+                                                      :  +100 XP (departs organises)
+Scene 14 — roleplay groupe                            :   +80 XP
+Bonus roleplay exceptionnel scene 14 (Aurel seul)     :  +260 XP
+Scene 15 — objectifs groupe                           :  +200 XP (Morn neutralise sans violence)
+                                                      :  +150 XP (sacoche 30 ans de preuves recuperee)
+                                                      :  +100 XP (Arath : plan 48h confirme)
+Scene 15 — roleplay groupe                            :   +80 XP
+Bonus roleplay exceptionnel scene 15 (Aurel seul)     :  +180 XP
+Scene 16 — objectifs groupe                           :  +300 XP (Vane arreste sans violence)
+                                                      :  +200 XP (4 magistrats arretes)
+                                                      :  +150 XP (Garde Pourpre 3 noms arretes)
+                                                      :  +400 XP (Delvar arreste — Conseil complet)
+Scene 16 — roleplay groupe                            :   +80 XP
+Bonus roleplay exceptionnel scene 16 (Aurel seul)     :  +300 XP
+Scene 17 — objectifs groupe                           :  +150 XP (Fragment 6 localise via Delvar)
+                                                      :  +200 XP (Harpers alliance + Fragment 5 securise)
+Scene 17 — roleplay groupe                            :   +60 XP
+Bonus roleplay exceptionnel scene 17 (Aurel seul)     :   +80 XP
+XP TOTAL CONFIRME                                     : 6 578 XP
+
+Seuils officiels D&D 5e :
+  Niveau 2 :   300 XP  (atteint apres scene 2)
+  Niveau 3 :   900 XP  (atteint apres scene 7)
+  Niveau 4 :  2 700 XP (atteint scene 14)
+  Niveau 5 :  6 500 XP (ATTEINT scene 17)
+  Niveau 6 : 14 000 XP (manque 7 422 XP)
+
+TOUS LES PERSONNAGES SONT AU NIVEAU 5.
+NIVEAU 5 ATTEINT — Extra Attaque (2 attaques/action) — Sorts niv3 — PV 51
+
+
+--- SITUATION ACTUELLE ---
+
+
+Suzail — maison Agna — matin du 22 Nuit Longue.
+Aurel + Aldric + Lena + Kael + groupe Agna : base sure.
+Delvar : remis a Arath ce matin — temoignage formel a organiser.
+Harpers : alliance confirmee — Vareth / Thessaly contact permanent.
+Fragment 5 : Harpers bloquent transfert Pelior Dast — 8 jours max.
+Fragment 6 : localise via Delvar — guilde des metaux Myth Drannor — gardien de pacte.
+NIVEAU 5 ATTEINT — Extra Attaque active.
+
+
+EVENEMENTS CRITIQUES SCENE 15 :
+  Nuit : messages pierre x4 (Mauren/Osric/Tam/Aelindra) — voix grave = Cassian Morn RESOLU
+  Arath arrive seule — ruelle des Tanneurs — signal convenu
+  Enveloppe ouverte : 22 noms reconnus / 4 magistrats ressort Arath / Aldric Vane Conseil Guerre
+  "Quarante-huit heures" — plan arrestations confirme
+  Aurel et Aldric sortent dans la nuit — rue des Orfevres — maison soeur Arath
+  Cassian Morn identifie comme voix grave (source Voss via pierre)
+  Arath avertie immediatement — plan ajuste : Morn neutralise AVANT les autres
+  Aube 21 : entrepot rue des Enlumineurs — Morn en fuite — rattrape
+  Sacoche remise volontairement — "je ne veux plus la porter"
+  "Votre deesse — elle accueille les laches repentis ?" — redemption offerte
+  3 hommes manteaux sombres : neutralises par Aldric (entaille bras gauche — leger)
+  Morn arrete par Arath — sacoche : 30 ans de comptabilite de lachete
+  Accomplissement silencieux — pain chaud rue des Orfevres — Agna paie
+
+
+--- CONSEIL DES CENDRES ---
+
+
+1. AERINDEL SORN — EN ROUTE VALDIS — escorte Harven — temoignage complet
+2. BENEDAR LOCHE — ARRETE Valdis (confirme sc.12)
+3. CAELIS VORN — ARRETE — en route Greyhold — cooperatif — documents remis
+4. SHAN DELVAR — ARRETE Essembra — cooperatif — sac documents — Fragment 6
+5. DRAVEN — ARRETE Greyhold — cooperatif — carte cache Veilleurs
+6. CASSIAN MORN — ARRETE Suzail — cooperatif — sacoche 30 ans preuves
+BONUS : ALDRIC VANE — ARRETE Suzail — cooperatif — Conseil de Guerre
+BONUS : 4 MAGISTRATS COMPROMIS — ARRETES Suzail
+BONUS : GARDE POURPRE CORROMPUE (3 noms) — ARRETES Suzail
+
+
+--- NOUVEAUX ELEMENTS SCENE 15 ---
+
+
+CASSIAN MORN
+  ~60 ans / petit et voute / sacoche de cuir permanente / voix grave
+  Archiviste royal — garde la memoire ecrite de Cormyr depuis 30 ans
+  Ami de Voss — "mon seul ami, je croyais" (Voss)
+  Voix grave de la nuit de Valdis — MYSTERE RESOLU
+  "Je n'avais pas peur d'une ideologie. Juste peur."
+  A remis la sacoche de lui-meme — "je ne veux plus la porter"
+  Sacoche : 30 ans de documents supprimes, noms, dates, paiements recus
+  Arrete par Arath — cooperatif — redemption amorcee
+  Acces archives royales : NEUTRALISE avant qu'il puisse faire disparaitre les preuves
+
+ALDRIC VANE
+  Commandant troisieme legion — membre Conseil de Guerre de Cormyr
+  Compromis — identifie par Arath dans enveloppe cire noire
+  "Je le connais depuis vingt ans" — Dawnmantle
+  Cible prioritaire arrestation 48h
+
+
+--- NOUVEAUX ELEMENTS SCENE 17 ---
+
+
+FRAGMENT 6 — LOCALISE
+  Guilde des metaux — quartier des forgerons — ruines Myth Drannor
+  PAS la 4e colonne section est — erreur du Conseil / Aerindel ne savait pas
+  Source : Draven ivre → Delvar → confirme sc.17
+  GARDIEN DE PACTE — tres ancien — ne peut pas etre tue — peut etre convaincu
+  Par quelqu'un qu'il reconnait — Vareth regarde la marque d'Aurel
+
+HARPERS — ALLIANCE CONFIRMEE
+  Vareth : chef local / cinquantaine / cheveux gris / regard direct
+  Deux agents perdus a Ashfen / un a Ordulin l'annee derniere
+  Fragment 5 : transfert Pelior Dast bloque — 8 jours — remis a Aurel (pas aux Harpers)
+  Vareth : "Notre role c'est de nous assurer que les bonnes personnes y arrivent."
+  Thessaly : contact permanent confirme
+
+DELVAR — TEMOIGNAGE FORMEL
+  Reponse sur les fragments : "Detruisez-les. Ce sont des dents dans une machoire morte."
+  Ashfen : "J'aurais pu prevenir. Je ne l'ai pas fait."
+  Remis a Arath ce matin — temoignage formel a organiser
+  Connait 11+ noms porteurs silencieux additionnels (sac documents)
+
+NIVEAU 5 — AUREL
+  PV : 51/51 / Extra Attaque (2 attaques/action)
+  Sorts niv3 : Croissance vegetale / Vent de tempete / Dissipation de la magie
+  Emplacements : niv1 4/4 / niv2 3/3 / niv3 2/2
+  Imposition des mains : 25/25 PV
+
+
+ALDRIC VANE — ARRETE
+  Conseil de Guerre de Cormyr — arreste sans violence au Palais de la Guerre
+  A ecoute Aurel jusqu'au bout — "un meilleur Aldric Vane"
+  Cooperatif — fatigue de porter le mensonge
+  "J'espere que cette statue ressemble a quelqu'un que j'ai connu il y a longtemps"
+  Redemption amorcee — travail de temoignage a venir
+
+BRENNAN SOL — ALLIE CONFIRME
+  Magistrat 70 ans — propre — signe les mandats en regardant Aurel dans les yeux
+  Ami de Pelran Vauth (4e magistrat) — l'a livre lui-meme
+  "Lathander ou Mielikki — peu importe. Dites-leur merci."
+  Contact sur — peut signer mandats futurs si necessaire
+
+PELRAN VAUTH — 4e MAGISTRAT — ARRETE
+  Ami de Sol depuis 40 ans — etait cache chez lui
+  S'est habille correctement avant d'etre arrete
+  "J'aurais du etre pret il y a vingt ans"
+  Connaissait 11 des 43 noms — cooperatif
+
+THESSALY — HARPER — NOUVELLE ALLIEE
+  Quarantaine / vetements sombres / arc dans le dos
+  Surveillait le groupe depuis la nuit — comptait les arrestations
+  Osric repond d'elle — fiable confirmee
+  A guide le groupe vers Delvar a Essembra
+  Contact direct avec les Harpers — peut organiser reunion
+  "Je comprends maintenant pourquoi Osric repond de toi"
+
+SHAN DELVAR — ARRETE ESSEMBRA
+  Maison pres marche aux grains — chevaux prets port Est (fuite prevue)
+  Attendait — n'a pas fui quand Mielikki est apparue
+  "J'ai arrete d'avoir envie de fuir"
+  Sac de documents remis volontairement — noms/dates/lieux inconnus des autres
+  REVELATION : sait ou est le Fragment 6
+  "Je les donne volontairement. Pas pour negocier ma peine. Juste parce que c'est juste."
+
+APPARITION DE MIELIKKI — CONFIRMEE
+  Vieille femme / yeux couleur foret hiver / mains comme racines
+  Apparue dans maison Delvar avant Aurel — l'a empeche de fuir
+  "Tu as mis du temps" — dit a Aurel
+  Pose deux doigts sur avant-bras d'Aurel — "Les anciens te reconnaissent. Continue."
+  Thessaly confirme : "Mielikki"
+
+REVELATION IDENTITE DIVINE — AUREL
+  Aurel = Paladin de Mielikki (confirme sc.16)
+  Lathander = formation initiale / Mielikki = choix veritable
+  Signes retroactifs confirmes : chouette Valdis / biche blanche route Tilverton
+                                  / elfe Cormanthor / Mauren et la chouette
+  Patrouille elfique Cormanthor : reconnait Aurel via Aelindra — laisse passer
+  Lena : "Mielikki ne t'a pas attendu que tu la choisisses. Elle t'a choisi d'abord."
+
+FRAGMENT 6 — PISTE OUVERTE
+  Delvar sait ou est le Fragment 6
+  Information non encore obtenue — a interroger lors du proces/temoignage
+  Priorite apres stabilisation Suzail
+
+HARPERS — REUNION FORMELLE
+  Demandee via Thessaly/Osric — ce soir ou demain matin
+  Offre : informations Fragment 5 + Pelior Dast
+  En echange : ce qu'Aurel sait sur les ancrages
+  Thessaly peut organiser — decision a prendre scene 17
+
+SACOCHE DE MORN
+  30 ans de comptabilite de lachete
+  Documents supprimes / noms / dates / paiements recus
+  Remise volontairement — chez Arath pour instruction judiciaire
+
+
+--- ETAT D'AUREL — NIVEAU 4 ---
+
+
+PV : 51/51 / XP : 6 578 / Prochain niveau (6) : 14 000 XP / Manque : 7 422 XP
+Epuisement 0/6 / Inspiration : NON
+Sorts niv1 4/4 — niv2 3/3 — niv3 2/2
+Imposition des mains : 25/25 PV
+Sens Divins : 3/3
+Parole de radiance 1/1 — Charme arbres/betes 1/1
+NIVEAU 5 — Extra Attaque (2 attaques/action)
+DON NIVEAU 4 ACTIF : Guerre Sainte (Crusader's Mantle)
+  Aura 9m — allies +1d4 radiants par attaque — action bonus — concentration
+Medaillon de Seren — porte contre poitrine — NE JAMAIS RETIRER
+Rouleau Edmar — porte contre poitrine (presente a Dawnmantle, toujours en possession d'Aurel)
+Pierre de message : charges a confirmer MD
+Fiole elfique : 1 utilisation
+Provisions : 3 jours
+Monnaie : 25 po / 40 pa / 60 pc
+
+
+--- ETAT DU GROUPE — NIVEAU 4 ---
+
+
+GROUPE DAWNMANTLE (position actuelle)
+  Aurel   : 38/38 PV — NIV 4 — 4658 XP — Guerre Sainte active
+  Aldric  : 35/35 PV — NIV 4 — entaille bras gauche LEGERE (pas de malus)
+  Agna    : hote sur — garde Dawnmantle
+
+GROUPE AGNA (maison Agna)
+  Sylmare : 31/31 PV — NIV 4
+  Kael    : 25/25 PV — NIV 4
+  Lena    : 28/28 PV — NIV 4
+  Edmar   : civil — preuves presentees — se repose
+  Bren    : 18 ans — a murmure une priere sc.14 — lien naissant avec foi
+  Ren     : enfant marque Mielikki — "la chouette etait sur le toit ce matin"
+  Melle   : civil — provisions — famille
+
+EN ROUTE VALDIS (jour 2)
+  Aerindel : Veilleur niv7 — temoignage complet — escorte Harven
+  Harven   : Veilleur niv5 — eclaireur — route ouest
+  Lira     : fille Orne — temoignage futur
+  Mere Lira: protection Mauren
+
+EN ROUTE GREYHOLD (jour 2)
+  Tor     : 29/29 PV — NIV 4 — escort Vorn+Orne
+  Cador   : civil combattant — escort
+  Vorn    : capture — cooperatif — documents remis
+  Orne    : capture — cooperatif — temoignage en cours
+
+GROUPE ESSEMBRA
+  Osric   : 32/32 PV — NIV 4
+  Perrin  : 29/29 PV — NIV 4
+  Statut : Essembra — Harpers croises (prudents, pas hostiles) — Delvar dans 1-2 jours
+
+GROUPE PELDAN'S HELM
+  Tam     : 28/28 PV — NIV 4
+  Baran   : 25/25 PV — NIV 4
+  Mira    : 23/23 PV — NIV 4
+  Statut : ancrage neutralise sc.14 — Grand Bluff EN COURS (ce matin)
+
+GREYHOLD
+  Serana  : marche — mauvaise patiente — a chasse Erindel de sa chambre
+  Erindel : garde prisonniers
+  Aelindra: copies fragments (en cours) — prete pour recevoir Vorn+Orne
+  Draven  : cooperatif, cellule
+  Voss    : temoignage FINI — demande questions supplementaires — commence a s'ennuyer
+
+
+--- FRAGMENTS ---
+
+
+Fragment 1 : RECUPERE — boite metal Greyhold (ne pas ouvrir sans medaillon)
+Fragment 2 : SECURISE — Gorin, lieu inconnu
+Fragment 3 : ACQUIS — table bibliotheque Greyhold (copies commandees)
+Fragment 4 : ACQUIS — table bibliotheque Greyhold (copies commandees)
+Fragment 5 : A RECUPERER — Pelior Dast, marchand textile Ordulin (dossier Voss complet)
+Fragment 6 : A RECUPERER — Myth Drannor, 4e colonne section est
+Fragment 7 : SECURISE — Aelindra poste elfique — DANGER murmure au porteur
+
+
+--- OBJECTIFS ACTIFS ---
+
+
+IMMEDIAT (scene 18) :
+  1. Temoignages formels — Delvar / Vane / magistrats / Morn (Arath coordonne)
+  2. Messages pierre : informer Mauren/Aelindra/Tam — niveau 5 + Fragment 6 localise
+  3. Voss : questions restantes (Mira / ancrages / Sceptre / formation Grand Bluff)
+  4. Organiser depart : Myth Drannor (Fragment 6) ou Ordulin (Fragment 5 — 8 jours)
+
+COURT TERME :
+  5. Fragment 5 — Harpers bloquent transfert Pelior Dast — 8 jours — recuperer
+  6. Fragment 6 — guilde des metaux Myth Drannor — gardien de pacte — convaincre
+  7. Grand Bluff Peldan's Helm (Tam/Mira/Baran — resultat a confirmer)
+  8. Rumeur mines Valdis (Piotr — Grand Bluff etape 3)
+
+MOYEN TERME :
+  9. Explorer chambre de forge — promesse Serana
+  10. Formation Grand Bluff avec Voss
+  11. Poser la question a Voss : fille Mira — extreme prudence
+
+LONG TERME :
+  12. Reniement du Sceptre — chambre de forge — fragments reunis — marque
+  13. Ashfen — verite aux familles
+  14. Comprendre la marque de Mielikki — et celle de Ren
+
+
+NOUVELLES INFORMATIONS CRITIQUES SCENE 17 :
+  Fragment 6 : guilde des metaux Myth Drannor — PAS 4e colonne — erreur Conseil
+  Gardien de pacte : tres ancien / ne peut pas etre tue / convaincu par qui il reconnait
+  Harpers alliance confirmee — Vareth chef / Thessaly contact
+  Fragment 5 : transfert Pelior Dast bloque par Harpers — 8 jours — remis a Aurel
+  Delvar : "Detruisez-les. Ce sont des dents dans une machoire morte."
+  NIVEAU 5 ATTEINT — Extra Attaque — Sorts niv3 — PV 51
+  Ren : "La chouette etait sur le toit toute la nuit."
+
+
+================================================================================
+FIN SECTION 0
+================================================================================
+
+
+
+
+================================================================================
+SECTION META-A — PROTOCOLE DE MISE A JOUR ET REGLES XP
+================================================================================
+
+
+CE CARNET EST UN DOCUMENT VIVANT.
+Apres chaque scene, mettre a jour toutes les sections concernees.
+Ne jamais mettre a jour une section isolement — verifier la coherence globale.
+
+
+--- COMMENT GENERER LA SAUVEGARDE ---
+
+En fin de scene, dire a Claude :
+  "Genere le bloc de mise a jour pour la scene X selon le protocole du carnet."
+
+Claude fournit un bloc structure. Puis dire :
+  "Applique ce bloc et genere le carnet complet mis a jour version X."
+
+Telecharger et remplacer l'ancienne version.
+
+
+--- PROTOCOLE DE MISE A JOUR APRES CHAQUE SCENE ---
+
+
+ETAPE 0 — SECTION 0 : BRIEFING (mettre a jour EN PREMIER)
+  Situation / Etat Aurel / Etat groupe / Objectifs / Infos critiques.
+
+ETAPE 1 — SECTION 1 : JOURNAL
+  Ajouter resume scene + XP attribue. Cocher objectifs accomplis.
+
+ETAPE 2 — SECTION 2 : SUIVI EN TEMPS REEL
+  PV / Inspiration / XP cumule / Ressources magiques / Provisions / Meteo / Moral
+
+ETAPE 3 — SECTION 3 : ENNEMIS
+ETAPE 4 — SECTION 4 : LIEUX
+ETAPE 5 — SECTION 5 : OBJETS
+ETAPE 6 — SECTION 6 : FICHE AUREL (si niveau, sort ou objet change)
+ETAPE 7 — SECTION 9 : PNJ
+ETAPE 8 — SECTION 10 : MYSTERES
+ETAPE 9 — SECTION 15 : CHRONOLOGIE
+ETAPE 10 — SECTION 17 : MESSAGES
+ETAPE 11 — SECTION 18 : TEMOIGNAGE DE VOSS
+ETAPE 12 — VERIFICATION GLOBALE
+
+
+================================================================================
+REGLES D'ATTRIBUTION DE L'EXPERIENCE (XP)
+================================================================================
+
+
+--- PRINCIPE GENERAL ---
+
+L'XP est attribue a la fin de chaque scene.
+Il est partage equitablement entre TOUS les membres actifs presents.
+Un membre absent ou inconscient ne recoit pas l'XP de combat,
+mais recoit l'XP de roleplay et d'objectifs si sa presence narrative est etablie.
+
+Formule : XP scene = (XP combat ajuste) + (XP roleplay) + (XP objectifs)
+          XP par membre = XP scene / nombre de membres actifs
+
+
+--- XP DE COMBAT ---
+
+Base officielle D&D 5e par CR :
+  CR 0     :    10 XP
+  CR 1/8   :    25 XP
+  CR 1/4   :    50 XP
+  CR 1/2   :   100 XP
+  CR 1     :   200 XP
+  CR 2     :   450 XP
+  CR 3     :   700 XP
+  CR 4     :  1100 XP
+  CR 5     :  1800 XP
+  CR 6     :  2300 XP
+
+Multiplicateur selon nombre de monstres (applique sur le total XP brut) :
+  1 monstre     : x 1.0
+  2-6 monstres  : x 1.5
+  7-10 monstres : x 2.0
+  11-14 monstres: x 2.5
+  15+ monstres  : x 3.0
+
+Cas particuliers :
+  Monstre neutralise SANS combat (reddition, roleplay, piege) : 50% de l'XP de combat
+  Monstre fui avant resolution                                : 25% de l'XP de combat
+  Monstre evite completement par intelligence/discr.          : 10% de l'XP de combat
+
+
+--- XP DE ROLEPLAY ---
+
+Attribue pour les moments qui ont un impact reel sur la narration ou les personnages.
+Ne pas attribuer mecaniquement — evaluer l'impact concret.
+
+Barreme indicatif :
+  Moment roleplay standard (conversation, decision de routine)  :   0-20 XP
+  Bonne decision tactique ou sociale avec consequences          :  20-50 XP
+  Moment emotionnel fort (deuil, revelation personnelle)        :  40-80 XP
+  Decision difficile qui va contre l'interet immediat du groupe :  50-80 XP
+  Roleplay exceptionnel qui change le cours de l'histoire       :  60-100 XP
+  Acte de serment vecu (coherent avec classe/historique)        :  30-60 XP
+  Resolution d'un conflit CR eleve par diplomatie seule         : 60-100 XP (en plus du 50% combat)
+
+
+--- XP D'OBJECTIFS ---
+
+Attribue quand un objectif identifie dans la Section 1 est accompli.
+
+Barreme indicatif :
+  Objectif mineur (recueillir une info, atteindre un lieu)         :  50-150 XP
+  Objectif standard (eliminer une menace, sauver un PNJ)           : 150-300 XP
+  Objectif majeur (demanteler un reseau, recuperer un fragment)    : 300-600 XP
+  Objectif critique (pivot de campagne, decouverte fondamentale)   : 500-1000 XP
+
+
+--- BONUS XP ROLEPLAY EXCEPTIONNEL ---
+
+En plus du roleplay normal, certains moments meritent un bonus special.
+Ce bonus est attribue UNE SEULE FOIS par moment, a la personne concernee (pas divise).
+
+Criteres :
+  - Moment que les joueurs vont se rappeler dans 6 mois
+  - Decision qui aurait pu aller autrement et qui a tout change
+  - Acte de foi, de renoncement ou de service pur
+
+Montant : 30 a 100 XP non divises (pour Aurel seul, pas le groupe)
+
+Exemples attribues dans cette campagne :
+  Scene 4  — defense de Serana contre les soupcons              → +50 XP
+  Scene 5  — offrir la redemption plutot que la mort            → +50 XP
+  Scene 5  — discours victimes — resout CR6                     → +80 XP
+  Scene 6  — deuil Cael — transforme ennemi en allie            → +60 XP
+  Scene 7  — main seule sur le coffre                           → +40 XP
+  Scene 8  — avouer la tentation du Sceptre                     → +70 XP
+  Scene 9  — confrontation philosophique avec Aerindel          → +60 XP
+  Scene 11 — priere pour Aerindel devant biche blanche          → +60 XP
+  Scene 11 — "Nous irons" — promesse a Serana                   → +50 XP
+  Scene 11 — discours de foi "pousser vers la lumiere"          → +70 XP
+  Scene 12 — priere pour la justice                             → +60 XP
+  Scene 12 — theologie avec Ren                                 → +40 XP
+  Scene 12 — accueillir Edmar + Bren sans condition             → +30 XP
+  Scene 13 — mort d'Edran racontee sans trembler                → +80 XP
+  Scene 13 — methode proces / "dans le bon ordre"               → +50 XP
+  Scene 14 — Vorn converti par seule parole                     → +80 XP
+  Scene 14 — Orne : promesse Lira tenue immediatement           → +70 XP
+  Scene 14 — priere recueillement collectif apres captures      → +50 XP
+  Scene 14 — "La verite est simple" — coherence absolue         → +60 XP
+  Scene 15 — "Oui" — un seul mot — sans hesitation             → +50 XP
+  Scene 15 — redemption offerte a Morn dans l'entrepot         → +80 XP
+  Scene 15 — "Je suis l'epee de Mielikki" — identite affirmee  → +50 XP
+
+
+--- QUAND ATTRIBUER L'XP ---
+
+Toujours en fin de scene, jamais pendant.
+Claude calcule et annonce : "Scene X terminee. XP attribue : +Y par membre."
+Si un bonus roleplay exceptionnel s'applique : "Bonus roleplay Aurel : +Z XP."
+Mettre a jour la Section 2 immediatement apres.
+
+
+================================================================================
+REGLES DE MONTEE DE NIVEAU (LEVEL UP)
+================================================================================
+
+
+--- NIVEAU 5 — APPLIQUE ---
+
+AUREL — Paladin des Anciens niv5
+  PV : 51 / Imposition des mains : 25 PV / Sorts niv1 : 4 / niv2 : 3 / niv3 : 2
+  Extra Attaque : 2 attaques par action
+  Sorts niv3 : Croissance vegetale / Vent de tempete (serment) / Dissipation de la magie (choix)
+
+ALDRIC — Guerrier Champion niv4
+  PV : 35 / Force 19 (+4) / attaque +6 / Second Souffle 1d10+4
+  Fougue d'Action : +Pousser ou Desarmer (nouvelle option)
+
+TAM — Guerrier Champion niv4
+  PV : 28 / Force 18 (+4) / attaque +6
+  Fougue d'Action : +Pousser ou Desarmer
+
+OSRIC — Guerrier Champion niv4
+  PV : 32 / Sagesse 18 (+4) / meilleure perception et initiative morale
+
+KAEL — Roublard Voleur niv4
+  PV : 25 / Dexterite 20 (+5) / attaque +7 / Discretion +9
+  Attaque sournoise : 3d6 (etait 2d6)
+
+PERRIN — Rodeur Chasseur niv4
+  PV : 29 / Dexterite 19 (+4) / arc +8 / 3 emplacements sorts niv1
+
+TOR — Rodeur Chasseur niv4
+  PV : 29 / Force 18 (+4) / melee +6 / 3 emplacements sorts niv1
+
+BARAN — Clerc niv4
+  PV : 25 / Sagesse 20 (+5) / sorts DD 15 / attaque +7
+  Emplacements : niv1 x4 / niv2 x3
+  Preservation de la Vie : soigne jusqu'a 20 PV
+
+MIRA — Mage niv4
+  PV : 23 / Intelligence 20 (+5) / sorts DD 15
+  Emplacements : niv1 x4 / niv2 x3
+  Nouveau sort niv2 a choisir avec MD
+
+LENA — Druide Cercle Lune niv4
+  PV : 28 / Sagesse 20 (+5) / sorts DD 15
+  Emplacements : niv1 x4 / niv2 x3
+
+SYLMARE — Rodeur Eclaireur niv4
+  PV : 31 / Dexterite 19 (+4) / arc +6 / Discretion +7 / 3 emplacements sorts
+
+
+--- TABLEAU PV MAX — NIVEAU 4 ---
+
+  Aurel   : 38   Aldric  : 35   Tam     : 28   Osric   : 32
+  Sylmare : 31   Kael    : 25   Perrin  : 29   Tor     : 29
+  Baran   : 25   Mira    : 23   Lena    : 28
+
+
+--- PROCHAINE MONTEE : NIVEAU 6 ---
+
+  Niveau 6 : 14 000 XP (manque 7 422 XP depuis scene 17)
+  Aurel niv6 : Aura de Protection (Cha +4 aux JS allies dans 3m) / PV +10 / Sorts niv3 +1
+  Serment niv6 : sorts supplementaires a confirmer MD
+
+
+--- REGLES D'HARMONISATION ---
+
+Sylmare = demi-elfe eclaireur / Celinor = cheval d'Aurel (confie a Aldren)
+Sceptre de Nuit Longue = artefact 7 fragments
+Greyhold = forteresse securisee, base temporaire
+
+Ages : Aurel 22 / Tam 19 / Aldric 48 / Osric 52 / Kael 26 / Perrin 31
+       Tor 34 / Baran 38 / Mira 24 / Lena 29 / Erindel ~200 / Gorin 112
+
+
+
+
+================================================================================
+SECTION 1 — JOURNAL DE CAMPAGNE
+================================================================================
+
+
+SESSION 0 — Creation du personnage
+Aurel, Paladin des Anciens niv1, quitte Valdis avec 9 compagnons.
+Lieu : Valdis
+
+
+SCENE 1 — La Traque du Necromant
+XP scene : 1050 / PAR MEMBRE : +95 / CUMUL : 95
+Combat 8 zombies CR1/4 (embuscade parfaite, sans blessure). Ancrage detruit.
+Crane grave "Je vous vois". Bapteme du feu de Tam.
+Lieu : Lisiere de Cormanthor
+
+
+SCENE 2 — La Chapelle du Lac Gele
+XP scene : 1400 / PAR MEMBRE : +127 / CUMUL : 222
+Combat Vaelindros CR4 + 4 renforts. Grimoire. Aldren sauve.
+Lieu : Chapelle lac gele
+
+
+SCENE 3 — Le Poste d'Aelindra
+XP scene : 200 / PAR MEMBRE : +18 / CUMUL : 240
+Arrivee poste elfique. Revelation Veilleurs. Reseau ancrages.
+Lieu : Poste d'Aelindra
+
+
+SCENE 4 — La Table de la Veille
+XP scene : 480 / PAR MEMBRE : +43 / CUMUL : 283
+Revelations Sceptre 7 fragments. Messages Serana/Maren.
+BONUS ROLEPLAY Aurel : +50 (defense Serana contre les soupcons)
+Lieu : Poste d'Aelindra
+
+
+SCENE 5 — La Reddition de Voss
+XP scene : 1750 / PAR MEMBRE : +159 / CUMUL : 625
+Discours d'Aurel — Voss se rend sans combat (CR6). Fragment 7 recupere.
+Sylvorn libere. Lena ferme l'ancrage.
+BONUS ROLEPLAY Aurel : +80 (discours victimes — resout CR6) +50 (offre redemption)
+Lieu : Ancrage nord, Cormanthor
+
+
+SCENE 6 — La Route de Greyhold
+XP scene : 1000 / PAR MEMBRE : +90 / CUMUL : 715
+Embuscade. Cael capture. Draven fuit. Conseil des Cendres revele.
+Deuil partage avec Cael — redemption amorcee.
+BONUS ROLEPLAY Aurel : +60 (deuil Cael — transforme un ennemi en allie)
+Lieu : Foret de Cormanthor
+
+
+SCENE 7 — La Prise de Greyhold
+XP scene : 2950 / PAR MEMBRE : +268 / CUMUL : 983 — NIVEAU 3 ATTEINT
+Soldats desarmes. Fragments 3+4 recuperes. Salle cachee ouverte.
+Medaillon de Seren, lettre, journal, rouleaux, mur de noms. Marque pulse.
+BONUS ROLEPLAY Aurel : +40 (main seule sur le coffre — moment de destin)
+Lieu : Greyhold
+
+
+SCENE 8 — Le Conseil de Guerre
+XP scene : 900 / PAR MEMBRE : +81 / CUMUL : 1064
+Architecte identifie : Aerindel Sorn. Grand Bluff planifie.
+Aurel avoue tentation du Sceptre. Protocole surveillance.
+BONUS ROLEPLAY Aurel : +70 (aveu courageux — honnetete rare)
+Lieu : Greyhold
+
+
+SCENE 10 — Interrogatoires, Aerindel, Conseil de guerre
+XP scene : 190 / PAR MEMBRE : 190 / CUMUL : 1941
+Interrogatoires Corvin Ashel, Haldren Myre, Tessara Vell — confessions et infos obtenues.
+Aerindel Sorn — temoignage complet. Marque montree. Priere de Mielikki.
+Revelations chambre de forge Myth Drannor. Reniement confirme possible.
+Conseil de guerre — trois groupes formes. Depart a l'aube.
+Priere collective — Que Mielikki soit avec nous.
+BONUS ROLEPLAY Aurel : +40 (marque revelee) +40 (priere collective) +60 (confrontation philosophique)
+Lieu : Greyhold
+
+
+SCENE 11 — Route vers Suzail Jours 1 et 2
+XP scene : 470 / PAR MEMBRE : +67 / CUMUL Aurel : 2188
+Combat 0 — 4 mercenaires evites completement par guidance divine (10% XP) : +80 XP
+Objectifs : depart trois groupes +50 / Harven recrute +100 / Maret contactee +50 /
+            Verif groupe via pierre +30
+Roleplay : priere clairiere + biche blanche +70 / discours de foi +50 /
+           recrutement Cador/Melle/Ren +40
+BONUS ROLEPLAY Aurel : +60 (priere pour Aerindel devant biche — intercession pure)
+                       +50 ("Nous irons" — promesse a Serana — definit le personnage)
+                       +70 (discours de foi "pousser vers la lumiere" — moment fondateur)
+Evenements cles : biche blanche / pierre runique elfique / Harven Dalt rejoint /
+                  Cador Melle Ren recrutes / Ren marque Mielikki / promesse Serana /
+                  chouette blanche guide permanent
+Lieu : Foret Cormanthor / Pierreblanche / Route vers Tilverton
+
+
+SCENE 12 — Tilverton, Poste Abandonne, Suzail (nuit)
+XP scene : 840 / PAR MEMBRE : +120 / CUMUL Aurel : 2438
+Combat 0 — aucun combat
+Objectifs : Maret Ashveil rencontree +100 / plan Suzail etabli +50 /
+            Edmar+Bren recrutes + rouleau preuves +150 / entree Suzail discrete +100 /
+            Dawnmantle contacte + lettre obtenue +200 / contacts Maret identifies +50
+Roleplay : priere pour la justice +60 / theologie avec Ren +40 / Sylmare/Aerindel/Edmar +40
+BONUS ROLEPLAY Aurel : +60 (priere pour la justice — "qu'il tombe devant un juge")
+                       +40 (theologie avec Ren — moment fondateur pour l'enfant)
+                       +30 (accueillir Edmar + Bren sans condition)
+Evenements cles : Maret Ashveil / poste abandonne / Edmar + Bren / rouleau preuves /
+                  Petite Grise / Agna / lettre Dawnmantle / plan demain matin
+Lieu : Tilverton / Poste abandonne nord / Suzail (maison Agna)
+
+
+SCENE 13 — Suzail — Aldric Dawnmantle
+XP scene : +120 (groupe) / CUMUL GROUPE : 1 738
+Bonus roleplay exceptionnel Aurel : +130
+Dawnmantle rencontre — Aerindel temoigne — dossier presente — alliance confirmee.
+7 noms compromis Garde Pourpre. Magistrat Selene Arath identifiee. Poignee de main.
+Lieu : Suzail — maison de Dawnmantle
+
+
+SCENE 14 — Suzail — Vorn, Orne, 43 porteurs silencieux
+XP scene groupe : +1080 / CUMUL GROUPE : 2 818
+Bonus roleplay exceptionnel Aurel : +260 / CUMUL AUREL : 4 028
+NIVEAU 4 ATTEINT — Guerre Sainte active.
+Vorn neutralise quai du sel (parole seule). Orne neutralise Heaume Brise.
+Lira + mere protegees rue des Drapiers. Recueillement collectif maison Agna.
+43 porteurs silencieux identifies — enveloppe cire noire remise a Dawnmantle.
+Departs organises : Aerindel/Harven/Lira/mere → Valdis / Tor/Cador/Vorn/Orne → Greyhold.
+Messages pierre x4. Dawnmantle informe. Arath ce soir.
+Lieu : Suzail — quai sel / Heaume Brise / rue Drapiers / maison Agna / maison Dawnmantle
+
+
+SCENE 15 — Suzail — Arath, Morn, 22 noms
+XP scene groupe : +530 / CUMUL GROUPE : 3 348
+Bonus roleplay exceptionnel Aurel : +180 / CUMUL AUREL : 4 658
+Arath venue seule — enveloppe ouverte — 22 noms reconnus / 4 magistrats / Aldric Vane.
+Messages pierre nuit : voix grave nuit Valdis = Cassian Morn (source Voss) RESOLU.
+Arath avertie rue des Orfevres — plan ajuste — Morn avant tout.
+Aube 21 : arrestation Morn — entrepot Enlumineurs — sacoche remise volontairement.
+"Votre deesse accueille les laches repentis ?" — redemption offerte par Aurel.
+3 hommes neutralises par Aldric (entaille legere). Morn arrete par Arath.
+Accomplissement silencieux. Pain chaud. Agna paie.
+Lieu : Suzail — maison Dawnmantle / rue Orfevres / entrepot Enlumineurs
+
+
+SCENE 16 — Suzail / Essembra — Arrestations — Conseil des Cendres complet
+XP scene groupe : +1 130 / CUMUL GROUPE : 4 478
+Bonus roleplay exceptionnel Aurel : +300 / CUMUL AUREL : 6 088
+CONSEIL DES CENDRES COMPLET — 6/6 arretes.
+Brennan Sol : mandats signes — Pelran Vauth (4e magistrat) livre par ami.
+Vane arreste sans violence au Palais de la Guerre — "un meilleur Aldric Vane".
+4 magistrats compromis arretes. Garde Pourpre 3 noms arretes.
+Thessaly (Harper) — nouvelle alliee — Osric repond d'elle.
+Route Essembra : patrouille elfique reconnait Aurel via Aelindra — laisse passer.
+Apparition Mielikki chez Delvar — "tu as mis du temps" — "les anciens te reconnaissent".
+REVELATION : Aurel = Paladin de Mielikki confirme.
+Delvar arrete — cooperatif — sait ou est Fragment 6.
+Harpers demandent reunion formelle — Fragment 5 / Pelior Dast.
+Lieu : Suzail — rue Equerre / Palais de la Guerre / Essembra — marche aux grains
+
+
+SCENE 17 — Suzail — Delvar, Harpers, Niveau 5
+XP scene groupe : +410 / CUMUL GROUPE : 4 888
+Bonus roleplay exceptionnel Aurel : +80 / CUMUL AUREL : 6 578
+NIVEAU 5 ATTEINT.
+Delvar interroge maison Agna — Fragment 6 localise : guilde des metaux Myth Drannor.
+Gardien de pacte — ancien — convaincu pas tue — reconnait la marque d'Aurel.
+"Detruisez-les. Ce sont des dents dans une machoire morte." — Delvar.
+Harpers rencontres — Vareth chef — alliance formelle confirmee.
+Fragment 5 : Harpers bloquent transfert Pelior Dast — 8 jours — remis a Aurel.
+Thessaly contact permanent. Aldric : "Edran aurait aime ces gens."
+Lena : "La chouette est la." Nuit — Ren pres du foyer.
+NIVEAU 5 : Extra Attaque / PV 51 / Sorts niv3 / Dissipation de la magie choisie.
+Lieu : Suzail — maison Agna / quartier des tanneurs (reunion Harpers)
+
+
+RECAPITULATIF XP FINAL APRES SCENE 17
+  XP combat/roleplay/objectifs (partage groupe) : 4 888
+  Bonus roleplay exceptionnel Aurel (non divise) : 1 690
+  XP TOTAL CONFIRME                             : 6 578
+  NIVEAU 5 ATTEINT / Prochain niveau (6) a 14000 / Manque : 7 422 XP
+
+
+--- OBJECTIFS ACCOMPLIS ---
+32. Fragment 6 localise via Delvar — guilde des metaux Myth Drannor (sc.17)
+33. Harpers alliance formelle confirmee — Vareth / Thessaly (sc.17)
+34. Fragment 5 securise — Harpers bloquent transfert Pelior Dast — 8 jours (sc.17)
+35. NIVEAU 5 ATTEINT — Extra Attaque — Sorts niv3 (sc.17)
+26. Vane arreste sans violence (sc.16) / 27. 4 magistrats arretes (sc.16)
+28. Garde Pourpre 3 noms arretes (sc.16) / 29. Delvar arrete Essembra (sc.16)
+30. CONSEIL DES CENDRES COMPLET — 6/6 (sc.16) / 31. Identite divine confirmee : Paladin de Mielikki
+4. Infos morts-vivants et artefact (sc.4) / 5. Detruire reseau ancrages (sc.1,2,5)
+6. Neutraliser Voss (sc.5) / 7. Retrouver Sylvorn (sc.5) / 8. Localiser Greyhold (sc.6)
+9. Prendre Greyhold (sc.7) / 10. Salle cachee + medaillon (sc.7)
+11. Identifier l'Architecte (sc.8) / 12. Arreter Aerindel Sorn (sc.9) / 13. Fragment 1 (sc.9)
+14. Temoignage Aerindel complet (sc.10) / 15. Confessions trois prisonniers (sc.10)
+16. Localiser chambre de forge Myth Drannor (sc.10) / 17. Confirmer reniement possible (sc.10)
+18. Depart trois groupes (sc.11) / 19. Recruter Harven Dalt (sc.11)
+20. Contact Maret Ashveil etabli (sc.11) / 21. Eviter mercenaires ennemis (sc.11)
+22. Maret Ashveil rencontree Tilverton (sc.12) / 23. Plan Suzail etabli (sc.12)
+24. Edmar + Bren recrutes / rouleau preuves obtenu (sc.12)
+25. Entree Suzail discrete reussie (sc.12)
+26. Dawnmantle contacte — lettre recue — rendez-vous confirme (sc.12)
+27. Benedar Loche arrete — confirme par Maren (sc.12)
+28. Dawnmantle rencontre — alliance confirmee — dossier presente (sc.13)
+29. 7 noms compromis Garde Pourpre identifies (sc.13)
+30. Magistrat Selene Arath identifiee — message envoye (sc.13)
+31. Vorn neutralise + documents recuperes (sc.14)
+32. Orne neutralise + temoignage obtenu (sc.14)
+33. 43 porteurs silencieux identifies — enveloppe remise Dawnmantle (sc.14)
+34. Aerindel securite reglee — en route Valdis escorte Harven (sc.14)
+35. Lira + mere protegees (sc.14)
+36. NIVEAU 4 ATTEINT — Guerre Sainte active (sc.14)
+37. Ancrage Peldan's Helm neutralise — Tam/Mira/Baran (sc.14 confirmation)
+38. Arath venue — enveloppe ouverte — 22 noms reconnus — Vane identifie (sc.15)
+39. Voix grave nuit Valdis = Cassian Morn — MYSTERE RESOLU (sc.15)
+40. Cassian Morn neutralise sans violence — sacoche recuperee (sc.15)
+41. Plan 48h arrestations confirme — Arath dirige (sc.15)
+
+
+--- QUETES SECONDAIRES ---
+- Bruits etranges mine Veine Profonde (en suspens)
+- Origine marque Aurel (partielle — demander Sylvorn)
+- Passe de Kael et Tor (en suspens)
+- Voix grave nuit attaque → RESOLU sc.15 — Cassian Morn
+- Ashfen — verite aux familles (actif)
+- Ren — nature exacte de sa marque de Mielikki
+- Bren — qui etait le collègue disparu d'Edmar ?
+- Capitaine palais — arrestation discrete a planifier (48h)
+- Ce que Mira a fait d'extraordinaire a Peldan's Helm (Tam) — a raconter
+
+
+
+
+================================================================================
+SECTION 2 — SUIVI EN TEMPS REEL
+================================================================================
+
+
+COMPTEUR DE REPLIQUES : 0 / Prochain carnet a 15
+INSPIRATION : NON (0/1)
+PV AUREL : 51/51 — Pleine sante — NIVEAU 5
+
+XP
+  Base partage groupe  : 4 888
+  Bonus roleplay Aurel : 1 690
+  TOTAL AUREL          : 6 578
+  Niveau 5 confirme / Niveau 6 a 14000 / Manque : 7 422 XP
+
+RESSOURCES MAGIQUES — NIVEAU 5
+  Aurel   : sorts niv1 4/4 / niv2 3/3 / niv3 2/2 / Mains 25/25 / Divins 3/3 / Canalis. 1/1
+            Extra Attaque : 2 attaques/action
+            Guerre Sainte : disponible (action bonus, concentration)
+  Baran   : sorts niv1 4/4 / niv2 3/3 / Canal divin 1/1
+  Mira    : sorts niv1 4/4 / niv2 3/3 / Recup. arcanique 1/1
+  Lena    : sorts niv1 4/4 / niv2 3/3 / Forme sauvage 2/2
+
+RESSOURCES MEDICALES
+  Eau benite x3 / Herbes Lena stock complet / Trousse soins OK
+
+PROVISIONS
+  Rations 3 jours / Torches 29 / Eau pleine / Bois 3 jours
+  Pierre de message : charges a confirmer MD
+
+METEO : Hiver, froid, matin du 22 Nuit Longue
+CALENDRIER : 22 Nuit Longue — Matin / Lever 7h30 / Coucher 16h30
+  Fragment 5 : 8 jours avant transfert Pelior Dast (Harpers bloquent)
+  Temoignages formels a organiser avec Arath
+MONNAIE : 25 po / 40 pa / 60 pc
+
+ETAT DU GROUPE
+  GROUPE AGNA         : Aurel 51/51 / Aldric 35/35 / Lena 28/28 / Kael 25/25
+                        Sylmare 31/31 / Edmar / Bren / Ren / Melle / Agna
+  EN ROUTE VALDIS     : Aerindel / Harven / Lira / Mere Lira — route ouest (jour 4)
+  GREYHOLD            : Tor 29/29 / Cador / Vorn+Orne (captifs arrives) / Voss / Aelindra / Erindel / Draven / Serana
+  GROUPE ESSEMBRA     : Osric 32/32 / Perrin 29/29 — Delvar remis Arath
+  GROUPE PELDAN       : Tam 28/28 / Mira 23/23 / Baran 25/25 — Grand Bluff resultat ?
+
+MORAL : 5/5 Exceptionnel / EPUISEMENT AUREL : 0/6
+
+NOTES PERSONNELLES
+  - NIVEAU 5 — Extra Attaque active — 2 attaques/action desormais
+  - Fragment 6 : guilde des metaux Myth Drannor — gardien de pacte — marque reconnue
+  - Fragment 5 : 8 jours — Harpers coordonnent — Pelior Dast Ordulin
+  - Harpers : Vareth chef / Thessaly contact / alliance solide
+  - Voss : questions restantes — fille Mira / formation Grand Bluff / ancrages
+  - Serana : promesse donnee — chambre de forge apres recuperation fragments
+  - Ren : "la chouette etait sur le toit toute la nuit"
+  - Delvar : "Detruisez-les. Ce sont des dents dans une machoire morte."
+
+
+
+
+================================================================================
+SECTION 3 — REGISTRE DES ENNEMIS
+================================================================================
+
+
+Zombies x8 / SC1 / CR1/4 / ELIMINES
+Squelettes x6 / SC2 / CR1/4 / ELIMINES
+Vaelindros / SC2 / CR4 / MORT — grimoire recupere
+Renforts Vaelindros x4 / SC2 / CR1/2 / ELIMINES ou fuite
+Malachar Voss / SC5 / CR6 / CAPTIF poste Aelindra — cooperatif — temoignage FINI
+Draven / SC6-7 / — / CAPTIF Greyhold — cooperatif
+Cael / SC6 / — / ALLIE — redemption amorcee — garde prisonniers
+Soldats Greyhold x20 / SC7 / CR1/2 / DESARMES
+Chien mort-vivant / SC7 / CR1 / ELIMINE
+Hommes main Shan Delvar x3 / SC9 / CR1/2 / ELIMINES
+Mercenaires inconnus x4 / SC11 / CR1 / EVITES — partis ouest
+Hommes manteaux sombres x3 / SC15 / CR1 / NEUTRALISES par Aldric
+
+CONSEIL DES CENDRES — COMPLET (6/6) :
+  Aerindel Sorn    : ARRETE — en route Valdis — temoignage COMPLET
+  Draven           : ARRETE Greyhold (cooperatif)
+  Benedar Loche    : ARRETE Valdis (confirme Maren)
+  Caelis Vorn      : ARRETE sc.14 — en route Greyhold — cooperatif — documents remis
+  Shan Delvar      : ARRETE sc.16 Essembra — cooperatif — sac documents — Fragment 6
+  Cassian Morn     : ARRETE sc.15 — cooperatif — sacoche remise volontairement
+
+PRISONNIERS GREYHOLD :
+  Corvin Ashel     : confession complete — reste Greyhold
+  Haldren Myre     : confession complete — reste Greyhold
+  Tessara Vell     : confession complete — reste Greyhold
+
+CONTACTS INFILTRES NEUTRALISES :
+  Ser Valdric Orne  : ARRETE sc.14 — en route Greyhold — cooperatif
+                      Fille Lira + mere : en route Valdis sous protection Mauren
+  Cassian Morn      : ARRETE sc.15 — cooperatif — sacoche remise volontairement
+                      Archiviste royal — voix grave Valdis — ami Voss
+
+ARRETES SUZAIL sc.16 :
+  Aldric Vane      : ARRETE — Conseil de Guerre — cooperatif — redemption amorcee
+  4 magistrats compromis : ARRETES — dont Pelran Vauth (ami Brennan Sol)
+  Garde Pourpre 3 noms centraux : ARRETES
+
+
+
+
+================================================================================
+SECTION 4 — REGISTRE DES LIEUX
+================================================================================
+
+
+Valdis / Bourg 400 hab, capitale Sylvarne
+  Fragment 2 cache par Gorin. Garnison doublee. Loche ARRETE.
+  Mauren + Aerindel (arrivee dans 2-3 jours) + Lira + mere Lira.
+
+Lisiere Cormanthor / Grand Chene / SC1 — crane "Je vous vois"
+Clairiere des Zombies / SC1 — zone purifiee
+Chapelle du Lac Gele / SC2 — zone purifiee — Vaelindros mort, Aldren sauve
+Poste d'Aelindra / SC3-5 — lieu sur allie
+  Voss (temoignage fini) / Sylvorn (recuperation) / Copies fragments en cours.
+Ancrage Nord / SC5 — zone purifiee
+
+Greyhold / BASE TEMPORAIRE SECURISEE
+  Fragments 1,3,4. Prisonniers en cellules.
+  Draven / Corvin Ashel / Haldren Myre / Tessara Vell / Cael (garde)
+  Aelindra (copies) / Serana (marche) / Erindel (garde)
+  A RECEVOIR : Vorn + Orne (Tor+Cador — 1-2 jours)
+
+Clairiere des Veilleurs / SC11 — lieu sacre — Edran y a campe il y a 45 ans
+Pierreblanche / SC11 — relais securise — aubergiste cooperatif
+Pierre runique elfique / SC11 — benediction de voyage posee
+
+Tilverton / SC12 — Maret Ashveil
+  Cerf Etete : auberge ou Maret recoit.
+
+Poste abandonne nord Tilverton / SC12 — Edmar+Bren trouves — explore
+
+Suzail / Capitale Cormyr — POSITION ACTUELLE
+  Entree Petite Grise — non detectee.
+  Maison Agna (alliee Veilleurs) — base sure.
+  Maison Dawnmantle (porte service) — ALLIANCE CONFIRMEE.
+  Enveloppe 43 noms : ouverte — Arath a la liste.
+  Quai du sel : entrepot Vorn — vide — neutralise sc.14.
+  Heaume Brise : chambre Orne — vide — neutralise sc.14.
+  Rue des Drapiers : navette bleue — echoppe Lira — vide — Lira partie.
+  Rue des Orfevres : maison soeur Arath — contact nuit sc.15.
+  Rue des Enlumineurs : entrepot parchemin — arrestation Morn sc.15.
+  Palais de la Guerre : Vane arrete sc.16 — sans violence.
+  Maison Brennan Sol : mandats signes / Vauth livre par ami.
+  Selene Arath — arrestations sc.16 completees.
+  CONSEIL DES CENDRES COMPLET — proces a organiser.
+
+Essembra / Groupe Osric/Perrin
+  Auberge Cheval Gris — Delvar ARRETE sc.16.
+  Maison pres marche aux grains — lieu arrestation Delvar.
+  Harpers : reunion formelle demandee — ce soir ou demain.
+
+Peldan's Helm / Groupe Tam/Mira/Baran
+  Ancrage NEUTRALISE sc.14 — Grand Bluff EN COURS (ce matin).
+
+Kirvan / Village Featherdale — fille Shan Delvar
+Myth Drannor / DESTINATION FUTURE
+  Fragment 6 : 4e colonne section est
+  Chambre de forge : sous la 4e colonne — reniement final
+
+Cache des Veilleurs / Sud-est Cormanthor — non exploree
+Ashfen / Village nord Sembia — detruit (50 hab)
+Ordulin / Sembia — Pelior Dast — Fragment 5
+
+
+
+
+================================================================================
+SECTION 5 — REGISTRE DES OBJETS
+================================================================================
+
+
+Poteau runique necromantique / preuve / Aelindra
+Grimoire de Vaelindros / Mira — garde en permanence
+Fragment 7 / Aelindra — DANGER murmure
+Fragments 3 et 4 / Table bibliotheque Greyhold — copies en cours
+Fragment 1 / Boite metal Greyhold — NE PAS OUVRIR sans medaillon
+
+Medaillon de Seren / Aurel — porte contre poitrine — NE JAMAIS RETIRER
+  Invisibilite au murmure. Gravure : licorne + serment elfique.
+
+Lettre de Seren / Aurel — conservee
+Journal de Seren / Aurel — conserve
+Rouleaux des Veilleurs x10+ / Sylmare les trie
+Registre Conseil des Cendres / Table Greyhold
+Cartes du Conseil / Table Greyhold
+Quatre sceaux cercle brise / Table Greyhold
+
+Anneau de chevalier / Aurel — main droite — heritage Edran
+Pierre de message elfique / Aurel — charges a confirmer MD
+Fiole eau elfique / Aurel — 1 utilisation
+
+Rouleau Edmar / Aurel — porte contre poitrine
+  Transferts de fonds / noms / dates — preuves Garde Pourpre
+
+Rouleau de cuir Maret / contacts Suzail — utilise sc.14
+  Contacts approches par Aldric — Vorn localise
+
+Caisse cire rouge Vorn — OUVERTE sc.14
+  Registres paiements : 23 entrees / 4 ans / noms codes / signataires identifies
+  Rapports operations : details disparitions temoins / methodes / lieux
+  Enveloppe cire noire : 43 porteurs silencieux — OUVERTE sc.15 — entre mains Arath
+
+NOUVEAUX OBJETS SCENE 15 :
+Sacoche de cuir Cassian Morn — CHEZ ARATH
+  30 ans de documents supprimes / noms / dates / paiements recus
+  Remise volontairement par Morn — "je ne veux plus la porter"
+
+Celinor (destrier) — confie a Aldren, parti vers Sembia.
+
+
+
+
+================================================================================
+SECTION 6 — FICHE DE PERSONNAGE — AUREL (NIVEAU 4)
+================================================================================
+
+
+Nom : Aurel de Sylvarne
+Classe : Paladin des Anciens / Niveau 5 / Humain variante
+Alignement : Loyal Bon / Divinite : Mielikki / Historique : Noble
+Langues : Commun, Elfique, Nain
+
+APPARENCE
+22 ans / 1m80 / Solide et carre / Brun fonce / Yeux noisette / Barbe soignee
+Marque : feuille stylisee main droite — signe de Mielikki
+Reconnue par : Aerindel Sorn, elfes de Cormanthor, Ren, Dawnmantle (indirectement)
+Apparition Mielikki confirmee sc.16 — marque reconnue par gardien de pacte (a venir)
+
+CARACTERISTIQUES
+For 18(+4) — Dex 16(+3) — Con 16(+3) — Int 15(+2) — Sag 16(+3) — Cha 19(+4)
+
+COMBAT — NIVEAU 5
+PV 51/51 / CA 18 (armure plates) / Maitrise +3 / Initiative +3
+JS maitrises : Sagesse +6 / Charisme +7
+EXTRA ATTAQUE : 2 attaques par action
+Epee longue : +7 / 1d8+5
+
+COMPETENCES
+Persuasion +7 / Medecine +6 / Survie +6 (avantage foret) / Religion +5 / Histoire +5
+Perception +4 / Perspicacite +4 / Athletisme +5 / Intimidation +5
+
+CAPACITES — NIVEAU 5
+Imposition des mains : 25 PV/repos long
+Sens Divins : 3/repos long
+Smite Divin : +2d8 radiants (+1d8 vs morts-vivants/fielons)
+Don Sentinelle : AO vitesse a 0 / AO si Desengager / Reaction vs attaque allie
+Parole de radiance (1/repos court) : ennemis 9m JS Sag ou aveugles
+Charme arbres/betes (1/repos court) : betes/plantes 9m JS Sag ou charmees
+
+DON NIVEAU 4 : Guerre Sainte (Crusader's Mantle) — ACTIF
+  Action bonus — concentration — aura 9m
+  Tous les allies dans l'aura ajoutent +1d4 degats radiants a chaque attaque
+
+SORTS — NIVEAU 5 (4 niv1 + 3 niv2 + 2 niv3)
+Serment toujours : Enchevêtrement / Parle avec animaux / Lueur d'espoir / Peau d'ecorce
+                   Croissance vegetale / Vent de tempete
+Au choix : Protection contre mal/bien / Soins / Benediction / Tueur morts-vivants
+           Immobiliser humanoide / Dissipation de la magie
+Emplacements : niv1 4/4 — niv2 3/3 — niv3 2/2
+
+INVENTAIRE
+Epee longue (+7, 1d8+5) / Armure plates / Bouclier
+Symbole sacre Mielikki / Anneau de chevalier (Edran) / Medaillon de Seren (permanent)
+Lettre + Journal de Seren / Rouleau Edmar (preuves) / Rouleau Maret (utilise)
+Tente / Sac de couchage / Corde 15m
+Trousse soins / Carte Dalelands / Outils cartographe / Materiel ecriture
+Pierre de message / Fiole eau elfique x1
+Monnaie : 25 po / 40 pa / 60 pc
+
+
+
+
+================================================================================
+SECTION 7 — HISTOIRE ET MOTIVATIONS
+================================================================================
+
+
+ORIGINE
+Fils aine du Daleslord de Sylvarne. Edran tue lors de l'attaque de Voss.
+Maren dirige le dale.
+
+MOTIVATIONS
+Principal : Disperser/detruire les 7 fragments — reniement chambre de forge
+Secondaire : Proces Conseil des Cendres — 43 porteurs silencieux a identifier
+Personnel : Comprendre la marque de Mielikki — et celle de Ren
+Plus grande peur : Trahir son serment meme pour une bonne cause
+  (tentation avoue — protocole surveillance actif avec Aldric)
+Valeur : Proteger les faibles avant tout
+Promesse personnelle : Aller a la chambre de forge Myth Drannor avec Serana
+
+LIGNEE D'EDRAN
+  Edran de Sylvarne — Daleslord — tue lors de l'attaque de Voss
+  "Un noble sert son peuple, pas l'inverse." — devise transmise a Aurel
+  Edran et Aerindel : compagnons il y a 43 ans
+  Edran et Voss : "derniere conversation honnete de sa vie"
+  Edran et Erindel : trois rencontres confirmees
+  Edran connaissait Sylvorn — lui a demande d'accompagner Aurel
+  Maren a reve d'Edran souriant — "Continue, Aurel."
+  Aerindel a recu le pardon d'Edran via la biche blanche
+  Mort racontee a Dawnmantle sc.13 — "il a choisi de ne pas fuir"
+  Mort sera racontee par Aerindel a Mauren — verite sans omission
+
+
+
+
+================================================================================
+SECTION 8 — DYNAMIQUES DE GROUPE
+================================================================================
+
+
+HIERARCHIE NATURELLE
+  Aurel → Direction / Aldric → Bras droit, protocole survie
+  Kael → Tactique discret / Harven → Eclaireur (parti Valdis)
+  Lena → Soin + nature + Ren responsable / Cador → Protection famille (parti Greyhold)
+
+LIENS SPECIAUX
+  Aurel/Aldric : Pere-fils de fait. Protocole surveillance Sceptre actif.
+                 Sc.15 : "Tu lui as parle de Mielikki. Et ca a suffi."
+  Aurel/Aerindel : Foi vs raison — convergence accomplie — en route Valdis
+  Aurel/Ren : Guide spirituel — "mon coeur savait avant mes yeux"
+  Aurel/Serana : Lien naissant — "Nous irons" — promesse chambre de forge
+  Aurel/Harven : Confiance absolue — a tenu la rue, escorte Aerindel
+  Aurel/Vorn : Conversion par seule parole — "je n'ai pas de meilleure idee"
+  Aurel/Orne : Protection Lira tenue immediatement — confiance gagnee
+  Aurel/Morn : Redemption offerte sc.15 — "elle accueille les laches repentis sinceres"
+  Kael/Tor : Passe mysterieux lie — codes non verbaux
+  Edmar/Bren : Pere-fils — Bren a murmure une priere sc.14
+  Tor/Bren : Lien naissant — Bren suit son pas naturellement
+
+PROTECTION PRIORITAIRE
+  Ren : enfant marque Mielikki — Lena responsable
+  Melle : civil — (Cador parti — nouvelle protection a designer)
+  Edmar + Bren : non formes au combat — integration douce
+
+GARDE DE NUIT GROUPE AGNA (reduite)
+  Rotation 2h : Kael — Aurel (si retour) — Lena
+  NOTE : Tor parti Greyhold — Cador parti Greyhold — groupe reduit
+
+
+
+
+================================================================================
+SECTION 9 — PNJ IMPORTANTS
+================================================================================
+
+
+FAMILLE
+Maren | Mere, Daleslord / Valdis / pierre de message
+  "La chouette etait sur le toit a l'aube. Je serai prete. Pour eux. Pour toi aussi."
+  Recevra Aerindel + Lira + mere dans 2-3 jours.
+Edran (DECEDE) | Pere — "Un noble sert son peuple, pas l'inverse."
+
+MENTOR
+Sylvorn | Elfe ranger plusieurs siecles / Poste Aelindra — jambes en recuperation (epuisement niv2)
+  Equipement : armure cuir elfique / deux lames courtes / arc
+  Voix rauque et reconstruite apres captivite — parle avec precision d'un homme qui a appris a mesurer ses mots
+  Message d'Edran : accompagner Aurel, pas le proteger.
+  Savait qu'Aurel serait marque par Mielikki — en sait probablement plus.
+  Recuperation estimee : 2 semaines marche normale / 1 semaine avec aide
+
+ALLIES DE SYLVARNE
+Serana | Archiviste / Greyhold — marche depuis hier — a chasse Erindel
+  PROMESSE D'AUREL : chambre de forge Myth Drannor apres Suzail.
+  Guerit vite — mauvaise patiente — pose beaucoup de questions.
+Gorin | Nain 112 ans / Valdis — Fragment 2 lieu inconnu
+Vorna | Capitaine / Valdis — a arrete Loche
+
+ALLIES ELFIQUES
+Aelindra | Ambassadrice / Greyhold — prete pour recevoir Vorn+Orne
+  "Quarante-trois noms. Je serai prete a recevoir une copie."
+  Avait des soupcons sur Vane avant sc.15 — confirmes.
+Erindel | Gardien elfe ~200 ans / Greyhold
+  "Tu es deja ce qu'Edran t'a appris a etre."
+
+CAPTIFS ET COOPERATIFS
+Malachar Voss | Ancien necromant ~60 ans / Poste Aelindra
+  Temoignage FINI ce matin sc.14. Demande questions supplementaires.
+  Commence a s'ennuyer — bon signe. Ressource Grand Bluff.
+  A demander : fille Mira (extreme prudence) / histoire Sceptre / simul. corruption murmure
+
+Aerindel Sorn | Veilleur niv7 / EN ROUTE VALDIS avec Harven
+  Temoignage complet — presente a Dawnmantle.
+  "Je lui dirai la verite. Tout ce que je sais. Comment il etait. Ce qu'il a choisi."
+  A dit a Orne : "Je veillerai sur elles." — se reconstruit.
+
+Draven | Commandant / Greyhold cellule — cooperatif — carte cache Veilleurs
+Cael | Ex-guide / Greyhold — allie en redemption / garde prisonniers
+Harvin | Intermediaire Conseil / temoin cooperatif — veut verite sur Ashfen
+
+ALLIEE SUZAIL
+Agna | Veuve ~70 ans / Suzail — hote sur
+  Ancienne logeuse des Veilleurs. Mains noueuses, yeux vifs.
+  A pleure en voyant le manteau de Harven. A tout organise sans qu'on le lui demande.
+  Sc.15 : "T'as vieilli." / garde maison pendant arrestation Morn / "Je paie." (boulangerie)
+  Gere la maison comme quelqu'un qui a herberge des gens en urgence toute sa vie.
+
+ALLIEE TILVERTON
+Maret Ashveil | Veilleuse / Tilverton — jambe blessee
+  5 suspects Garde Pourpre (Orne confirme, 4 autres croises avec Dawnmantle)
+  "Je vous attends pas." — mode d'operation.
+
+ALLIES ROUTE / MISSIONS
+Harven Dalt | Veilleur niv5 / EN ROUTE VALDIS
+  Escorte Aerindel + Lira + mere — route ouest evite grands axes apres Tilverton.
+  "Vingt-trois ans que je patrouille seul. Aujourd'hui j'ai suivi une chouette."
+
+Cador | Guerrier civil / EN ROUTE GREYHOLD avec Tor
+Melle | Civil / Maison Agna — gere les provisions
+Ren | 6 ans / Maison Agna — "la chouette etait sur le toit ce matin"
+Edmar | Civil / Maison Agna — se repose — preuves presentees a Dawnmantle
+Bren | 18 ans / Maison Agna — a murmure une priere sc.14 — lien naissant avec foi
+
+AUTRES
+Aldren | Marchand Sembia / parti avec Celinor — contact futur possible
+
+CAPTURES — EN ROUTE GREYHOLD
+Caelis Vorn | CAPTURE sc.14
+  "Je n'ai pas de meilleure idee." — converti par seule parole.
+  Documents remis. 43 porteurs silencieux reveles.
+  Cooperatif — en route Greyhold avec Tor+Cador.
+
+Ser Valdric Orne | CAPTURE sc.14
+  Fille Lira — "Il va bien ?" — premiere question.
+  "Elle ressemble a sa mere. C'est une chance qu'elle a eue."
+  Cooperatif — temoignage contre 3 centraux — en route Greyhold.
+
+CAPTURES SUZAIL
+Cassian Morn | ARRETE sc.15 — cooperatif
+  ~60 ans / petit et voute / voix grave / archiviste royal 30 ans
+  Voix grave nuit attaque Valdis — CONFIRME
+  Ami de Voss — "mon seul ami, je croyais" (Voss) — trahison par peur
+  "Je n'avais pas peur d'une ideologie. Juste peur."
+  Sacoche remise volontairement — 30 ans de comptabilite de lachete
+  "Votre deesse — elle accueille les laches repentis ?"
+  Redemption amorcee — entre mains Arath
+
+EN ROUTE VALDIS
+Lira Orne | ~19 ans / EN ROUTE VALDIS
+  Yeux vifs — ressemble a sa mere — tient echoppe navette bleue.
+  Sera presente au proces — promesse a elle-meme.
+
+Mere de Lira | ~45 ans / EN ROUTE VALDIS
+  "On sait toujours. On choisit de ne pas regarder."
+  Sous protection Mauren.
+
+ALLIES JUDICIAIRES
+Aldric Dawnmantle | Juge principal Cormyr / Suzail
+  Alliance confirmee — dossier presente — enveloppe 43 noms transmise a Arath.
+  "Edran a choisi de ne pas fuir." / "Vous faites les choses dans le bon ordre."
+  Sc.15 : "Ce soir j'ai peur pour la premiere fois depuis longtemps."
+          "Je le connais depuis vingt ans." (re: Vane) — devastation tranquille.
+
+Selene Arath | Magistrat / Suzail — ARRESTATIONS COMPLETEES sc.16
+  Integre — 2 affaires Garde Pourpre sans ceder.
+  A lu la liste — 22 noms reconnus / 4 magistrats / Vane.
+  "Si j'ouvre ca ce soir — ma vie change."
+  Arrestations completees sc.16 : Vane + 4 magistrats + 3 Garde Pourpre.
+  "Libérez le monde de cette chose." — a Aurel, sur le seuil.
+
+ENNEMIS ACTIFS
+  Aucun membre Conseil des Cendres libre — COMPLET
+  Vane / magistrats / Garde Pourpre : ARRETES
+
+NOUVELLE ALLIEE
+Thessaly | Harper / Quarantaine / vetements sombres / arc dans le dos
+  Surveillait le groupe depuis nuit sc.15 — comptait les arrestations
+  Osric repond d'elle — fiable confirmee
+  A guide groupe vers Delvar a Essembra sc.16
+  Contact permanent Harpers confirme sc.17
+  "Je comprends maintenant pourquoi Osric repond de toi"
+
+Vareth | Chef Harper local / cinquantaine / cheveux gris / regard direct
+  Surveille le Sceptre depuis 11 ans — deux agents perdus Ashfen / un Ordulin
+  Fragment 5 : bloque transfert Pelior Dast — 8 jours — remet a Aurel
+  "Notre role c'est de nous assurer que les bonnes personnes y arrivent."
+  Alliance formelle confirmee sc.17
+
+ARRETES SCENE 16
+Aldric Vane | ARRETE sc.16 — Conseil de Guerre — cooperatif
+  "Un meilleur Aldric Vane" — a ecoute jusqu'au bout
+  "J'espere que cette statue ressemble a quelqu'un que j'ai connu il y a longtemps"
+  Redemption amorcee — temoignage a venir
+
+Pelran Vauth | ARRETE sc.16 — 4e magistrat — cooperatif
+  Ami de Brennan Sol depuis 40 ans — livre par lui
+  "J'aurais du etre pret il y a vingt ans" — connaissait 11 des 43 noms
+
+Shan Delvar | ARRETE sc.16 Essembra — cooperatif
+  N'a pas fui quand Mielikki est apparue — "j'ai arrete d'avoir envie de fuir"
+  Sac de documents remis volontairement
+  FRAGMENT 6 LOCALISE sc.17 : guilde des metaux Myth Drannor — gardien de pacte
+  "Detruisez-les. Ce sont des dents dans une machoire morte."
+  "J'aurais pu prevenir Ashfen. Je ne l'ai pas fait." — remis a Arath matin sc.18
+  SAIT OU EST LE FRAGMENT 6 — a interroger formellement
+
+CONTACTS RESEAU
+Pelior Dast | Marchand textile / Ordulin — intermediaire Fragment 5
+Maret contacts Suzail | Deux noms de code / utilises sc.14
+
+
+
+
+================================================================================
+SECTION 10 — MYSTERES EN SUSPENS
+================================================================================
+
+
+RESOLUS
+  Qui a orchestre l'attaque ? → Voss
+  Pourquoi Sylvarne ? → Fragment 7 mines
+  Serana suspecte ? → Non. Innocente.
+  Qui est l'Architecte ? → Aerindel Sorn
+  Que contient la salle cachee ? → Archives + medaillon de Seren
+  Pourquoi le Conseil des Cendres ? → Detruire le Sceptre (sans medaillon)
+  Comment detruire le Sceptre ? → Reniement chambre de forge
+  Ou est la chambre de forge ? → Sous 4e colonne section est Myth Drannor
+  Aerindel peut-il etre allie ? → OUI — temoignage complet, en route Valdis
+  Dawnmantle est-il fiable ? → OUI — poignee de main sc.13
+  Benedar Loche arrete ? → OUI — confirme Maren
+  Securite Aerindel ? → REGLEE sc.14 — en route Valdis avec Harven
+  Que protege Vorn ? → 43 porteurs silencieux + documents — RESOLU sc.14
+  Comment neutraliser Orne ? → RESOLU sc.14 — capture + temoignage + Lira protegee
+  Selene Arath acceptera-t-elle ? → OUI — plan 48h — RESOLU sc.15
+  Qui sont les 43 porteurs silencieux ? → RESOLU sc.15 — liste entre mains Arath
+  Voix grave nuit attaque Valdis ? → CASSIAN MORN — RESOLU sc.15
+  Conseil des Cendres complet ? → OUI — 6/6 ARRETES sc.16 — RESOLU
+  Vane est-il atteignable ? → OUI — sans violence — RESOLU sc.16
+  Delvar peut-il etre arrete ? → OUI — cooperatif — RESOLU sc.16
+  Aurel est-il Paladin de Mielikki ? → OUI — CONFIRME sc.16 — apparition / patrouille elfique
+
+EN COURS — PRIORITAIRES
+  Reunion Harpers → FAITE sc.17 — Vareth / Thessaly / alliance confirmee
+  Fragment 6 localisation exacte → GUILDE DES METAUX Myth Drannor — RESOLU sc.17
+  Fragment 5 securise → Harpers bloquent transfert — 8 jours — RESOLU sc.17
+  Fille de Voss (Mira, 10 ans) — est-ce notre Mira ? → extreme prudence
+  Origine marque Aurel → Sylvorn en sait plus
+  Collègue d'Edmar disparu → sur ordre de qui ?
+
+EN COURS — SECONDAIRES
+  Passe commun Kael et Tor
+  Bruits etranges mine Veine Profonde
+  Ren — nature exacte de sa marque de Mielikki
+  Pierre runique elfique sc.11 — qui l'a posee ?
+  Serana — qui a construit le Sceptre et quand ?
+  Mercenaires x4 — qui les envoyait ?
+  Harpers — quelle est leur position exacte sur le Sceptre ?
+  Ce que Mira a fait d'extraordinaire a Peldan's Helm
+
+
+
+
+================================================================================
+SECTION 11 — DALE DE SYLVARNE ET MONDE
+================================================================================
+
+
+SYLVARNE : Valdis 400 hab / Thornwall 150 / Creuxrocher 200 / Ombresaule ~100
+MINES : Veine Grise (argent) / Veine Pale (s'epuise) / Veine Profonde (bruits) / Filon Soleil (or)
+TRESOR : 8-12k po chambre forte / Revenus ~750 po/an / Depenses ~650 po/an
+
+FACTIONS
+Harpers : Thessaly alliee confirmee — reunion formelle demandee — Fragment 5 + Pelior Dast
+Ordre Gantelet : respect / Zhentarim : danger mines
+Alliance Seigneurs : legal / Cormyr : Dawnmantle+Arath actifs
+
+GEOGRAPHIE
+Cormanthor : foret elfique / Myth Drannor : Fragment 6 + chambre forge
+Sembia : Fragment 5 (Pelior Dast, Ordulin) + Ashfen (detruit)
+Greyhold : base / Suzail : position actuelle
+Tilverton : Maret / Pierreblanche : relais / Peldan's Helm : ancrage neutralise
+Essembra : Osric — Delvar ARRETE sc.16
+
+
+
+
+================================================================================
+SECTION 12 — REGLES DU JEU
+================================================================================
+
+
+SYSTEME : d20 + mod vs DD / DD10 Facile / DD15 Moyen / DD20 Difficile
+20 nat : critique / 1 nat : echec critique / Avantage : 2d20 meilleur
+
+COMBAT : Initiative d20+Dex / Attaque d20+bonus vs CA / PV a 0 : jets de mort DD10
+
+REPOS : Court 1h (des de vie, recharge Second Souffle/Forme sauvage/Canal)
+        Long 8h (recuperation totale)
+
+VOYAGE : ~30 km/j pied / Rapide +10 km desav. Perc / Lente -10 km avantage Discr
+Rations : 1/j (2 en grand froid sans abri) / Froid : Con DD10/h sinon epuisement
+Chasse Lena : Survie DD15 hiver → 1d4 rations
+
+MENUS : minimum 3 options + 1 option libre
+SAUVEGARDE : carnet genere toutes les 15 repliques / uploader en debut session
+
+
+
+
+================================================================================
+SECTION 13 — FICHES COMPAGNONS COMPLETS (NIVEAU 4)
+================================================================================
+
+
+=== ALDRIC — Guerrier Champion niv4 ===
+48 ans / For 19(+4) Dex 14(+2) Con 16(+3) Int 12(+1) Sag 15(+2) Cha 10(+0)
+PV 35 / CA 18 / Init +2 / Maitrise +2
+
+Archetype Champion : critique sur 19-20 naturel
+Capacites : Second Souffle 1d10+4 (1/repos court) / Style Defense +1 CA
+            Fougue d'Action : Attaque bonus OU Pousser OU Desarmer (nouvelle option niv4)
+Expertise niv3 : Athletisme +6 / Perception +4
+Competences : Athletisme / Intimidation / Perception / Histoire
+Armes : Epee longue gravee (+6, 1d8+4) / Hache de guerre (+6, 1d8+4)
+        Dague de ceinture / Armure plates / Bouclier
+Equipement : Pierre a aiguiser / Portrait d'Edran cache dans armure
+
+Personnalite : Bourru et direct. Voit Aurel comme le fils qu'il n'a jamais eu.
+Peur profonde : survivre a Aurel comme il a survecu a Edran.
+Sc.14 : chez Dawnmantle avec Aurel — presente enveloppe 43 noms.
+Sc.15 : 3 hommes neutralises aube Enlumineurs — entaille bras gauche (legere).
+        "Tu lui as parle de Mielikki. Et ca a suffi." — confirmation silencieuse.
+
+
+=== TAM — Guerrier Champion niv4 ===
+19 ans / For 18(+4) Dex 15(+2) Con 15(+2) Int 11(+0) Sag 13(+1) Cha 13(+1)
+PV 28 / CA 16 / Init +2 / Maitrise +2
+
+Archetype Champion : critique sur 19-20
+Capacites : Second Souffle 1d10+4 / Style Deux mains (relancer 1-2)
+            Fougue d'Action : Attaque OU Pousser OU Desarmer (niv4)
+Competences : Athletisme / Intimidation
+Armes : Epee deux mains (+6, 2d6+4) / 2 javelines / Couteau de chasse
+        Armure mailles (encore trop grande d'un demi-size)
+Equipement : Photo mere / Statuette sculptee / Carnet vierge d'Aurel / Cire epee chaque soir
+
+Personnalite : Nerveux et enthousiaste. Admire Aurel. Imite maladroitement Kael.
+Sc.14 : ancrage Peldan's Helm neutralise — Grand Bluff EN COURS.
+        Contact pierre : "Mira a fait quelque chose d'extraordinaire."
+        Commande bien — incertitude honoree.
+
+
+=== OSRIC — Guerrier Champion niv4 ===
+52 ans / For 16(+3) Dex 13(+1) Con 15(+2) Int 14(+2) Sag 18(+4) Cha 13(+1)
+PV 32 / CA 17 / Init +1 / Maitrise +2
+
+Archetype Champion : critique sur 19-20
+Capacites : Second Souffle 1d10+2 / Style Protection (rejet attaque vs allie)
+            Fougue d'Action
+Competences : Athletisme / Histoire / Perception / Perspicacite
+Armes : Epee longue vieille de 30 ans (+5, 1d8+3) / Dague cachee botte
+        Armure mailles reparee / Bouclier marque
+Equipement : Pipe et tabac / Carnet proverbes / Fiole alcool / Chevaliere
+
+Personnalite : Parle en proverbes. Histoire pour chaque situation.
+Sc.15 : "Merde." — apres revelation Vane — reaction breve, significative.
+        Delvar dans 1-2 jours / Harpers ont envoye quelqu'un.
+
+
+=== KAEL — Roublard Voleur niv4 ===
+26 ans / For 15(+2) Dex 20(+5) Con 16(+3) Int 17(+3) Sag 16(+3) Cha 17(+3)
+PV 25 / CA 14 / Init +5 / Maitrise +2
+
+Archetype Voleur : Mains lestes / Grimpeur agile
+Capacites : Attaque sournoise 3d6 (etait 2d6 niv3) / Expertise Discr+9 Escam+9
+            Cunning Action / Jargon des voleurs
+Competences : Discretion / Escamotage / Tromperie / Perspicacite / Investigation / Perception
+Armes : 2 dagues (+7, 1d4+5) / Arc court (+7, 1d6+5)
+        2 dagues cachees bottes / Armure cuir sur mesure
+Equipement : Kit crochetage / Kit deguisement / Corde soie 10m / Fioles non identifiees / Miroir
+
+Personnalite : Discret. Chaque mot soigneusement calcule.
+Sc.14 : a localise Vorn via contact Maret en 7 minutes.
+        "Dix minutes pour localiser." — precision habituelle.
+
+
+=== PERRIN — Rodeur Chasseur niv4 ===
+31 ans / For 16(+3) Dex 19(+4) Con 17(+3) Int 15(+2) Sag 16(+3) Cha 15(+2)
+PV 29 / CA 15 / Init +4 / Maitrise +2
+
+Archetype Chasseur : Colossus Slayer (+1d8 vs cible blessee, 1x/tour)
+Capacites : Ennemi jure morts-vivants (+2 degats, avantage pistage)
+            Terrain foret / Style Archerie (+2) / Vigilance primitive
+Competences : Discretion / Survie / Perception / Nature
+Sorts niv1 (3 emplacements) : Marque du chasseur / Saut
+Armes : Arc long (+8, 1d8+4, 45/180m) / 20 fleches + 10 pointe large
+        Epee courte (+6, 1d6+4) / Armure cuir cloute sombre
+
+Personnalite : Solide et fiable, peu bavard.
+Sc.14-15 : avec Osric — Essembra — Harpers contact.
+
+
+=== TOR — Rodeur Chasseur niv4 ===
+34 ans / For 18(+4) Dex 18(+4) Con 16(+3) Int 16(+3) Sag 17(+3) Cha 15(+2)
+PV 29 / CA 15 / Init +4 / Maitrise +2
+
+Archetype Chasseur : Colossus Slayer
+Capacites : Ennemi jure morts-vivants / Terrain foret / Style Deux armes / Vigilance primitive
+Competences : Discretion / Survie / Perception / Athletisme
+Sorts niv1 (3 emplacements) : Marque du chasseur / Pas de brume
+Armes : 2 epees courtes (+6, 1d6+4 chaque) / Arc court (+6, 1d6+4)
+        Armure cuir cloute (modifiee pour silence)
+
+Personnalite : Silencieux. Communication gestes et regard. Passe lie a Kael.
+Sc.14-15 : EN ROUTE GREYHOLD avec Cador, Vorn, Orne. Arrive demain.
+
+
+=== LENA — Druide du Cercle de la Lune niv4 ===
+29 ans / For 13(+1) Dex 15(+2) Con 16(+3) Int 14(+2) Sag 20(+5) Cha 14(+2)
+PV 28 / CA 14 / Init +2 / Maitrise +2
+
+Cercle de la Lune : Forme sauvage (CR max 1) / 2 utilisations/repos court
+Capacites : Connexion naturelle / Langue des betes / Sorts DD 15
+Competences : Medecine / Nature / Survie / Perception / Perspicacite
+Sorts niv1 (4 emplacements) : Soins / Flammes / Enchevetrement / Parle-animaux
+Sorts niv2 (3 emplacements) : Passage sans trace / Piqure lunaire / Peau d'ecorce
+
+Personnalite : Calme. Voit ce que les autres manquent. Protege les faibles.
+Sc.14 : a ouvert la caisse Vorn — 3 groupes identifies — enveloppe cire noire separee.
+        Responsable de Ren — reste maison Agna.
+
+
+=== SYLMARE — Rodeur Eclaireur niv4 (demi-elfe) ===
+For 14(+2) Dex 19(+4) Con 15(+2) Int 15(+2) Sag 14(+2) Cha 14(+2)
+PV 31 / CA 15 / Init +4 / Maitrise +2
+
+Archetype Eclaireur : Superiority Skills / Exploration naturelle
+Capacites : Favori ennemi humanoide / Terrain foret / Style Archerie (+2) / Sorts DD 12
+Competences : Discretion +7 / Survie / Perception / Nature / Perspicacite
+Sorts niv1 (3 emplacements) : Marque du chasseur / Detecter magie
+Armes : Arc elfique (+6, 1d8+4) / Epee courte (+6, 1d6+4) / Armure cuir elfique
+
+Personnalite : Prudente, precise, parle peu. Trie les rouleaux Greyhold.
+Sc.12 : "C'est toi qui tiens. Pas par la force — par la direction."
+Sc.15 : reste maison Agna — disponible.
+
+
+=== BARAN — Clerc de la Vie niv4 ===
+38 ans / For 15(+2) Dex 13(+1) Con 16(+3) Int 14(+2) Sag 20(+5) Cha 14(+2)
+PV 25 / CA 16 / Init +1 / Maitrise +2
+
+Domaine Vie : Disciple de la Vie (+2+niveau soins) / Preservation de la Vie (soigne jusqu'a 20 PV)
+Capacites : Canal divin 1/repos court / Sorts DD 15 / Attaque sorts +7
+Competences : Medecine / Perspicacite / Persuasion / Religion
+Sorts niv1 (4 emplacements) : Soins / Benediction / Sanctuaire / Blessure
+Sorts niv2 (3 emplacements) : Priere de soins / Aide / Immobiliser humanoide
+
+Personnalite : Stoique et fiable. Exprime sa foi par les actes.
+Sc.14-15 : groupe Peldan's Helm — ancrage neutralise — Grand Bluff EN COURS ce matin.
+
+
+=== MIRA — Mage Ecole Divination niv4 ===
+24 ans / For 11(+0) Dex 15(+2) Con 16(+3) Int 20(+5) Sag 14(+2) Cha 16(+3)
+PV 23 / CA 13 / Init +2 / Maitrise +2
+
+Ecole Divination : Presage (2 des de divination 1x/repos long) / Sorts DD 15
+Capacites : Recup. arcanique 1/repos court / Sorts DD 15 / Attaque sorts +7
+Competences : Arcane / Histoire / Investigation / Perspicacite
+Sorts niv1 (4 emplacements) : Projectile magique / Detecter magie / Sommeil / Compre.langages
+Sorts niv2 (3 emplacements) : Projectile force / Vue dans le noir + 1 sort niv2 a choisir
+Grimoire : Grimoire de Vaelindros (ressource supplementaire — MD)
+
+NOTE : fille de Malachar Voss ? (10 ans quand il a sombre — 24 ans maintenant)
+  Extreme prudence — non aborde — ne pas mentionner a Voss sans preparation.
+Personnalite : Froide en apparence, brillante et precise.
+Sc.14-15 : "Mira a fait quelque chose d'extraordinaire" (Tam) — detail a raconter.
+           A isole l'ancrage de Peldan's Helm seule dans le noir. A nettoye ses mains. A prepare le repas.
+           "Je crois qu'elle commence a pardonner quelque chose a son pere." (Tam)
+
+
+
+
+================================================================================
+SECTION 14 — DYNAMIQUES AVANCEES ET NOTES MD
+================================================================================
+
+
+TENSIONS POTENTIELLES
+  Kael : passe mysterieux — loyaute reelle mais non verifiee
+  Tor : tragedie morts-vivants — flashbacks possibles
+  Aerindel : reconstruction en cours — ne pas pousser vite (en route Valdis)
+  Edmar : premiere securite reelle — confiance lente
+  Bren : a murmure une priere sc.14 — quelque chose s'ouvre — ne pas brusquer
+  Morn : redemption amorcee sc.15 — fragile — a surveiller avec soin
+
+QUESTIONS MD A RESOUDRE
+  Fille de Voss — est-ce Mira du groupe ? (DNA narrative forte)
+  Qui envoyait les 4 mercenaires ?
+  Qui a pose la pierre runique elfique sc.11 ?
+  Sylvorn — que sait-il exactement sur la marque ?
+  Identites exactes des 3 centraux Garde Pourpre — a creer pour sc.16
+  Ce que Mira a fait d'extraordinaire a Peldan's Helm (Tam)
+  Harpers — role futur dans la campagne
+  Morn — peut-il etre une ressource pour le proces ? (connait le systeme de fond en comble)
+
+NOTES SUR LA CHOUETTE
+  Guide permanent depuis sc.11
+  "Sur le toit ce matin" (Ren sc.14) — a accompagne les departs
+  Visible par Ren toujours / par les autres quand elle veut
+
+GRAND BLUFF — REFERENCE RAPIDE
+  Etape 1 — Messager suivi (ACCOMPLI sc.9)
+  Etape 2 — Copies fragments 3+4 (EN COURS — poste Aelindra)
+  Etape 3 — Rumeur mines Valdis (A DECLENCHER — Piotr)
+  Etape 4 — Aurel simule corruption (formation Voss — a faire)
+  Etape 5 — Neutraliser Vorn et Delvar
+    NOTE : Vorn CAPTURE — cible restante : Shan Delvar (Essembra, 1-2 jours)
+
+DOMAINE DE SYLVARNE
+  Fragment 2 : Gorin lieu inconnu / Garnison doublee / Loche ARRETE
+  Serana : marche depuis avant-hier / Escorte elfique complete
+  Zhentarim : surveiller mines
+
+
+
+
+================================================================================
+SECTION 15 — CHRONOLOGIE ET EVENEMENTS CLES
+================================================================================
+
+
+IL Y A 1000 ANS     Sceptre brise, 7 fragments disperses
+                    Chambre de forge : anterieure a Myth Drannor — plusieurs siecles avant
+IL Y A 43 ANS       Aerindel propose detruire Sceptre — refus — fonde le Conseil
+IL Y A 23 ANS       Edran aide elfes / rencontre Voss a sa table
+IL Y A ~20 ANS      Voss installe premier ancrage
+IL Y A ~14 ANS      Voss sombre / Elara part / Fille Mira a 10 ans
+IL Y A 8 ANS        Aerindel visite Greyhold — n'entre pas salle cachee
+IL Y A 3 ANS        Elise meurt / Cael rejoint Voss
+IL Y A 3 MOIS       Ashfen : 50 personnes disparues
+IL Y A QQ SEM       Fragment 7 decouvert mine Filon Soleil
+                    Aerindel visite Valdis sous identite chercheur Suzail
+IL Y A ~3 SEM       Sylvorn capture / Edmar trouve preuves / Edmar fuit Suzail
+IL Y A ~2 SEM       Edran sent le danger. Demande a Sylvorn d'accompagner Aurel.
+IL Y A ~1 SEM       ATTAQUE DE VALDIS. Edran meurt. Marque apparait.
+
+15 NUIT LONGUE (JOUR 1)
+  Sc.1-4 : zombies / Vaelindros / poste Aelindra / table Veilleur
+  NUIT 15/16 : contacts pierre confirmes / Erindel / Tam
+
+16 NUIT LONGUE (JOUR 2)
+  Sc.5-6 : reddition Voss / Cael capture / deuil
+
+17 NUIT LONGUE (JOUR 3)
+  Sc.7-10 : prise Greyhold / medaillon / interrogatoires / temoignage Aerindel
+            conseil de guerre / trois groupes formes
+
+18 NUIT LONGUE (JOUR 4)
+  Aube : depart trois groupes
+  Matin : biche blanche — Aerindel s'agenouille
+  Apres-midi : pierre runique
+  Soir : clairiere des Veilleurs
+  Nuit : priere + chouette + contacts pierre
+
+19 NUIT LONGUE (JOUR 5)
+  Matin : Pierreblanche — Cador+Melle+Ren
+  Route : Harven Dalt rejoint / discours de foi
+  Apres-midi : Tilverton — Maret / poste — Edmar+Bren
+  Soir : route Suzail — priere pour la justice — chouette repond
+  Nuit : Suzail Petite Grise / maison Agna / lettre Dawnmantle
+         theologie Ren / "c'est l'heure" Aerindel / priere avant sommeil
+
+20 NUIT LONGUE (JOUR 6)
+  Avant aube : Dawnmantle sc.13 — Aerindel temoigne — 7 noms — Arath — poignee de main
+  Matin sc.14 :
+    Guidance divine : vieille femme + houx → entrepot quai sel → Vorn neutralise
+    Documents recuperes : registres + rapports + enveloppe cire noire
+    Heaume Brise → Orne neutralise — promesse Lira
+    Rue des Drapiers → Lira + mere "Il va bien ?"
+    Maison Agna : recueillement Mielikki — Bren murmure
+    Lena ouvre caisse : 43 porteurs silencieux reveles par Vorn
+    Conseil de guerre : departs organises
+    Aerindel+Harven+Lira+mere → Valdis / Tor+Cador+Vorn+Orne → Greyhold
+    Maison Dawnmantle : enveloppe remise — s'ouvre ce soir Arath
+    Messages pierre x4 : Aelindra / Mauren / Osric / Tam
+    NIVEAU 4 ATTEINT — Guerre Sainte active
+  Soir sc.15 premiere partie :
+    Arath venue seule ruelle Tanneurs — signal convenu
+    Enveloppe ouverte : 22 noms reconnus / 4 magistrats / Aldric Vane
+    "Si j'ouvre ca ce soir — ma vie change." — "Oui."
+    "Je suis l'epee de Mielikki." — identite affirmee
+    Plan 48h : arrestations avant que compromis apprennent pour Vorn/Orne
+    "Libérez le monde de cette chose." — Arath en partant
+  Nuit sc.15 :
+    Messages pierre x4 : Mauren / Osric / Tam / Aelindra
+    Voix grave Valdis = Cassian Morn RESOLU (source Voss)
+    Aurel + Aldric → rue des Orfevres — maison soeur Arath
+    Arath avertie — plan ajuste : Morn avant tout
+
+21 NUIT LONGUE (JOUR 7)
+  Aube sc.15 suite :
+    Entrepot rue des Enlumineurs — Morn en fuite — rattrape
+    3 hommes manteaux sombres : Aldric (entaille legere)
+    Morn : "Je n'avais pas peur d'une ideologie. Juste peur."
+    Sacoche remise volontairement — "je ne veux plus la porter"
+    "Votre deesse accueille les laches repentis ?" — redemption offerte
+    Arath arrete Morn — "le tribunal saura" — avec douceur
+    Pain chaud boulangerie Orfevres — Agna paie — accomplissement silencieux
+  Ce matin sc.16 premiere partie :
+    Brennan Sol — rue de l'Equerre — mandats signes
+    Pelran Vauth livre par Sol — "j'aurais du etre pret il y a vingt ans"
+    Palais de la Guerre — Vane arrete sans violence — "un meilleur Aldric Vane"
+    Agna : 2 magistrats Palais de Justice / Edmar+Bren : 3e magistrat rue Chandelles
+    Arath : Sera Malth — ancienne collegue — arrestation propre
+    Kael+Edmar+Bren : Davan Crest — Coupe d'Argent — neutralise
+    Thessaly identifiee — Harper — Osric repond d'elle
+  Apres-midi sc.16 :
+    Route Essembra — patrouille elfique Cormanthor — reconnait Aurel via Aelindra
+    Maison marche aux grains Essembra — Mielikki apparue avant Aurel
+    "Tu as mis du temps." — "Les anciens te reconnaissent. Continue."
+    Delvar arrete — sac documents remis — Fragment 6 revele
+    AUREL = PALADIN DE MIELIKKI CONFIRME
+  Soir sc.17 :
+    Delvar interroge maison Agna — Fragment 6 : guilde des metaux Myth Drannor
+    Gardien de pacte — ne peut pas etre tue — convaincu par qui il reconnait
+    "Detruisez-les. Ce sont des dents dans une machoire morte." — Delvar
+    Quartier des tanneurs — reunion Harpers — Vareth / Thessaly
+    Fragment 5 : Harpers bloquent transfert Pelior Dast — 8 jours
+    Aldric : "Edran aurait aime ces gens." / Lena : "La chouette est la."
+    NIVEAU 5 ATTEINT — Extra Attaque — Sorts niv3
+
+22 NUIT LONGUE (JOUR 8) — JOUR ACTUEL
+  Matin : Delvar remis a Arath — temoignages formels a organiser
+  Messages pierre a envoyer — Mauren / Aelindra / Tam
+
+
+
+
+================================================================================
+SECTION 16 — FRAGMENTS DU SCEPTRE DE NUIT LONGUE
+================================================================================
+
+
+Sceptre brise il y a 1000 ans. 7 fragments. Pouvoir si reunifie : morts-vivants des Dalelands.
+PLAN : destruction avec medaillon de Seren via reniement — chambre de forge Myth Drannor.
+
+Fragment 1 : RECUPERE — boite metal Greyhold — NE PAS OUVRIR sans medaillon
+Fragment 2 : SECURISE — Gorin, lieu inconnu
+Fragment 3 : ACQUIS — table Greyhold — copies commandees
+Fragment 4 : ACQUIS — table Greyhold — copies commandees
+Fragment 5 : A RECUPERER — Pelior Dast, marchand textile Ordulin
+Fragment 6 : A RECUPERER — guilde des metaux, quartier forgerons, ruines Myth Drannor
+             NOTE : PAS la 4e colonne section est — erreur du Conseil / Aerindel ne savait pas
+             GARDIEN DE PACTE — tres ancien — ne peut pas etre tue — convaincu par qui il reconnait
+Fragment 7 : SECURISE — Aelindra poste elfique — DANGER murmure
+
+BILAN : 4 acquis/securises / 1 Gorin / 2 a recuperer
+
+POUVOIRS DU SCEPTRE (source Aerindel) :
+  1. Lever les morts-vivants
+  2. Murmure corrompant (influence mentale progressive)
+  3. Reconnaissance de lignee
+  DANGER murmure : commence des le premier fragment — medaillon protege Aurel
+  NOTE VOSS : si reniement avant activation → murmure porteurs silencieux s'eteint peut-etre
+
+43 PORTEURS SILENCIEUX (source Vorn — enveloppe cire noire) :
+  Amplificateurs du Sceptre — retournes en premier si activation
+  Suzail / Sembia / Westgate / Baldur's Gate
+  Dont : 1 membre Conseil de Guerre Cormyr = Aldric Vane — IDENTIFIE sc.15
+  Liste entre mains Arath — plan 48h actif
+
+
+
+
+================================================================================
+SECTION 17 — MESSAGES ENVOYES ET RECUS
+================================================================================
+
+
+Sc.4  Aurel → Serana  : artefact, innocence, cesser recherches, rejoindre Maren
+      Reponse : deja chez Maren, fragment deplace, Vorna alertee, Gorin renforce porte
+
+Sc.4  Aurel → Maren   : Edran/fragment, recevoir Serana, securiser artefact
+      Reponse : tout en ordre, Maren a reve d'Edran souriant
+
+Nuit 15/16 Verifications → Confirmees
+
+Sc.6  Aurel → Maren   : alerte Conseil des Cendres, historien de Suzail suspect
+      Reponse : Vorna prend en charge la surveillance
+
+Sc.6  Aurel → Aelindra : tentative assassinat Voss, demande escorte
+      Reponse : Erindel + 4 gardes envoyes
+
+Sc.8  Aurel → Maren   : Aerindel Sorn = Architecte, Gorin deplace Serana + Fragment 2, arreter Loche
+      Reponse : confirmation, Gorin deplace cette nuit, Vorna lance arrestation
+
+Sc.11 Aurel → Erindel : rapport situation / Reponse : stable, Voss avance dossier, Serana reveillée mauvaise patiente
+Sc.11 Aurel → Voss    : intermediaire Sembia Fragment 5 / Reponse : Pelior Dast, marchand textile Ordulin
+Sc.11 Aurel → Tam     : rapport + encouragement / Reponse : groupe intact, incertitude honoree
+Sc.11 Aurel → Osric   : rapport + instruction re Harpers / Reponse : Essembra demain, Harpers prudents
+Sc.11 Aurel → Serana  : pensee + promesse chambre forge / Reponse : "Nous irons" / guerit vite
+
+Sc.12 Aurel → Erindel : rapport arrivee Suzail / Reponse : stable, Serana marche depuis hier
+Sc.12 Aurel → Maren   : fragment 1 sur, chemin avance / Reponse : Loche ARRETE / "Continue, Aurel."
+Sc.12 Aurel → Tam     : pensee + soutien / Reponse : groupe intact, commande bien
+Sc.12 Aurel → Osric   : rapport Suzail / Reponse : Essembra, Harpers prudents pas hostiles
+Sc.12 Aurel → Serana  : pensee + promesse / Reponse : "Gueris vite toi aussi — S."
+
+Sc.13 — Aucun message pierre envoye (rencontre Dawnmantle en personne — discredit preserve)
+
+Sc.14 Aurel → Aelindra : rapport Vorn/Orne/43 noms / enveloppe Dawnmantle / Vorn+Orne en route
+      Reponse : Voss temoignage fini / Serana a chasse Erindel / "prete a recevoir copie 43 noms"
+
+Sc.14 Aurel → Mauren  : Aerindel+Harven+Lira+mere en route Valdis (3-4 jours)
+                         "Aerindel te parlera d'Edran. Laisse-le parler. Tu auras mal. Puis tu gueriras."
+      Reponse : "La chouette etait sur le toit a l'aube. Je serai prete. Pour eux. Pour toi aussi."
+
+Sc.14 Aurel → Osric   : rapport Suzail — Vorn/Orne captures
+      Reponse : Delvar dans 2-3 jours / Harpers ont envoye quelqu'un parler / prudents pas hostiles
+
+Sc.14 Aurel → Tam     : rapport / ancrage Peldan's Helm confirme ?
+      Reponse : ancrage neutralise hier soir / Mira a fait qqch d'extraordinaire (racontera)
+                Baran a soigne 3 villageois ce matin / Grand Bluff demain / tout le monde va bien
+
+Sc.15 Aurel → Mauren  : Vane identifie Conseil de Guerre — Morn = voix grave Valdis arrete
+      Reponse : "La chouette etait sur le toit a l'aube. Je serai prete. Pour eux. Pour toi aussi."
+                (message envoye nuit — reponse matin)
+
+Sc.15 Aurel → Osric   : Morn arrete — plan 48h arrestations — Delvar urgent
+      Reponse : Delvar entre Essembra ce matin — 1 jour max / Harpers demandent reunion formelle
+
+Sc.15 Aurel → Tam     : Grand Bluff — nouvelles ? / Mira — ce qu'elle a fait ?
+      Reponse : Grand Bluff EN COURS ce matin — Mira dirige / "tu le sauras bientot"
+
+Sc.15 Aurel → Aelindra : Morn = voix grave / Vane = Conseil Guerre / plan 48h Arath
+      Reponse : "Vane — je m'en doutais. Pas voulu y croire." / Arath est tres exposee — la proteger
+                "Quand tu seras pret — Voss et la voix de Valdis — viens me voir."
+
+Sc.15 Aurel → Voss    : voix grave nuit attaque Valdis — question directe
+      Reponse : "Cassian Morn. Archiviste royal. Mon ami. Mon seul ami, je croyais."
+                MYSTERE RESOLU
+
+Sc.17 — Messages a envoyer (scene 18) :
+  → Mauren  : Niveau 5 atteint — Fragment 6 localise — Harpers allies
+  → Aelindra : Fragment 6 guilde des metaux (pas 4e colonne) — gardien de pacte
+  → Tam      : nouvelles Grand Bluff ? / niveau 5 atteint
+  → Serana   : pensee — promesse tenue apres fragments
+
+
+
+
+================================================================================
+SECTION 18 — TEMOIGNAGE DE VOSS (COMPLET)
+================================================================================
+
+
+LIVRE SCENES 5-6 :
+  Rencontre Edran il y a 23 ans — derniere conversation honnete de sa vie
+  Fragment trouve vers 40 ans / Elara partie / Fille Mira 10 ans a l'epoque
+  Localisations 4 fragments (voir Section 16)
+  Membre du Conseil des Cendres — 5 membres, par conviction ou peur
+  Draven = commandant Greyhold / Cael = son frere
+  Entree Greyhold : principale piegee / secrete nord derriere eboulis
+  Salle cachee derriere la bibliotheque / Le Conseil a ordonne son assassinat
+
+OBTENU SCENE 11 :
+  Pelior Dast — marchand textile Ordulin — intermediaire Fragment 5
+  Contact via lettre de recommandation sceau particulier
+  Ne sait pas ce qu'il transporte — paie pour ne pas regarder
+
+TEMOIGNAGE FINI sc.14 :
+  Voss a redige son temoignage complet ce matin.
+  Demande questions supplementaires. Commence a s'ennuyer — bon signe.
+
+OBTENU SCENE 15 :
+  Cassian Morn = voix grave nuit attaque Valdis
+  "Archiviste royal. Mon ami. Mon seul ami, je croyais."
+  Morn savait pour Valdis — complice passif ou actif ? — a eclaircir avec Morn
+
+OBTENU SCENE 17 (via Delvar) :
+  Fragment 6 : guilde des metaux Myth Drannor — PAS 4e colonne
+  Gardien de pacte : source Draven ivre → Delvar — tres ancien
+  Draven ne s'en souvient peut-etre pas — a verifier avec lui
+
+A LUI DEMANDER (encore disponibles) :
+  1. Sa fille Mira — qu'est-elle devenue ? (extreme prudence — NON ABORDE)
+  2. Comment simuler la corruption du murmure (formation Grand Bluff — A FAIRE)
+  3. Autres ancrages ou agents non encore mentionnes ?
+  4. Histoire complete du Sceptre selon sa connaissance (NON ABORDE)
+  5. Ce que Morn savait exactement de l'attaque Valdis (precision a obtenir)
+
+
+
+
+================================================================================
+SECTION 19 — TABLE DE RENCONTRES EN FORET DE CORMANTHOR (HIVER)
+================================================================================
+
+
+(Reference — lancer 1d100 si rencontre aleatoire necessaire)
+Groupe 10+ personnages niveaux 4.
+
+01-03 / Combat   / 2d6 Loups CR1/4 / affames
+04-06 / Combat   / 1 Ours polaire CR2 / territoire
+07-09 / Combat   / 2d6 Gnolls CR1/2 / hostiles
+10-12 / Combat   / 1d4 Zombies visqueux CR1 + 1d6 Zombies CR1/4
+13-14 / Combat   / 1 Spectre CR1 / ame liee ancrage
+15-17 / Social   / 2d4 Elfes patrouilleurs / amicaux si Aelindra mentionnee
+18-19 / Social   / 1 Druide elfe CR2 / neutre / herbes rares
+20-21 / Explor.  / Ruine ancienne / indice fragment ou Veilleur
+22-23 / Environ. / Arbre eveille CR2 / Lena peut dialoguer
+24-25 / Ressource/ Gibier / Survie DD12 → 1d4 rations
+26-27 / Indice   / Traces morts-vivants
+28-29 / Meteo    / Tempete de neige / Con DD12 ou 1 epuisement
+30-31 / Danger   / Pont effondre / detour 2h
+32-33 / Danger   / Riviere gelee / Dex DD12 ou chute 2d6
+34-35 / Explor.  / Campement abandonne / 1d6 rations + document
+36-38 / Social   / 2d4 Harpers CR1/2 / prudents / infos necromancie
+39-41 / Combat   / 2d6 Mercenaires Zhentarim CR1 / embuscade
+42-43 / Combat   / 1 Ogre CR2 / hostile
+44-45 / Combat   / 1d4 Worgs CR1/2 + cavaliers gobelins
+46    / DANGER   / 1 Banshee CR4 / cri mortel
+47-49 / Social   / 2d4 Paladins Ordre Gantelet / amicaux / soin possible
+50-51 / Combat   / 1 Mage necromant CR3 + 2d4 morts-vivants
+52-53 / Social   / Pixie ou Dryade / conseil foret
+54-55 / Environ. / Arbre corrompu / Lena ressent
+56-57 / Mystere  / Gibet pendu recent / symbole cercle brise
+58-59 / Combat   / 1 Loup-garou CR3 / Baran peut guerir
+60-61 / Combat   / 1d4 Harpies CR1/2 / chant
+62    / RARE     / 1 Dragonnet blanc CR3 / tresor cache
+63-64 / Combat   / 2d6 Drows CR1/2 + lieutenant CR2 / poison
+65-67 / Explor.  / Ruines Myth Drannor / Fragment 6 si localisation connue
+68-69 / Mystere  / Chasseur fantome egare
+70-72 / Social   / Refugies humains / fuient morts-vivants
+73-74 / Combat   / 2d8 Squelettes + 1 guerrier CR1
+75-76 / Combat   / 1 Goule CR2 + 1d6 Zombies
+77-78 / Social   / 1 Centaure CR2 / guide cache Veilleurs possible
+79-80 / Environ. / Avalanche / Dex DD15 ou 2d6 + 1 epuisement
+81-82 / Ressource/ Arbre creux miel / 1d4 PV + nourriture
+83-84 / Indice   / Pierre runique elfique / lien Veilleurs ou Sceptre
+85-86 / Combat   / 1d6 Orques CR1/2 + chef CR2
+87-88 / Social   / 1 Pegase blesse CR2 / plume magique si Lena soigne
+89-90 / Combat   / 1d4 Gnolls chef CR1 + hyenes CR1/4
+91-92 / Explor.  / Grotte glacee / refuge Veilleurs possible
+93-94 / Mystere  / Ronces animees + baies magiques / Lena DD14
+95-96 / Social   / 1 Dragon vert ancien CR15 / enigme dangereuse
+97-98 / Evenement/ Aurore boreale / signe Mielikki / Inspiration pour tous
+99-00 / SPECIAL  / Vision Mielikki — licorne / chemin secret ou benediction
+
+NOTE SUZAIL : table non applicable en ville
+Harven parti — avantage route perdu pour les prochains trajets sans lui.
+
+
+================================================================================
+FIN — VERSION 17 — SCENES 1-16 — XP 6088 — NIVEAU 4 — GUERRE SAINTE ACTIVE
+V9  : fiches compagnons completes + domaine Sylvarne + dynamiques + nuit 15/16
+V10 : lignee Edran complete + Sylvorn fiche + Mira/signature Voss + formations
+V11 : Scene 10 complete + interrogatoires x3 + Aerindel + chambre forge
+V12 : Scene 11 complete + Harven + Cador/Melle/Ren + biche blanche + foi
+V13 : Scene 12 complete + Tilverton + Edmar/Bren + Suzail + Dawnmantle
+V14 : Scene 13 complete + Dawnmantle alliance + Arath identifiee + 7 noms Garde Pourpre
+V15 : Scene 14 complete + NIVEAU 4 + Guerre Sainte + Vorn/Orne captures
+      + 43 porteurs silencieux + enveloppe Dawnmantle + Aerindel Valdis
+V16 : Scene 15 complete + Arath/enveloppe/Vane + Morn neutralise sans violence
+      + sacoche 30 ans secrets + redemption Morn + voix grave Valdis RESOLU
+      + plan 48h arrestations actif + messages pierre x4 + accomplissement silencieux
+V17 : Scene 16 complete + CONSEIL DES CENDRES COMPLET (6/6)
+      + Vane/magistrats/Garde Pourpre arretes sans violence
+      + Delvar arrete Essembra — sait Fragment 6
+      + Thessaly Harper alliee + Harpers reunion formelle
+      + AUREL = PALADIN DE MIELIKKI CONFIRME
+      + Apparition Mielikki — "tu as mis du temps" — "les anciens te reconnaissent"
+V18 : Scene 17 complete + Fragment 6 localise (guilde des metaux — PAS 4e colonne)
+      + Gardien de pacte — convaincu par qui il reconnait — marque Aurel
+      + Harpers alliance formelle — Vareth / Thessaly contact permanent
+      + Fragment 5 securise — Harpers bloquent Pelior Dast — 8 jours
+      + NIVEAU 5 ATTEINT — Extra Attaque — Sorts niv3 — Dissipation magie
+      + "Detruisez-les. Ce sont des dents dans une machoire morte." — Delvar
+Pret pour SCENE 18 — Suzail — Temoignages / Messages pierre / Depart fragments
+================================================================================
